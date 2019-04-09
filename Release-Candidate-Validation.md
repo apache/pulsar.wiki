@@ -122,6 +122,15 @@ $ telnet localhost 4181
 
 2. Open another terminal to submit a Java Exclamation function.
 
+First create the tenant and namespace:
+
+```shell
+$ bin/pulsar-admin tenants create test
+$ bin/pulsar-admin namespaces create test/test-namespace
+```
+
+Then create function:
+
 ```shell
 $ bin/pulsar-admin functions create --functionConfigFile examples/example-function-config.yaml --jar examples/api-examples.jar
 ```
@@ -306,7 +315,7 @@ $ bin/pulsar-admin sink create --tenant public --namespace default --name cassan
 
 ```shell
 // get the sink info
-$ bin/pulsar-admin functions get --tenant public --namespace default --name cassandra-test-sink
+$ bin/pulsar-admin sink get --tenant public --namespace default --name cassandra-test-sink
 {
   "tenant": "public",
   "namespace": "default",
