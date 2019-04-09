@@ -338,25 +338,26 @@ $ bin/pulsar-admin sink get --tenant public --namespace default --name cassandra
 
 ```shell
 // get the running status
-$ bin/pulsar-admin functions getstatus --tenant public --namespace default --name cassandra-test-sink
+$ bin/pulsar-admin sink getstatus --tenant public --namespace default --name cassandra-test-sink
 {
-  "functionStatusList": [
-    {
-      "running": true,
-      "instanceId": "0",
-      "metrics": {
-        "metrics": {
-          "__total_processed__": {},
-          "__total_successfully_processed__": {},
-          "__total_system_exceptions__": {},
-          "__total_user_exceptions__": {},
-          "__total_serialization_exceptions__": {},
-          "__avg_latency_ms__": {}
-        }
-      },
-      "workerId": "c-standalone-fw-localhost-6750"
+  "numInstances" : 1,
+  "numRunning" : 1,
+  "instances" : [ {
+    "instanceId" : 0,
+    "status" : {
+      "running" : true,
+      "error" : "",
+      "numRestarts" : 0,
+      "numReadFromPulsar" : 0,
+      "numSystemExceptions" : 0,
+      "latestSystemExceptions" : [ ],
+      "numSinkExceptions" : 0,
+      "latestSinkExceptions" : [ ],
+      "numWrittenToSink" : 0,
+      "lastReceivedTime" : 0,
+      "workerId" : "c-standalone-fw-localhost-8080"
     }
-  ]
+  } ]
 }
 ```
 
@@ -368,36 +369,26 @@ $ for i in {0..10}; do bin/pulsar-client produce -m "key-$i" -n 1 test_cassandra
 6. Check the sink status. It should show 11 messages are processed.
 
 ```shell
-$ bin/pulsar-admin functions getstatus --tenant public --namespace default --name cassandra-test-sink
+$ bin/pulsar-admin sink getstatus --tenant public --namespace default --name cassandra-test-sink
 {
-  "functionStatusList": [
-    {
-      "running": true,
-      "numProcessed": "11",
-      "numSuccessfullyProcessed": "11",
-      "lastInvocationTime": "1532031040117",
-      "instanceId": "0",
-      "metrics": {
-        "metrics": {
-          "__total_processed__": {
-            "count": 5.0,
-            "sum": 5.0,
-            "max": 5.0
-          },
-          "__total_successfully_processed__": {
-            "count": 5.0,
-            "sum": 5.0,
-            "max": 5.0
-          },
-          "__total_system_exceptions__": {},
-          "__total_user_exceptions__": {},
-          "__total_serialization_exceptions__": {},
-          "__avg_latency_ms__": {}
-        }
-      },
-      "workerId": "c-standalone-fw-localhost-6750"
+  "numInstances" : 1,
+  "numRunning" : 1,
+  "instances" : [ {
+    "instanceId" : 0,
+    "status" : {
+      "running" : true,
+      "error" : "",
+      "numRestarts" : 0,
+      "numReadFromPulsar" : 11,
+      "numSystemExceptions" : 0,
+      "latestSystemExceptions" : [ ],
+      "numSinkExceptions" : 0,
+      "latestSinkExceptions" : [ ],
+      "numWrittenToSink" : 11,
+      "lastReceivedTime" : 1554833501277,
+      "workerId" : "c-standalone-fw-localhost-8080"
     }
-  ]
+  } ]
 }
 ```
 
