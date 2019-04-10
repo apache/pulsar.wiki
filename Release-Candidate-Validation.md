@@ -498,7 +498,7 @@ $ bin/pulsar-admin functions getstatus --tenant test --namespace test-namespace 
 3. Query the state table for the function: watching on a key called "hello"
 
 ```shell
-$ bin/pulsar-admin functions querystate --tenant test --namespace test-namespace --name word_count -u bk://localhost:4181 -k hello -w
+$ bin/pulsar-admin functions querystate --tenant test --namespace test-namespace --name word_count -k hello -w
 key 'hello' doesn't exist.
 key 'hello' doesn't exist.
 key 'hello' doesn't exist
