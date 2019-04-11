@@ -8,22 +8,22 @@
   * [Validate RPM](#validate-rpm)
   * [Validate DEB](#validate-deb)
 
-Here are some manual instructions for reviewing and validating a release candidate.
-These steps can be automated. Contributions are welcome!
+The following are manual instructions for reviewing and validating a release candidate.
+You can automate these steps. Contributions are welcome!
 
-### Validate the binary distribution
+## Validate the binary distribution
 
-#### Download the binary distributions
+### Download the binary distributions
 
-Since Pulsar 2.1, we are shipping two binary distributions. one is server component, containing all the binaries for running Pulsar Service, the other one is a built-in connectors distribution, containing all the built-in connectors.
+Since Pulsar 2.1 release, we are shipping two binary distributions: server component and built-in connectors distribution. Server component contains all the binaries for running Pulsar Service, the built-in connectors distribution contains all the built-in connectors.
 
-Unzip the server distribution `apache-pulsar-<release>-bin.tar.gz`. The unzipped binary should be in a directory called `apache-pulsar-<release>`. All the operations below happen within that directory.
+Unzip the server distribution `apache-pulsar-<release>-bin.tar.gz`. The unzipped binary is in a directory called `apache-pulsar-<release>`. All the operations below happen within that directory.
 
 ```shell
 $ cd apache-pulsar-<release>
 ```
 
-In the apache pulsar directory, unzip the io package and copy the connectors as `connectors` in the pulsar distribution.
+In the apache pulsar directory, unzip the IO package and copy the connectors as `connectors` in the pulsar distribution.
 
 ```shell
 $ tar xf /path/to/apache-pulsar-io-connectors-<release>-bin.tar.gz
@@ -32,24 +32,24 @@ $ tar xf /path/to/apache-pulsar-io-connectors-<release>-bin.tar.gz
 $ mv apache-pulsar-io-connectors-<release>/connectors connectors
 $ ls connectors
 pulsar-io-aerospike-<release>.nar
-pulsar-io-cassandra-<release>.nar 
-pulsar-io-kafka-<release>.nar     
-pulsar-io-kinesis-<release>.nar   
-pulsar-io-rabbitmq-<release>.nar  
+pulsar-io-cassandra-<release>.nar
+pulsar-io-kafka-<release>.nar
+pulsar-io-kinesis-<release>.nar
+pulsar-io-rabbitmq-<release>.nar
 pulsar-io-twitter-<release>.nar
 ```
 
-#### Validate Pub/Sub and Java Functions
+### Validate Pub/Sub and Java Functions
 
-1. Open one terminal to start a standalone cluster.
+1. Open a terminal to start a standalone cluster.
 
 ```shell
 $ bin/pulsar standalone
 ```
 
-when you started the standalone cluster, there are a few things to example:
+When you start a standalone cluster, there are a few things to check.
 
-a) the standalone cluster should be able to locate all the connectors. you should be able to see following logging information.
+a) The standalone cluster is able to locate all the connectors. The following logging information should be displayed.
 
 ```shell
 Found connector ConnectorDefinition(name=kinesis, description=Kinesis sink connector, sourceClass=null, sinkClass=org.apache.pulsar.io.kinesis.KinesisSink) from /Users/sijie/tmp/apache-pulsar-2.1.0-incubating/./connectors/pulsar-io-kinesis-2.1.0-incubating.nar
@@ -59,9 +59,7 @@ Found connector ConnectorDefinition(name=cassandra, description=Writes data into
 Found connector ConnectorDefinition(name=aerospike, description=Aerospike database sink, sourceClass=null, sinkClass=org.apache.pulsar.io.aerospike.AerospikeStringSink) from /Users/sijie/tmp/apache-pulsar-2.1.0-incubating/./connectors/pulsar-io-aerospike-2.1.0-incubating.nar
 ```
 
-b) (since pulsar 2.1) the standalone should start bookkeeper table service as well.
-
-example output:
+b) (since Pulsar 2.1 release) The standalone starts bookkeeper table service. The output is similar as follows:
 
 ```shell
 12:12:26.099 [main] INFO  org.apache.pulsar.zookeeper.LocalBookkeeperEnsemble - 'default' namespace for table service : namespace_name: "default"
@@ -87,15 +85,70 @@ default_stream_conf {
 }
 ```
 
-c) functions worker is started correctly.
-
-example output:
+c) Functions worker is started correctly. The output is similar as follows:
 
 ```shell
-12:12:31.647 [pulsar-external-listener-70-1] INFO  org.apache.pulsar.functions.worker.MembershipManager - Worker c-standalone-fw-localhost-6750:localhost:6750 became the leader.
+14:28:24.101 [main] INFO  org.apache.pulsar.functions.worker.WorkerService - Starting worker c-standalone-fw-localhost-8080...
+14:28:24.907 [main] INFO  org.apache.pulsar.functions.worker.WorkerService - Worker Configs: {
+  "workerId" : "c-standalone-fw-localhost-8080",
+  "workerHostname" : "localhost",
+  "workerPort" : 8080,
+  "workerPortTls" : 6751,
+  "jvmGCMetricsLoggerClassName" : null,
+  "numHttpServerThreads" : 8,
+  "connectorsDirectory" : "./connectors",
+  "functionMetadataTopicName" : "metadata",
+  "functionWebServiceUrl" : null,
+  "pulsarServiceUrl" : "pulsar://127.0.0.1:6650",
+  "pulsarWebServiceUrl" : "http://127.0.0.1:8080",
+  "clusterCoordinationTopicName" : "coordinate",
+  "pulsarFunctionsNamespace" : "public/functions",
+  "pulsarFunctionsCluster" : "standalone",
+  "numFunctionPackageReplicas" : 1,
+  "downloadDirectory" : "/tmp/pulsar_functions",
+  "stateStorageServiceUrl" : "bk://127.0.0.1:4181",
+  "functionAssignmentTopicName" : "assignments",
+  "schedulerClassName" : "org.apache.pulsar.functions.worker.scheduler.RoundRobinScheduler",
+  "failureCheckFreqMs" : 30000,
+  "rescheduleTimeoutMs" : 60000,
+  "initialBrokerReconnectMaxRetries" : 60,
+  "assignmentWriteMaxRetries" : 60,
+  "instanceLivenessCheckFreqMs" : 30000,
+  "clientAuthenticationPlugin" : null,
+  "clientAuthenticationParameters" : null,
+  "topicCompactionFrequencySec" : 1800,
+  "tlsEnabled" : true,
+  "tlsCertificateFilePath" : null,
+  "tlsKeyFilePath" : null,
+  "tlsTrustCertsFilePath" : null,
+  "tlsAllowInsecureConnection" : false,
+  "tlsRequireTrustedClientCertOnConnect" : false,
+  "useTls" : false,
+  "tlsHostnameVerificationEnable" : false,
+  "authenticationEnabled" : false,
+  "authenticationProviders" : null,
+  "authorizationEnabled" : false,
+  "superUserRoles" : null,
+  "properties" : { },
+  "threadContainerFactory" : null,
+  "processContainerFactory" : {
+    "javaInstanceJarLocation" : null,
+    "pythonInstanceLocation" : null,
+    "logDirectory" : null,
+    "extraFunctionDependenciesDir" : null
+  },
+  "kubernetesContainerFactory" : null,
+  "secretsProviderConfiguratorClassName" : null,
+  "secretsProviderConfiguratorConfig" : null,
+  "functionInstanceMinResources" : null,
+  "workerWebAddress" : "http://localhost:8080",
+  "functionMetadataTopic" : "persistent://public/functions/metadata",
+  "clusterCoordinationTopic" : "persistent://public/functions/coordinate",
+  "functionAssignmentTopic" : "persistent://public/functions/assignments"
+}
 ```
 
-b) sanity check before moving to next steps:
+d) Do sanity check before moving to the next step.
 
 ```shell
 // check pulsar binary port is listened correctly
@@ -106,7 +159,7 @@ $ curl -s http://localhost:8080/admin/v2/worker/cluster
 // example output
 [{"workerId":"c-standalone-fw-localhost-6750","workerHostname":"localhost","port":6750}]
 
-// check brokers 
+// check brokers
 $ curl -s http://localhost:8080/admin/v2/namespaces/public
 // example outoupt
 ["public/default","public/functions"]
@@ -122,28 +175,29 @@ $ telnet localhost 4181
 
 2. Open another terminal to submit a Java Exclamation function.
 
-First create the tenant and namespace:
+a) Create tenant and namespace.
 
 ```shell
 $ bin/pulsar-admin tenants create test
 $ bin/pulsar-admin namespaces create test/test-namespace
 ```
 
-Then create function:
+b) Create function.
 
 ```shell
 $ bin/pulsar-admin functions create --functionConfigFile examples/example-function-config.yaml --jar examples/api-examples.jar
 ```
 
-You should see `Created Successfully`.
+The following information is returned.
+ `Created Successfully`
 
-3. At the same terminal as step 2, retrieve the function config:
+3. At the same terminal as step 2, retrieve the function configuration.
 
 ```shell
 $ bin/pulsar-admin functions get --tenant test --namespace test-namespace --name example
 ```
 
-example output:
+The output is similar as follows:
 
 ```shell
 {
@@ -168,33 +222,34 @@ example output:
 }
 ```
 
-4. At the same terminal as step 3, retrieve the function status:
+4. At the same terminal as step 3, retrieve the function status.
 
 ```shell
 $ bin/pulsar-admin functions getstatus --tenant test --namespace test-namespace --name example
 ```
-
-example output:
+The output is similar as follows:
 
 ```shell
 {
-  "functionStatusList": [
-    {
-      "running": true,
-      "instanceId": "0",
-      "metrics": {
-        "metrics": {
-          "__total_processed__": {},
-          "__total_successfully_processed__": {},
-          "__total_system_exceptions__": {},
-          "__total_user_exceptions__": {},
-          "__total_serialization_exceptions__": {},
-          "__avg_latency_ms__": {}
-        }
-      },
-      "workerId": "c-standalone-fw-localhost-6750"
+  "numInstances" : 1,
+  "numRunning" : 1,
+  "instances" : [ {
+    "instanceId" : 0,
+    "status" : {
+      "running" : true,
+      "error" : "",
+      "numRestarts" : 0,
+      "numReceived" : 0,
+      "numSuccessfullyProcessed" : 0,
+      "numUserExceptions" : 0,
+      "latestUserExceptions" : [ ],
+      "numSystemExceptions" : 0,
+      "latestSystemExceptions" : [ ],
+      "averageLatency" : 0.0,
+      "lastInvocationTime" : 0,
+      "workerId" : "c-standalone-fw-localhost-8080"
     }
-  ]
+  } ]
 }
 ```
 
@@ -210,9 +265,7 @@ $ bin/pulsar-client consume -s test-sub -n 0 test_result
 $ bin/pulsar-client produce -m "test-messages-`date`" -n 10 test_src
 ```
 
-7. At the terminal of step 5, you will see the messages produced by the Exclamation function.
-
-example output:
+7. At the terminal of step 5, the messages produced by the Exclamation function is returned. The output is similar as follows:
 
 ```shell
 ----- got message -----
@@ -237,17 +290,17 @@ test-messages-Thu Jul 19 11:59:15 PDT 2018!
 test-messages-Thu Jul 19 11:59:15 PDT 2018!
 ```
 
-#### Validate Connectors
+### Validate Connectors
 
-> Make sure you have docker available at your laptop. If you don't have docker installed, you can skip this section.
+> Make sure you have docker available at your laptop. If you haven't installed docker, you can skip this section.
 
-1. Setup a cassandra cluster.
+1. Set up a cassandra cluster.
 
 ```shell
 $ docker run -d --rm  --name=cassandra -p 9042:9042 cassandra
 ```
 
-Make sure the cassandra cluster is up running.
+Make sure that the cassandra cluster is running.
 
 ```shell
 // run docker ps to find the docker process for cassandra
@@ -270,11 +323,7 @@ Status=Up/Down
 UN  172.17.0.2  103.67 KiB  256          100.0%            af0e4b2f-84e0-4f0b-bb14-bd5f9070ff26  rack1
 ```
 
-```shell
-
-```
-
-2. Create keyspace and table
+2. Create keyspace and table.
 
 Run cqlsh:
 ```shell
@@ -285,10 +334,10 @@ Use HELP for help.
 cqlsh>
 ```
 
-In the cqlsh, create keyspace `pulsar_test_keyspace` and table `pulsar_test_table`.
+In the cqlsh, create the `pulsar_test_keyspace` keyspace and the `pulsar_test_table` table.
 
 ```shell
-cqlsh> CREATE KEYSPACE pulsar_test_keyspace WITH replication = {'class':'SimpleStrategy', 'replication_factor':1}; 
+cqlsh> CREATE KEYSPACE pulsar_test_keyspace WITH replication = {'class':'SimpleStrategy', 'replication_factor':1};
 cqlsh> USE pulsar_test_keyspace;
 cqlsh:pulsar_test_keyspace> CREATE TABLE pulsar_test_table (key text PRIMARY KEY, col text);
 
@@ -306,7 +355,7 @@ configs:
     columnName: "col"
 ```
 
-4. Submit a cassandra sink
+4. Submit a cassandra sink.
 
 ```shell
 $ bin/pulsar-admin sink create --tenant public --namespace default --name cassandra-test-sink --sink-type cassandra --sinkConfigFile examples/cassandra-sink.yml --inputs test_cassandra
@@ -320,19 +369,24 @@ $ bin/pulsar-admin sink get --tenant public --namespace default --name cassandra
   "tenant": "public",
   "namespace": "default",
   "name": "cassandra-test-sink",
-  "className": "org.apache.pulsar.functions.api.utils.IdentityFunction",
-  "autoAck": true,
-  "parallelism": 1,
-  "source": {
-    "topicsToSerDeClassName": {
-      "test_cassandra": ""
+  "className": "org.apache.pulsar.io.cassandra.CassandraStringSink",
+  "inputSpecs": {
+    "test_cassandra": {
+      "isRegexPattern": false
     }
   },
-  "sink": {
-    "configs": "{\"roots\":\"cassandra\",\"keyspace\":\"pulsar_test_keyspace\",\"columnFamily\":\"pulsar_test_table\",\"keyname\":\"key\",\"columnName\":\"col\"}",
-    "builtin": "cassandra"
+  "configs": {
+    "roots": "localhost:9042",
+    "keyspace": "pulsar_test_keyspace",
+    "columnFamily": "pulsar_test_table",
+    "keyname": "key",
+    "columnName": "col"
   },
-  "resources": {}
+  "parallelism": 1,
+  "processingGuarantees": "ATLEAST_ONCE",
+  "retainOrdering": false,
+  "autoAck": true,
+  "archive": "builtin://cassandra"
 }
 ```
 
@@ -361,12 +415,12 @@ $ bin/pulsar-admin sink getstatus --tenant public --namespace default --name cas
 }
 ```
 
-5. Produce messages to the source topic
+5. Produce messages to the source topic.
 ```shell
 $ for i in {0..10}; do bin/pulsar-client produce -m "key-$i" -n 1 test_cassandra; done
 ```
 
-6. Check the sink status. It should show 11 messages are processed.
+6. Check the sink status, and 11 messages are processed.
 
 ```shell
 $ bin/pulsar-admin sink getstatus --tenant public --namespace default --name cassandra-test-sink
@@ -392,7 +446,7 @@ $ bin/pulsar-admin sink getstatus --tenant public --namespace default --name cas
 }
 ```
 
-7. Check results in cassandra
+7. Check results in cassandra.
 
 ```shell
 $ docker exec -ti cassandra cqlsh localhost
@@ -418,27 +472,28 @@ cqlsh:pulsar_test_keyspace> select * from pulsar_test_table;
 
 (11 rows)
 ```
-8. Delete the Sink
+
+8. Delete the sink.
 
 ```shell
 $ bin/pulsar-admin sink delete --tenant public --namespace default --name cassandra-test-sink
 "Deleted successfully"
 ```
 
-#### Validate Stateful Functions
+### Validate Stateful Functions
 
-Since Pulsar 2.1, Pulsar enables bookkeeper table service for stateful pulsar functions (as a developer preview).
+Since Pulsar 2.1 release, Pulsar enables bookkeeper table service for stateful Pulsar functions (as a developer preview).
 
-Here are the instructions to validate counter functions:
+The following are instructions to validate counter functions.
 
-1. Create a wordcount function
+1. Create a wordcount function.
 
 ```shell
 $ bin/pulsar-admin functions create --functionConfigFile examples/example-function-config.yaml --jar examples/api-examples.jar --name word_count --className org.apache.pulsar.functions.api.examples.WordCountFunction --inputs test_wordcount_src --output test_wordcount_dest
 "Created successfully"
 ```
 
-2. Get function info and status
+2. Get function information and status.
 
 ```shell
 $ bin/pulsar-admin functions get --tenant test --namespace test-namespace --name word_count
@@ -506,53 +561,57 @@ key 'hello' doesn't exist
 
 4. Produce the messages to source topic `test_wordcount_src`.
 
-Produce 10 messages "hello" to topic `test_wordcount_src`. The value of "hello" should be updated to 10.
+Produce 10 messages "hello" to the `test_wordcount_src` topic. The value of "hello" is updated to 10.
 
 ```shell
 $ bin/pulsar-client produce -m "hello" -n 10 test_wordcount_src
 ```
 
-Checkout the result in the terminal open at step 3.
+Checkout the result in the terminal of step 3.
 
 ```shell
-value = 10
+{
+  "key": "hello",
+  "numberValue": 10,
+  "version": 9
+}
 ```
 
-Now produce another 10 messages "hello". You will see the result is updated to 20.
+Produce another 10 messages "hello". The result is updated to 20.
 
 ```shell
 $ bin/pulsar-client produce -m "hello" -n 10 test_wordcount_src
 ```
 
-The result in the terminal open at step 3 is updated to `20`.
+The result in the terminal of step 3 is updated to `20`.
 
 ```shell
 value = 10
 value = 20
 ```
 
-### Validate RPM and DEB packages
+## Validate RPM and DEB packages
 
-#### Prepare
+### Prepare
 
-Download the RPM and DEP packages to a directory. Let's name this directory as `pulsar_validation`. We will mount this directory to a docker container so that we can validate RPM packages.
+Download the RPM and DEP packages to a directory, for example, name it as `pulsar_validation`. Mount this directory to a docker container so that we can validate RPM packages.
 
-#### Validate RPM
+### Validate RPM
 
-1. Start a centos docker to install RPM
+1. Start a centos docker to install RPM.
 
 ```shell
 $ docker run -it --rm -v `pwd`:/pulsar centos:7
 ```
 
-in centos container, go to directory `/pulsar`
+In centos container, navigate to the `/pulsar` directory.
 
 ```shell
 [root@e6c29e2b70a9 /]# cd pulsar/
 [root@e6c29e2b70a9 pulsar]# ls
 ```
 
-2. Install RPM in the centos container
+2. Install RPM in the centos container.
 
 ```shell
 # rpm -ivh apache-pulsar-client-devel-2.1.0-1_incubating.x86_64.rpm apache-pulsar-client-2.1.0-1_incubating.x86_64.rpm
@@ -564,20 +623,20 @@ Updating / installing...
 
 3. Build the go client to validate the RPM package.
 
-a) install go
+a) Install go.
 
 ```shell
 # yum install -y epel-release
 # yum install -y go git
 ```
 
-b) get pulsar go client
+b) Get Pulsar go client.
 
 ```shell
 # go get -u github.com/apache/pulsar/pulsar-client-go/pulsar
 ```
 
-c) build an example
+c) Build an example.
 
 ```shell
 # cd ~/go/src/github.com/apache/pulsar/pulsar-client-go/examples/producer/
@@ -588,22 +647,22 @@ producer  producer.go
 # ./producer
 ```
 
-#### Validate DEB
+### Validate DEB
 
-1. Start an ubuntu docker to install DEB
+1. Start an ubuntu docker to install DEB.
 
 ```shell
 $ docker run -it --rm -v `pwd`:/pulsar ubuntu:16.04
 ```
 
-in ubuntu container, go to directory `/pulsar`
+In ubuntu container, navigate to the `/pulsar` directory.
 
 ```shell
 [root@e6c29e2b70a9 /]# cd pulsar/
 [root@e6c29e2b70a9 pulsar]# ls
 ```
 
-2. Install DEB in the centos container
+2. Install DEB in the centos container.
 
 ```shell
 # apt install ./apache-pulsar-client.deb
@@ -612,7 +671,7 @@ in ubuntu container, go to directory `/pulsar`
 
 3. Build the go client to validate the DEB package.
 
-a) install go
+a) Install go.
 
 ```shell
 # apt-get update
@@ -625,13 +684,13 @@ a) install go
 # export PATH=$PATH:$GOROOT/bin
 ```
 
-b) get pulsar go client
+b) Get pulsar go client.
 
 ```shell
 # go get -u github.com/apache/pulsar/pulsar-client-go/pulsar
 ```
 
-c) build an example
+c) Build an example.
 
 ```shell
 # cd ~/go/src/github.com/apache/pulsar/pulsar-client-go/examples/producer/
