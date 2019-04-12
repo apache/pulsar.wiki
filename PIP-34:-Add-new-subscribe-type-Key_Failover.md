@@ -7,6 +7,8 @@
 ## Motivation
 At present, there are 3 kinds of subscription modes: exclusive, shared, and failover. Shared mode subscription is used a lot, because consumers could effectively parallel consume messages of same partition.  But using shared mode will not keep the message order of same key, It would be good to leverage share mode, while also keeping the ordering of messages.
 
+A failover type subscription with muti-partitions could partly solve the issue. but the consumer number is tied with partition number, we could not add consumer to quick up message dispatch.
+
 This Proposal trying to introduce a new subscribe type Key_Failover to extend shared type. By Key_Failover, one partition could have several consumers to parallel consume messages, while all messages with the same key will be dispatched to only one consumer.
 
 ## Proposal and changes
