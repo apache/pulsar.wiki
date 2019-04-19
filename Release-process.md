@@ -365,6 +365,8 @@ git add versioned_docs/version-<release-version>
 
 8. Once the build is done, the new website should be automatically published. Open https://pulsar.apache.org in your browsers to verify all the changes are alive.
 
+9. Publish the release on GitHub, copying the same release notes: https://github.com/apache/pulsar/releases
+
 #### 15. Announce the release
 
 Once the release artifacts are available in the Apache Mirrors and the website is updated,
