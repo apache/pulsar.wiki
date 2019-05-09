@@ -8,6 +8,7 @@ We encourage to document any big change or feature or any addition to public use
 *Next Proposal Number: 36*
 
 ### Proposed
+* [[PIP 36: Max Message Size]]
 * [[PIP 35: Improve topic lookup for topics that have high number of partitions]]
 * [[PIP 34: Add new subscribe type Key_Failover]]
 * [[PIP 33: Replicated subscriptions]]
