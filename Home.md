@@ -5,9 +5,9 @@
 
 We encourage to document any big change or feature or any addition to public user APIs through a design document to be discussed with the community.
 
-*Next Proposal Number: 37*
 
 ### Proposed
+* [[PIP 37: Large message size handling in Pulsar]]
 * [[PIP 36: Max Message Size]]
 * [[PIP 35: Improve topic lookup for topics that have high number of partitions]]
 * [[PIP 34: Add new subscribe type Key_Failover]]
