@@ -1,7 +1,7 @@
 
- * **Status**: Proposal
+ * **Status**: Accepted
  * **Author**: Jia Zhai
- * **Pull Request**: 
+ * **Pull Request**: https://github.com/apache/pulsar/pull/4079
  * **Mailing List discussion**:
 
 ## Motivation
