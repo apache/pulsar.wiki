@@ -10,7 +10,6 @@ We encourage to document any big change or feature or any addition to public use
 * [[PIP 37: Large message size handling in Pulsar]]
 * [[PIP 36: Max Message Size]]
 * [[PIP 35: Improve topic lookup for topics that have high number of partitions]]
-* [[PIP 34: Add new subscribe type Key_Failover]]
 * [[PIP 33: Replicated subscriptions]]
 * [[PIP 32: Go Function API, Instance and LocalRun]]
 * [[PIP 31: Transaction Support]]
@@ -19,6 +18,7 @@ We encourage to document any big change or feature or any addition to public use
 * [[PIP 21: Pulsar Edge Component]]
 
 ### Accepted
+* [[PIP 34: Add new subscribe type Key_Failover]]
 * [[PIP 30: change authentication provider API to support mutual authentication]]
 * [[PIP 29: One package for both pulsar-client and pulsar-admin]]
 * [[PIP 27: Add checklist in github pull request template]]
