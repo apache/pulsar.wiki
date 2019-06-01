@@ -375,7 +375,7 @@ we need to announce the release.
 Send an email on these lines:
 
 ```
-To: dev@pulsar.apache.org, user@pulsar.apache.org, announce@apache.org
+To: dev@pulsar.apache.org, users@pulsar.apache.org, announce@apache.org
 Subject: [ANNOUNCE] Apache Pulsar 2.X.0 released
 
 The Apache Pulsar team is proud to announce Apache Pulsar version 2.X.0.
