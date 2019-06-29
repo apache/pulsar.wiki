@@ -7,6 +7,7 @@ We encourage to document any big change or feature or any addition to public use
 
 
 ### Proposed
+* [[PIP 38: Batch Receiving Messages]]
 * [[PIP 37: Large message size handling in Pulsar]]
 * [[PIP 36: Max Message Size]]
 * [[PIP 35: Improve topic lookup for topics that have high number of partitions]]
