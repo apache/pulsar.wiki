@@ -213,13 +213,13 @@ public class BatchReceivePolicy {
      * Max size of messages: 10MB
      * Timeout: 100ms
      */
-  	public static final BatchReceivePolicy DEFAULT_POLICY = new BatchReceivePolicy(
-            100, 1024 * 1024 * 10, 100, TimeUnit.MILLISECONDS);
+    public static final BatchReceivePolicy DEFAULT_POLICY = new BatchReceivePolicy(
+        100, 1024 * 1024 * 10, 100, TimeUnit.MILLISECONDS);
   
-  	/**
+    /**
      * Max number of message for a single batch receive, 0 or negative means no limit.
      */
-  	private int maxNumMessages;
+    private int maxNumMessages;
   
     /**
      * Max size of message for a single batch receive, 0 or negative means no limit.
