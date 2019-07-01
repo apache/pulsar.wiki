@@ -9,11 +9,11 @@ At present, there are 3 kinds of subscription modes: exclusive, shared, and fail
 
 A failover type subscription with muti-partitions could partly solve the issue. but the consumer number is tied with partition number, we could not add consumer to quick up message dispatch.
 
-This Proposal trying to introduce a new subscribe type Key_Failover to extend shared type. By Key_Failover, one partition could have several consumers to parallel consume messages, while all messages with the same key will be dispatched to only one consumer.
+This Proposal trying to introduce a new subscribe type Key_shared to extend shared type. By Key_shred, one partition could have several consumers to parallel consume messages, while all messages with the same key will be dispatched to only one consumer.
 
 ## Proposal and changes
 
-The main idea is to bring a hash routing layer in new Key_Failover dispatcher. Each consumer in the Key_Failover subscription serves its own ranges of hash value. And when a message needs to be dispatched to a consumer, dispatcher first get the Key of message, do the hash for the key, and send this message to the consumer that serves this hash value.
+The main idea is to bring a hash routing layer in new Key_Shared dispatcher. Each consumer in the Key_Shared subscription serves its own ranges of hash value. And when a message needs to be dispatched to a consumer, dispatcher first get the Key of message, do the hash for the key, and send this message to the consumer that serves this hash value.
 
 The main work is on the hash layer and the new dispatcher.
 
@@ -51,7 +51,7 @@ message CommandSubscribe {
 		Exclusive = 0;
 		Shared    = 1;
 		Failover  = 2;
-		Key_Failover = 3; // add new type here < ==
+		Key_Shared = 3; // add new type here < ==
 	}
 
 message MessageMetadata {
@@ -61,7 +61,7 @@ message MessageMetadata {
 
 ### add a new dispatcher in broker side.
 
-KeyFailoverDispatcherMultipleConsumers.
+PersistentStickyKeyDispatcherMultipleConsumers.
 The main methods will include:
 ```
 void addConsumer(Consumer consumer) throws BrokerServiceException {
