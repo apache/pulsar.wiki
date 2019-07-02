@@ -185,7 +185,7 @@ $ bin/pulsar-admin namespaces create test/test-namespace
 b) Create function.
 
 ```shell
-$ bin/pulsar-admin functions create --functionConfigFile examples/example-function-config.yaml --jar examples/api-examples.jar
+$ bin/pulsar-admin functions create --function-config-file examples/example-function-config.yaml --jar examples/api-examples.jar
 ```
 
 The following information is returned.
