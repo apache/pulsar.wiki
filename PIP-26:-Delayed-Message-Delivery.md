@@ -1,7 +1,7 @@
 # PIP-26: Delayed Message Delivery
 * Status: Proposed
-* Author: [Penghui Li](https://github.com/codelipenghui), [Jia Zhai](https://github.com/zhaijack)
-* Pull Request: [#2375](https://github.com/apache/pulsar/issues/2375)
+* Author: [Penghui Li](https://github.com/codelipenghui), [Jia Zhai](https://github.com/jiazhai)
+* Pull Request: [#2375](https://github.com/apache/pulsar/issues/2375), [#4062](https://github.com/apache/pulsar/pull/4062)
 * Mailing List Discussion: https://lists.apache.org/thread.html/977a8042581819769809f298bd2a2e9fd6b78598792c98069eb691e5@%3Cdev.pulsar.apache.org%3E
 * Release: N/A
 
@@ -15,10 +15,10 @@ Delayed messages publish example in client side:
 
 ```java
 // message to be delivered at the configured delay interval
-producer.newMessage().delayAt(3L, TimeUnit.Minute).value("Hello Pulsar!").send();
+producer.newMessage().deliverAfter(3L, TimeUnit.Minute).value("Hello Pulsar!").send();
 
 // message to be delivered at the configure time.
-producer.newMessage().scheduleAt(new Date(2018, 10, 31, 23, 00, 00))
+producer.newMessage().deliverAt(new Date(2018, 10, 31, 23, 00, 00))
 ```
 
 To enable or disable delay message feature:
