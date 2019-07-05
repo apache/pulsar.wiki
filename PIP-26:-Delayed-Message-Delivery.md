@@ -18,7 +18,7 @@ Delayed messages publish example in client side:
 producer.newMessage().deliverAfter(3L, TimeUnit.Minute).value("Hello Pulsar!").send();
 
 // message to be delivered at the configure time.
-producer.newMessage().deliverAt(new Date(2018, 10, 31, 23, 00, 00))
+producer.newMessage().deliverAt((new Date(2018, 10, 31, 23, 00, 00)).getTime())
 ```
 
 To enable or disable delay message feature:
