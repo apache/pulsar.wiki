@@ -36,11 +36,11 @@ proxyLogLevel=0
 ```
 Log Example could be:
 
-**producer**:
-[pulsar-discovery-io-2-1] INFO org.apache.pulsar.proxy.server.ProxyConnection - [**C:10.194.243.2:55605**, id: 0x6a4fabee, L:/10.194.243.83:45603 - R:10.194.243.97:6650, **3ms**, **T:tenant/namespace/topic**] **This is a test msg**
+```
+07:27:28.930 [pulsar-discovery-io-2-27] INFO  org.apache.pulsar.proxy.server.ParserProxyHandler - frontendconn:[/clientip:port/proxyip:port] cmd:SEND msg:[11914] my-message
 
-**consumer**:
-[pulsar-discovery-io-2-1] INFO  org.apache.pulsar.proxy.server.ProxyConnection - [**C:10.194.243.2:55605**, id: 0x6a4fabee, L:/10.194.243.83:45603 - R:10.194.243.97:6650, **3ms**, **T:tenant/namespace/topic**] **subscriptionA**
+07:50:33.179 [pulsar-discovery-io-2-2] INFO org.apache.pulsar.proxy.server.ParserProxyHandler - backendconn:[/brokerip:port/proxyip:port] cmd:MESSAGE msg:[1396163] msg
+```
 
 C: stands for Client
 3ms: response time
