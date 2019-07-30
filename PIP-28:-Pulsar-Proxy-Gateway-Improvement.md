@@ -1,6 +1,6 @@
-* Status: **discussion**
+* Status: **Implemented**
 * Author: [Samuel Sun](https://github.com/foreversunyao)
-* Pull Request: 
+* Pull Request: [3915](https://github.com/apache/pulsar/pull/3915)
 * Mailing List Discussion: 
 * Release: N/A
 
@@ -26,7 +26,14 @@ What we will have in proxy log for each request to Proxy from client:
  - **msg body** could be plain text after decryption
  
 And also a new config for enable/disable msg body
-
+- proxyLogLevel in proxy.conf
+```
+// Proxy log level, default is 0.
+// 0: Do not log any tcp channel info
+// 1: Parse and log any tcp channel info and command info without message bod
+// 2: Parse and log channel info, command info and message body
+proxyLogLevel=0
+```
 Log Example could be:
 
 **producer**:
