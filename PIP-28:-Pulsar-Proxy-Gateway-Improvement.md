@@ -42,10 +42,6 @@ Log Example could be:
 07:50:33.179 [pulsar-discovery-io-2-2] INFO org.apache.pulsar.proxy.server.ParserProxyHandler - backendconn:[/brokerip:port/proxyip:port] cmd:MESSAGE msg:[1396163] msg
 ```
 
-C: stands for Client
-3ms: response time
-T: stands for Topic
-
 ## code
 Potential mainly change these codes:
 
