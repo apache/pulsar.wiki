@@ -2,7 +2,7 @@
 * Author: [Samuel Sun](https://github.com/foreversunyao)
 * Pull Request: [3915](https://github.com/apache/pulsar/pull/3915)
 * Mailing List Discussion: 
-* Release: N/A
+* Release: 2.4.0
 
 ## Motivation
 
