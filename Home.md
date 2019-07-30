@@ -18,11 +18,11 @@ We encourage to document any big change or feature or any addition to public use
 * [[PIP 21: Pulsar Edge Component]]
 
 ### Accepted
-* [[PIP 28: Pulsar Proxy Gateway Improvement]]
 * [[PIP 34: Add new subscribe type Key_shared]]
 * [[PIP 30: change authentication provider API to support mutual authentication]]
 * [[PIP 29: One package for both pulsar-client and pulsar-admin]]
 * [[PIP 27: Add checklist in github pull request template]]
+* [[PIP 28: Pulsar Proxy Gateway Improvement]]
 * [[PIP 25: Token based authentication]]
 * [[PIP 24: Simplify memory settings]]
 * [[PIP 23: Message Tracing By Interceptors]]
