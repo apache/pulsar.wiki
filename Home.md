@@ -14,11 +14,11 @@ We encourage to document any big change or feature or any addition to public use
 * [[PIP 33: Replicated subscriptions]]
 * [[PIP 32: Go Function API, Instance and LocalRun]]
 * [[PIP 31: Transaction Support]]
-* [[PIP 28: Pulsar Proxy Gateway Improvement]]
 * [[PIP 26: Delayed Message Delivery]]
 * [[PIP 21: Pulsar Edge Component]]
 
 ### Accepted
+* [[PIP 28: Pulsar Proxy Gateway Improvement]]
 * [[PIP 34: Add new subscribe type Key_shared]]
 * [[PIP 30: change authentication provider API to support mutual authentication]]
 * [[PIP 29: One package for both pulsar-client and pulsar-admin]]
