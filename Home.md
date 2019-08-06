@@ -7,6 +7,7 @@ We encourage to document any big change or feature or any addition to public use
 
 
 ### Proposed
+* [[PIP 39: System Events]]
 * [[PIP 38: Batch Receiving Messages]]
 * [[PIP 37: Large message size handling in Pulsar]]
 * [[PIP 36: Max Message Size]]
