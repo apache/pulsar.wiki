@@ -7,6 +7,7 @@ We encourage to document any big change or feature or any addition to public use
 
 
 ### Proposed
+* [[PIP 41: Pluggable Protocol Handler]]
 * [[PIP 40: Pulsar Manager]]
 * [[PIP 39: Namespace Change Events]]
 * [[PIP 38: Batch Receiving Messages]]
