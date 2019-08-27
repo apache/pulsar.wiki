@@ -7,6 +7,7 @@ We encourage to document any big change or feature or any addition to public use
 
 
 ### Proposed
+* [[PIP 42: KoP - Kafka on Pulsar]]
 * [[PIP 41: Pluggable Protocol Handler]]
 * [[PIP 40: Pulsar Manager]]
 * [[PIP 39: Namespace Change Events]]
