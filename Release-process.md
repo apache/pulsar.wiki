@@ -86,8 +86,8 @@ After the build, there will be 4 generated artifacts:
 
  * `distribution/server/target/apache-pulsar-2.X.0-bin.tar.gz`
  * `distribution/server/target/apache-pulsar-2.X.0-src.tar.gz`
- * `distribution/io/target/apache-pulsar-io-connectors-2.X.0-bin.tar.gz`
  * `distribution/offloaders/target/apache-pulsar-offloaders-2.X.0-bin.tar.gz`
+ * directory `distribution/io/target/apache-pulsar-io-connectors-2.4.1-bin` contains all io connect nars
 
 Inspect the artifacts:
  * Unpack both of them
