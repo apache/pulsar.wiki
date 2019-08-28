@@ -145,6 +145,7 @@ Upload the artifacts to ASF Nexus:
 ```shell
 export APACHE_USER=$USER
 export APACHE_PASSWORD=$MY_PASSWORD
+export GPG_TTY=$(tty)
 mvn deploy -DskipTests -Papache-release --settings .travis/settings.xml
 ```
 
