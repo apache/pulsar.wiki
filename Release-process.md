@@ -347,6 +347,7 @@ cd site2/website
 3. Cut a new version of the documentation.
 
 ```shell
+yarn install
 yarn run version <release-version>
 ```
 
