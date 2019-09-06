@@ -7,6 +7,7 @@ We encourage to document any big change or feature or any addition to public use
 
 
 ### Proposed
+* [[PIP 44: Separate schema compatibility checker for producer and consumer]]
 * [[PIP 43: producer send message with different schema]]
 * [[PIP 42: KoP - Kafka on Pulsar]]
 * [[PIP 41: Pluggable Protocol Handler]]
