@@ -320,7 +320,7 @@ a `ReplicatedSubscriptionsUpdate`:
 
 The "update" marker is written locally and replicated everywhere.
 
-When a broker in the target region will receive the marker message to
+When a broker in the target region receives the marker message to
 update the subscription, it will move the mark-delete cursor to the new
 message id for the specific region.
 
