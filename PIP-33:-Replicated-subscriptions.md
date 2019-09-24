@@ -40,7 +40,7 @@ an application to have the ability to failover consumers from one
 region to another.
 
 During this failover event, a consumer should be able to restart
-consumer from where it left off in the previous region.
+consuming from where it left off in the previous region.
 
 Given that for the very nature of async replication, having the
 exact position will be impossible, in most cases restarting "close"
