@@ -13,18 +13,18 @@ asynchronously replicated across multiple geographical regions.
 
 ## Current state of affairs
 
-Pulsar support geo-replication feature, in which a topic can be
+Pulsar supports geo-replication feature, in which a topic can be
 configured to be replicated across N regions, (eg: `us-west`, `us-east`
 and `eu-central`).
 
 The topic is presented as a virtual "global" entity in which messages
-can be published and consumer from any of the configured cluster.
+can be published and consumed from any of the configured cluster.
 
 The only limitation is that subscriptions are currently "local" to the
 cluster in which they are created. That is, no state for the subscription
 is transferred across regions.
 
-If a consumer reconnects to a new region it will trigger the creation of a
+If a consumer reconnects to a new region, it will trigger the creation of a
 new unrelated subscription, albeit with the same name. This subscription
 will be created at the end of the topic in the new region (or at the
 beginning, depending on configuration) and at the same time, the
