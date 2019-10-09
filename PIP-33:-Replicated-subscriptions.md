@@ -1,9 +1,9 @@
 
-* **Status**: Proposal
+* **Status**: Merged
 * **Author**: Ivan Kelly, Matteo Merli
 * **Pull Request**:
 * **Mailing List discussion**:
-* **Release**:
+* **Release**: 2.4.0
 
 ## Goal
 
