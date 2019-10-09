@@ -1,5 +1,10 @@
 
-# PIP-45 - Pluggable metadata interface
+* **Status**: Proposal
+* **Author**: Matteo Merli
+* **Pull Request**:
+* **Mailing List discussion**:
+* **Release**:
+
 
 ## Goals
 
