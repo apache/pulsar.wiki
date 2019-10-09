@@ -17,11 +17,11 @@ We encourage to document any big change or feature or any addition to public use
 * [[PIP 38: Batch Receiving Messages]]
 * [[PIP 37: Large message size handling in Pulsar]]
 * [[PIP 35: Improve topic lookup for topics that have high number of partitions]]
-* [[PIP 33: Replicated subscriptions]]
 * [[PIP 31: Transaction Support]]
 * [[PIP 21: Pulsar Edge Component]]
 
 ### Accepted
+* [[PIP 33: Replicated subscriptions]]
 * [[PIP 36: Max Message Size]]
 * [[PIP 34: Add new subscribe type Key_shared]]
 * [[PIP 32: Go Function API, Instance and LocalRun]]
