@@ -19,4 +19,4 @@ Currently the proxy is used simply to forward messages to brokers but it has the
 
 A variety of clients would be able to interact with a Pulsar cluster via the proxy.  More than one proxy can also be run for load balancing purposes.
 
-![](https://www.lucidchart.com/publicSegments/view/f25f479f-12a5-457e-b9fb-e9eef6afe387/image.png)
+![](https://www.lucidchart.com/publicSegments/view/38808e25-cc3e-4bb3-81fa-676ddff82fe6/image.jpeg)
