@@ -10,7 +10,7 @@ Currently the proxy is used simply to forward messages to brokers but it has the
 
 **Initial design goals:**
 
-* Support different methods to publish and consume such as via http
+* Support different methods to publish and consume such as via HTTP/REST
 * Support different wire protocol from other messaging/streaming systems.  For example, allowing users to use Apache Kafka producers and consumers to be able to produce and consume messages from an Apache Pulsar cluster. When can support a wide variety of wire protocols but I think we should prioritize the following ones:
   1. Apache Kafka
   2. MQTT
