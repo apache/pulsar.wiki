@@ -14,3 +14,7 @@ Currently the proxy is used simply to forward messages to brokers but it has the
 * Support different wire protocol from other messaging/streaming systems.  For example, allowing users to use Apache Kafka producers and consumers to be able to produce and consume messages from an Apache Pulsar cluster. When can support a wide variety of wire protocols but I think we should prioritize the following ones:
   1. Apache Kafka
   2. MQTT
+
+## Architecture
+
+![](https://www.lucidchart.com/documents/embeddedchart/60a399ed-6ea6-416d-8047-350718d41085)
