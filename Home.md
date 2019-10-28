@@ -7,6 +7,7 @@ We encourage to document any big change or feature or any addition to public use
 
 
 ### Proposed
+* [[PIP 47: Time Based Release Plan]]
 * [[PIP 46: Next-gen Proxy]]
 * [[PIP 45: Pluggable metadata interface]]
 * [[PIP 44: Separate schema compatibility checker for producer and consumer]]
