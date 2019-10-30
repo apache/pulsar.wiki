@@ -7,6 +7,7 @@ We encourage to document any big change or feature or any addition to public use
 
 
 ### Proposed
+* [[PIP 49: Permission levels and inheritance]]
 * [[PIP 48: hierarchical admin api]]
 * [[PIP 47: Time Based Release Plan]]
 * [[PIP 46: Next-gen Proxy]]
