@@ -1,5 +1,3 @@
-# PIP 47: hierarchical admin api
-
 - Status: Draft
 - Author: [Florentin Dubois](https://github.com/FlorentinDUBOIS) ([@FlorentinDUBOIS](https://twitter.com/FlorentinDUBOIS)), [Steven Le Roux](https://github.com/StevenLeRoux) ([@GwinizDu](https://twitter.com/GwinizDu)) 
 - Pull request:
