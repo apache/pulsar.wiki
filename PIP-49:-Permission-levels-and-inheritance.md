@@ -1,7 +1,5 @@
-# PIP 49: Permission levels and inheritance
-
 - Status: Draft
-- Author: Xiaolong Ran
+- Author: [Xiaolong Ran](https://github.com/wolfstudy)([@wolf4j](https://twitter.com/wolf4j1))
 - Pull request:
 - Mailing list discussion:
 - Release:
