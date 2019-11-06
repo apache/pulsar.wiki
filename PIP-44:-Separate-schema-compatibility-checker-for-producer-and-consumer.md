@@ -1,4 +1,4 @@
-* **Status**: Drafting
+* **Status**: Adopted, Release 2.5.0
 * **Author**: Bo Cong, Penghui Li
 * **Pull Request**: 
 * **Mailing List discussion**:
