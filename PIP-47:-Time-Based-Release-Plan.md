@@ -84,6 +84,6 @@ Feature releases will be a minor release by default (e.g. 2.3.0 => 2.4.0) - unle
 The proposed schedule for Apache Pulsar is shown below.
 
 - December 2019 - March 2020
-- March 2020 - July 2020
-- July 2020 - November 2020
-- November 2020 - February 2021
+- March 2020 - June 2020
+- June 2020 - September 2020
+- December 2020 - December 2020
