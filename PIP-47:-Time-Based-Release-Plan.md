@@ -86,4 +86,4 @@ The proposed schedule for Apache Pulsar is shown below.
 - December 2019 - March 2020
 - March 2020 - June 2020
 - June 2020 - September 2020
-- December 2020 - December 2020
+- September 2020 - December 2020
