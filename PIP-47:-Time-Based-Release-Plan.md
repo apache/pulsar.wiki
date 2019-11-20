@@ -1,4 +1,4 @@
-- Status: Draft
+- Status: Adopted
 - Author: Xiaolong Ran
 - Pull request:
 - Mailing list discussion:
