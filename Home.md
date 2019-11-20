@@ -10,7 +10,6 @@ We encourage to document any big change or feature or any addition to public use
 * [[PIP 50: Package Management]]
 * [[PIP 49: Permission levels and inheritance]]
 * [[PIP 48: hierarchical admin api]]
-* [[PIP 47: Time Based Release Plan]]
 * [[PIP 46: Next-gen Proxy]]
 * [[PIP 45: Pluggable metadata interface]]
 * [[PIP 42: KoP - Kafka on Pulsar]]
@@ -22,6 +21,7 @@ We encourage to document any big change or feature or any addition to public use
 * [[PIP 21: Pulsar Edge Component]]
 
 ### Accepted
+* [[PIP 47: Time Based Release Plan]]
 * [[PIP 44: Separate schema compatibility checker for producer and consumer]]
 * [[PIP 43: producer send message with different schema]]
 * [[PIP 40: Pulsar Manager]]
