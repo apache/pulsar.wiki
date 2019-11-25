@@ -241,7 +241,7 @@ git tag -u $USER@apache.org v2.X.0 -m 'Release v2.X.0'
 git push origin v2.X.0
 ```
 
-Promote the artifacts on the release location:
+Promote the artifacts on the release location(repo https://dist.apache.org/repos/dist/release limited to PMC, You may need a PMC member's help if you are not one):
 ```shell
 svn move https://dist.apache.org/repos/dist/dev/pulsar/pulsar-2.X.0-candidate-1 \
          https://dist.apache.org/repos/dist/release/pulsar/pulsar-2.X.0
