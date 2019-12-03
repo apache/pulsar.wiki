@@ -7,6 +7,7 @@ We encourage to document any big change or feature or any addition to public use
 
 
 ### Proposed
+* [[PIP 51: Tenant policy support]]
 * [[PIP 50: Package Management]]
 * [[PIP 49: Permission levels and inheritance]]
 * [[PIP 48: hierarchical admin api]]
