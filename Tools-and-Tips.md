@@ -1,5 +1,9 @@
 This page documents the tools that Pulsar PMC used for project management.
 
+### Gitbox
+
+Committers can use [Gitbox](https://gitbox.apache.org/setup/) to link their Github accounts with Apache Ids.
+
 ### Github
 
 Github is used for issue and pull request management.
