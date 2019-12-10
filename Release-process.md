@@ -263,9 +263,11 @@ will now be made available on Maven central.
 
 #### 11. Publish Docker Images
 
-- a) Trigger the [pulsar-release-binaries](https://builds.apache.org/job/pulsar-release-binaries/) with the tag name.
-- b) once it is done, check https://hub.docker.com/r/apachepulsar/pulsar/tags/ to make sure the docker image is published.
-- c) try to run `docker pull apachepulsar/pulsar:<tag>` to fetch the image, run the docker in standalone mode and make sure the docker image is okay.
+- a) Run `cd $PULSAR_HOME/docker && ./build.sh` build docker images.
+- b) Run `cd $PULSAR_HOME/docker && ./publish.sh` publish all images, once it is done,  check https://hub.docker.com/r/apachepulsar/pulsar/tags/ to make sure the docker image is published.
+- c) Try to run `docker pull apachepulsar/pulsar:<tag>` to fetch the image, run the docker in standalone mode and make sure the docker image is okay.
+
+> Note: ask Matteo or Sijie for adding you as a maintainer for publishing the docker images
 
 #### 12. Publish Python Clients
 
@@ -273,7 +275,7 @@ will now be made available on Maven central.
 >
 > 1. you need to create an account on PyPI: https://pypi.org/project/pulsar-client/
 >
-> 2. ask Matteo or Sijie for adding you as a maintainer for pulsar-client on PyPI
+> 2. ask Matteo or Sijie for adding you as a maintainer for pulsar-docker on PyPI
 
 ##### Linux
 
@@ -291,7 +293,7 @@ Run following command to push the built wheel files.
 
 ```shell
 $ cd pulsar-client-cpp/python/wheelhouse
-
+$ pip install twine
 $ twine upload pulsar_client-*.whl
 ```
 
@@ -348,6 +350,8 @@ cd site2/website
 yarn install
 yarn run version <release-version>
 ```
+
+> Note: once it is done, the `versions.json` will be fixed, please move the latest version under the old version. Make sure the Algolia index works before moving 2.X.0 as the current stable.
 
 After this command, a directory `version-<release-version>` will be added under `site2/website/versioned_docs`. Then,
 
