@@ -67,6 +67,7 @@ be the final one.
 git commit -m 'Release 2.X.0' -a
 
 # Create a "candidate" tag
+export GPG_TTY=$(tty)
 git tag -u $USER@apache.org v2.X.0-candidate-1 -m 'Release v2.X.0-candidate-1'
 
 # Push both the branch and the tag to Github repo
