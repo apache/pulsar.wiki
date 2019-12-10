@@ -110,6 +110,8 @@ svn ci -m "Added gpg key for $USER"
 
 Repeat the same operation for the release KEYS file:
 
+> If you are not PMC, you can ignore it.
+
 ```shell
 svn co https://dist.apache.org/repos/dist/release/incubator/pulsar pulsar-dist-release
 cd pulsar-dist-release
