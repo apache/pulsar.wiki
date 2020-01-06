@@ -23,7 +23,8 @@ This matrix is updated with Pulsar 2.3.0 release.
 | Reader hasMessageAvailable                |  ✅   |  ✅   | ✅   |   ✅     |     ❌     |
 | Hostname verification                     |  ✅   |  ✅   |  ✅  |    ✅    |     ❌     |
 | Multi Hosts Service Url support           |  ✅     |      |    |        |            |
-
+| Multi-topics consumer                     |  ✅   |  ✅   |  ✅|    ✅    |     ❌     |
+| Topics regex consumer                     |  ✅   |  ✅   |  ✅|     ✅   |     ❌     |
 ## In progress
 
 This matrix keeps the features that are already developed (or under developing) in master, but not yet released.
@@ -31,7 +32,5 @@ This matrix keeps the features that are already developed (or under developing) 
 
 | Feature                                   | Java | C++ | Go | Python | WebSocket |
 |:------------------------------------------|:----:|:---:|:--:|:------:|:---------:|
-| Multi-topics consumer                     |  ✅   |  ✅   |    |    ✅    |     ❌     |
-| Topics regex consumer                     |  ✅   |  ✅   |  ✅|     ✅   |     ❌     |
 
 
