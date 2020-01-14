@@ -7,6 +7,7 @@ We encourage to document any big change or feature or any addition to public use
 
 
 ### Proposed
+* [[PIP 54: Acknowledgement for batch message local index]]
 * [[PIP 53: Contribute DotPulsar to Apache Pulsar]]
 * [[PIP 52: Message dispatch throttling relative to publish rate]]
 * [[PIP 51: Tenant policy support]]
