@@ -2,7 +2,7 @@
 
 # Pulsar client feature matrix
 
-This matrix is updated with Pulsar 2.3.0 release.
+This matrix is updated with Pulsar 2.5.0 release.
 
 | Feature                                   | Java  | C++  | CGo |   Go   | Python | WebSocket |
 |:------------------------------------------|:-----:|:----:|:---:|:------:|:------:|:---------:|
@@ -26,7 +26,11 @@ This matrix is updated with Pulsar 2.3.0 release.
 | Multi-topics consumer                     |  ✅   |  ✅   |  ✅|    ✅  |    ✅    |     ❌     |
 | Topics regex consumer                     |  ✅   |  ✅   |  ✅|    ✅  |     ✅   |     ❌     |
 | Key_shared                                |  ✅   |  ✅   |  ✅|    ✅  |        |     ❌     |
-|    key based batcher                     |  ✅   |        |     |       |     |     ❌     |
+| key based batcher                         |  ✅   |        |     |       |     |     ❌     |
+| Negative Acknowledge                      |  ✅   |  ✅    |  ✅  |   ✅   |     |     ❌     |
+| Delayed Delivery Messages                 |  ✅   |       |     |   ✅   |     |     ❌     |
+| Dead Letter Policy                        |  ✅   |       |    |      |     |     ❌     |
+| Interceptors                              |  ✅   |       |    |      |     |     ❌     |
 ## In progress
 
 This matrix keeps the features that are already developed (or under developing) in master, but not yet released.
