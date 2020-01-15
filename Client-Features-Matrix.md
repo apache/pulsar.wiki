@@ -4,27 +4,27 @@
 
 This matrix is updated with Pulsar 2.3.0 release.
 
-| Feature                                   | Java | C++ | Go | Python | WebSocket |
-|:------------------------------------------|:----:|:---:|:--:|:------:|:---------:|
-| Partitioned topics                        |  ✅   |  ✅  | ✅  |   ✅    |     ✅     |
-| Batching                                  |  ✅   |  ✅  | ✅  |   ✅    |     ✅     |
-| Compression                               |  ✅   |  ✅  | ✅  |   ✅    |     ✅     |
-| TLS                                       |  ✅   |  ✅  | ✅  |   ✅    |     ✅     |
-| Authentication                            |  ✅   |  ✅  | ✅  |   ✅    |     ✅     |
-| Reader API                                |  ✅   |  ✅  | ✅  |   ✅    |     ✅     |
-| Proxy Support                             |  ✅   |  ✅  | ✅  |   ✅    |     ✅     |
-| Effectively-Once                          |  ✅   |  ✅  | ✅  |   ✅    |     ❌     |
-| Schema                                    |  ✅   |  ✅   |    |    ✅    |     ❌     |
-| Consumer seek                             |  ✅   |  ✅  | ✅   |   ✅    |     ❌     |
-| Multi-topics consumer                     |  ✅   |  ✅   |  ✅  |  ✅      |     ❌     |
-| Topics regex consumer                     |  ✅   |  ✅   |  ✅  |  ✅      |     ❌     |
-| Compacted topics                          |  ✅   |  ✅  |  ✅  |   ✅    |      ❌      |
-| User defined properties producer/consumer |  ✅   |  ✅   |    |  ✅      |     ❌     |
-| Reader hasMessageAvailable                |  ✅   |  ✅   | ✅   |   ✅     |     ❌     |
-| Hostname verification                     |  ✅   |  ✅   |  ✅  |    ✅    |     ❌     |
-| Multi Hosts Service Url support           |  ✅     |      |    |        |            |
-| Multi-topics consumer                     |  ✅   |  ✅   |  ✅|    ✅    |     ❌     |
-| Topics regex consumer                     |  ✅   |  ✅   |  ✅|     ✅   |     ❌     |
+| Feature                                   | Java  | C++  | CGo |   Go   | Python | WebSocket |
+|:------------------------------------------|:-----:|:----:|:---:|:------:|:------:|:---------:|
+| Partitioned topics                        |  ✅   |  ✅  | ✅  |   ✅  |    ✅  |     ✅     |
+| Batching                                  |  ✅   |  ✅  | ✅  |   ✅  |    ✅    |     ✅     |
+| Compression                               |  ✅   |  ✅  | ✅  |   ✅  |    ✅    |     ✅     |
+| TLS                                       |  ✅   |  ✅  | ✅  |   ✅  |    ✅    |     ✅     |
+| Authentication                            |  ✅   |  ✅  | ✅  |   ✅  |    ✅    |     ✅     |
+| Reader API                                |  ✅   |  ✅  | ✅  |    ✅  |   ✅    |     ✅     |
+| Proxy Support                             |  ✅   |  ✅  | ✅  |   ✅  |    ✅    |     ✅     |
+| Effectively-Once                          |  ✅   |  ✅  | ✅  |       |    ✅    |     ❌     |
+| Schema                                    |  ✅   |  ✅   | ✅ |       |    ✅    |     ❌     |
+| Consumer seek                             |  ✅   |  ✅  | ✅   |    ✅  |   ✅    |     ❌     |
+| Multi-topics consumer                     |  ✅   |  ✅   |  ✅  |   ✅  |   ✅      |     ❌     |
+| Topics regex consumer                     |  ✅   |  ✅   |  ✅  |   ✅  |   ✅      |     ❌     |
+| Compacted topics                          |  ✅   |  ✅  |  ✅  |       |   ✅    |      ❌      |
+| User defined properties producer/consumer |  ✅   |  ✅   |  ✅  |   ✅  |   ✅      |     ❌     |
+| Reader hasMessageAvailable                |  ✅   |  ✅   | ✅   |   ✅  |    ✅     |     ❌     |
+| Hostname verification                     |  ✅   |  ✅   |  ✅  |   ✅  |     ✅    |     ❌     |
+| Multi Hosts Service Url support           |  ✅     |      |    |     |         |            |
+| Multi-topics consumer                     |  ✅   |  ✅   |  ✅|    ✅  |    ✅    |     ❌     |
+| Topics regex consumer                     |  ✅   |  ✅   |  ✅|    ✅  |     ✅   |     ❌     |
 ## In progress
 
 This matrix keeps the features that are already developed (or under developing) in master, but not yet released.
