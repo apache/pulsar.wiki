@@ -25,6 +25,8 @@ This matrix is updated with Pulsar 2.3.0 release.
 | Multi Hosts Service Url support           |  ✅     |      |    |     |         |            |
 | Multi-topics consumer                     |  ✅   |  ✅   |  ✅|    ✅  |    ✅    |     ❌     |
 | Topics regex consumer                     |  ✅   |  ✅   |  ✅|    ✅  |     ✅   |     ❌     |
+| Key_shared                                |  ✅   |  ✅   |  ✅|    ✅  |        |     ❌     |
+|    key based batcher                     |  ✅   |        |     |       |     |     ❌     |
 ## In progress
 
 This matrix keeps the features that are already developed (or under developing) in master, but not yet released.
