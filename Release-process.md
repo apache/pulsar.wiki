@@ -246,17 +246,6 @@ svn move https://dist.apache.org/repos/dist/dev/pulsar/pulsar-2.X.0-candidate-1 
          https://dist.apache.org/repos/dist/release/pulsar/pulsar-2.X.0
 ```
 
-Remove the old releases (if any). We only need the latest release there, older releases are
-available through the Apache archive:
-
-```shell
-# Get the list of releases
-svn ls https://dist.apache.org/repos/dist/release/pulsar
-
-# Delete each release (except for the last one)
-svn rm https://dist.apache.org/repos/dist/release/pulsar/pulsar-2.Y.0
-```
-
 Promote the Maven staging repository for release. Login to `https://repository.apache.org` and
 select the staging repository associated with the RC candidate that was approved. The naming
 will be like `orgapachepulsar-XYZ`. Select the repository and click on "Release". Artifacts
@@ -409,3 +398,16 @@ The Pulsar Team
 It is encouraged to write a blog post to summarize the features introduced in this release,
 especially for feature releases.
 You can follow the example [here](https://github.com/apache/pulsar/pull/2308)
+
+17. Remove old releases
+
+Remove the old releases (if any). We only need the latest release there, older releases are
+available through the Apache archive:
+
+```shell
+# Get the list of releases
+svn ls https://dist.apache.org/repos/dist/release/pulsar
+
+# Delete each release (except for the last one)
+svn rm https://dist.apache.org/repos/dist/release/pulsar/pulsar-2.Y.0
+```
