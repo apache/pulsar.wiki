@@ -677,7 +677,7 @@ a) Install go.
 # apt-get update
 # apt-get -y upgrade
 # apt-get install -y git curl gcc
-# curl -O https://storage.googleapis.com/golang/go1.9.1.linux-amd64.tar.gz
+# curl -O https://storage.googleapis.com/golang/go1.12.1.linux-amd64.tar.gz
 # tar -xvf go1.9.1.linux-amd64.tar.gz
 # mv go /usr/local
 # export GOROOT=/usr/local/go
