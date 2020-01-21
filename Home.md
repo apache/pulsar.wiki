@@ -7,7 +7,7 @@ We encourage to document any big change or feature or any addition to public use
 
 
 ### Proposed
-* [[PIP 56: Python3 Migration]] https://github.com/apache/pulsar/wiki/PIP-56:-Python3-Migration
+* [PIP 56: Python3 Migration](https://github.com/apache/pulsar/wiki/PIP-56:-Python3-Migration)
 * [[PIP 55: Refresh Authentication Credentials]]
 * [PIP 54: Acknowledgement for batch message local index](https://github.com/apache/pulsar/wiki/PIP-54:-Acknowledgement-for-local-index-of-batch-message)
 * [[PIP 53: Contribute DotPulsar to Apache Pulsar]]
