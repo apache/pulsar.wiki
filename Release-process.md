@@ -321,7 +321,7 @@ If you don't have enough spaces, you can build the python wheel file platform by
 > the swagger file update always happen under `master` branch.
 
 ```shell
-git checkout branch-2.5
+git checkout branch-2.X
 mvn -am -pl pulsar-broker install -DskipTests -Pswagger
 git checkout master
 git checkout -b fix/swagger-file
