@@ -19,11 +19,13 @@ The steps for releasing are as follows:
 8. Run the vote
 10. Promote the release
 11. Publish Docker Images
-12. Publish Python Clients
-13. Update release notes
-14. Update the site
-15. Announce the release
-16. Write a blog post for the release (optional)
+12. Publish Python 
+13. Update swagger file
+14. Update release notes
+15. Update the site
+16. Announce the release
+17. Write a blog post for the release (optional)
+18. Remove old releases
 
 ## Steps in detail
 
