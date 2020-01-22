@@ -23,8 +23,8 @@ The steps for releasing are as follows:
 13. Update swagger file
 14. Update release notes
 15. Update the site
-16. Announce the release
-17. Write a blog post for the release (optional)
+16. Announce the release 
+17. Write a blog post for the release (optional) 
 18. Remove old releases
 
 ## Steps in detail
@@ -409,13 +409,13 @@ Regards,
 The Pulsar Team
 ```
 
-17. Write a blog post for the release (optional)
+#### 17. Write a blog post for the release (optional)
 
 It is encouraged to write a blog post to summarize the features introduced in this release,
 especially for feature releases.
 You can follow the example [here](https://github.com/apache/pulsar/pull/2308)
 
-18. Remove old releases
+#### 18. Remove old releases
 
 Remove the old releases (if any). We only need the latest release there, older releases are
 available through the Apache archive:
