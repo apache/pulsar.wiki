@@ -9,7 +9,7 @@ We encourage to document any big change or feature or any addition to public use
 ### Proposed
 * [PIP 56: Python3 Migration](https://github.com/apache/pulsar/wiki/PIP-56:-Python3-Migration)
 * [[PIP 55: Refresh Authentication Credentials]]
-* [PIP 54: Acknowledgement for batch message local index](https://github.com/apache/pulsar/wiki/PIP-54:-Acknowledgement-for-local-index-of-batch-message)
+* [PIP 54: Support acknowledgement at batch index level](https://github.com/apache/pulsar/wiki/PIP-54:-Support-acknowledgment-at-batch-index-level)
 * [[PIP 53: Contribute DotPulsar to Apache Pulsar]]
 * [[PIP 52: Message dispatch throttling relative to publish rate]]
 * [[PIP 51: Tenant policy support]]
