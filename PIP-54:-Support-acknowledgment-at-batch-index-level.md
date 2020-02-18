@@ -29,38 +29,31 @@ For save resources, transfer the acked batch indexes ranges between client and b
 ### Wire protocol
 
 ```proto
-message BatchMessageIndexesAckData {
-    required MessageIdData message_id = 1;
-    required int32 batchSize = 2;
-    repeated IntRange ack_indexes = 3;
-}
-```
-
-```proto
 
 message CommandMessage {
-    repeated IntRange acked_indexes = 4;
+    repeated int64 ack_set = 4;
 }
 ```
 
 ```proto
-
-message CommandAck {
-    repeated BatchMessageIndexesAckData batch_message_ack_indexes = 8;
+message MessageIdData {
+    repeated int64 ack_set = 5;
 }
 ```
 
 ### Managed ledger data formats
 
 ```proto
-message BatchDeletedIndexRange {
-    required uint32 lowerIndex = 1;
-    required uint32 upperIndex = 2;
-}
-
-message BatchDeletedIndexInfo {
+message BatchedEntryDeletionIndexInfo {
     required NestedPositionInfo position = 1;
-    repeated BatchDeletedIndexRange batchDeletedIndexes = 2;
+    repeated int64 deleteSet = 2;
+}
+```
+
+```proto
+message ManagedCursorInfo {
+    // Store which index in the batch message has been deleted
+    repeated BatchedEntryDeletionIndexInfo batchedEntryDeletionIndexInfo = 7;
 }
 ```
 
@@ -68,9 +61,9 @@ message BatchDeletedIndexInfo {
 
 message PositionInfo {
     // Store which index in the batch message has been deleted
-    repeated BatchDeletedIndexInfo batchDeletedIndexes = 5;
+    repeated BatchedEntryDeletionIndexInfo batchedEntryDeletionIndexInfo = 5;
 }
 ```
 
 ## Configuration
-Added a flag named `batchIndexAcknowledgeEnable` in broker.conf to enable or disable the batch index acknowledgement
+Added a flag named `acknowledgmentAtBatchIndexLevelEnabled` in broker.conf to enable or disable the batch index acknowledgement
