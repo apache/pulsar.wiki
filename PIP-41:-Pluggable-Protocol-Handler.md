@@ -1,8 +1,8 @@
-* **Status**: Drafting
+* **Status**: Accepted
 * **Author**: Jia Zhai, Sijie Guo
 * **Pull Request**: 
 * **Mailing List discussion**:
-* **Release**: 
+* **Release**: 2.5.0
 
 Design Proposal: 
 
