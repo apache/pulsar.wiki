@@ -7,6 +7,7 @@ We encourage to document any big change or feature or any addition to public use
 
 
 ### Proposed
+* [[PIP 58 : Support Consumers  Set Custom Retry Delay]]
 * [[PIP 57: Improve Broker's Zookeeper Session Timeout Handling]]
 * [PIP 56: Python3 Migration](https://github.com/apache/pulsar/wiki/PIP-56:-Python3-Migration)
 * [[PIP 55: Refresh Authentication Credentials]]
@@ -20,7 +21,6 @@ We encourage to document any big change or feature or any addition to public use
 * [[PIP 46: Next-gen Proxy]]
 * [[PIP 45: Pluggable metadata interface]]
 * [[PIP 42: KoP - Kafka on Pulsar]]
-* [[PIP 41: Pluggable Protocol Handler]]
 * [[PIP 39: Namespace Change Events]]
 * [[PIP 37: Large message size handling in Pulsar]]
 * [[PIP 35: Improve topic lookup for topics that have high number of partitions]]
@@ -31,6 +31,7 @@ We encourage to document any big change or feature or any addition to public use
 * [[PIP 47: Time Based Release Plan]]
 * [[PIP 44: Separate schema compatibility checker for producer and consumer]]
 * [[PIP 43: producer send message with different schema]]
+* [[PIP 41: Pluggable Protocol Handler]]
 * [[PIP 40: Pulsar Manager]]
 * [[PIP 38: Batch Receiving Messages]]
 * [[PIP 33: Replicated subscriptions]]
