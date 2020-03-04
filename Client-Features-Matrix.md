@@ -23,7 +23,7 @@ This matrix is updated with Pulsar 2.5.0 release.
 | Reader hasMessageAvailable                |  ✅   |  ✅  |  ✅ |   ✅  |   ✅   |   ✅  |     ❌     |
 | Hostname verification                     |  ✅   |  ✅  |  ✅ |   ✅  |   ✅   |   ✅  |     ❌     |
 | Multi Hosts Service Url support           |  ✅   |      |      |       |        |        |            |
-| Key_shared                                |  ✅   |  ✅  |  ✅ |   ✅  |        |        |     ❌     |
+| Key_shared                                |  ✅   |  ✅  |  ✅ |   ✅  |        |   ✅  |     ❌     |
 | key based batcher                         |  ✅   |      |      |       |        |        |     ❌     |
 | Negative Acknowledge                      |  ✅   |  ✅  |  ✅ |   ✅  |        |   ✅  |     ❌     |
 | Delayed Delivery Messages                 |  ✅   |      |      |   ✅  |        |        |     ❌     |
