@@ -4,33 +4,31 @@
 
 This matrix is updated with Pulsar 2.5.0 release.
 
-| Feature                                   | Java  | C++  | CGo |   Go   | Python | WebSocket |
-|:------------------------------------------|:-----:|:----:|:---:|:------:|:------:|:---------:|
-| Partitioned topics                        |  ✅   |  ✅  | ✅  |   ✅  |    ✅  |     ✅     |
-| Batching                                  |  ✅   |  ✅  | ✅  |   ✅  |    ✅    |     ✅     |
-| Compression                               |  ✅   |  ✅  | ✅  |   ✅  |    ✅    |     ✅     |
-| TLS                                       |  ✅   |  ✅  | ✅  |   ✅  |    ✅    |     ✅     |
-| Authentication                            |  ✅   |  ✅  | ✅  |   ✅  |    ✅    |     ✅     |
-| Reader API                                |  ✅   |  ✅  | ✅  |    ✅  |   ✅    |     ✅     |
-| Proxy Support                             |  ✅   |  ✅  | ✅  |   ✅  |    ✅    |     ✅     |
-| Effectively-Once                          |  ✅   |  ✅  | ✅  |       |    ✅    |     ❌     |
-| Schema                                    |  ✅   |  ✅   | ✅ |       |    ✅    |     ❌     |
-| Consumer seek                             |  ✅   |  ✅  | ✅   |    ✅  |   ✅    |     ❌     |
-| Multi-topics consumer                     |  ✅   |  ✅   |  ✅  |   ✅  |   ✅      |     ❌     |
-| Topics regex consumer                     |  ✅   |  ✅   |  ✅  |   ✅  |   ✅      |     ❌     |
-| Compacted topics                          |  ✅   |  ✅  |  ✅  |       |   ✅    |      ❌      |
-| User defined properties producer/consumer |  ✅   |  ✅   |  ✅  |   ✅  |   ✅      |     ❌     |
-| Reader hasMessageAvailable                |  ✅   |  ✅   | ✅   |   ✅  |    ✅     |     ❌     |
-| Hostname verification                     |  ✅   |  ✅   |  ✅  |   ✅  |     ✅    |     ❌     |
-| Multi Hosts Service Url support           |  ✅     |      |    |     |         |            |
-| Multi-topics consumer                     |  ✅   |  ✅   |  ✅|    ✅  |    ✅    |     ❌     |
-| Topics regex consumer                     |  ✅   |  ✅   |  ✅|    ✅  |     ✅   |     ❌     |
-| Key_shared                                |  ✅   |  ✅   |  ✅|    ✅  |        |     ❌     |
-| key based batcher                         |  ✅   |        |     |       |     |     ❌     |
-| Negative Acknowledge                      |  ✅   |  ✅    |  ✅  |   ✅   |     |     ❌     |
-| Delayed Delivery Messages                 |  ✅   |       |     |   ✅   |     |     ❌     |
-| Dead Letter Policy                        |  ✅   |       |    |      |     |     ❌     |
-| Interceptors                              |  ✅   |       |    |      |     |     ❌     |
+| Feature                                   | Java  | C++  | CGo |   Go   | Python | Node.js | WebSocket |
+|:------------------------------------------|:-----:|:----:|:---:|:------:|:------:|:------:|:---------:|
+| Partitioned topics                        |  ✅   |  ✅  |  ✅ |   ✅  |   ✅   |   ✅  |     ✅     |
+| Batching                                  |  ✅   |  ✅  |  ✅ |   ✅  |   ✅   |   ✅  |     ✅     |
+| Compression                               |  ✅   |  ✅  |  ✅ |   ✅  |   ✅   |   ✅  |     ✅     |
+| TLS                                       |  ✅   |  ✅  |  ✅ |   ✅  |   ✅   |   ✅  |     ✅     |
+| Authentication                            |  ✅   |  ✅  |  ✅ |   ✅  |   ✅   |   ✅  |     ✅     |
+| Reader API                                |  ✅   |  ✅  |  ✅ |   ✅  |   ✅   |   ✅  |     ✅     |
+| Proxy Support                             |  ✅   |  ✅  |  ✅ |   ✅  |   ✅   |   ✅  |     ✅     |
+| Effectively-Once                          |  ✅   |  ✅  |  ✅ |       |   ✅   |   ✅  |     ❌     |
+| Schema                                    |  ✅   |  ✅  |  ✅ |       |   ✅   |        |     ❌     |
+| Consumer seek                             |  ✅   |  ✅  |  ✅ |   ✅  |   ✅   |        |     ❌     |
+| Multi-topics consumer                     |  ✅   |  ✅  |  ✅ |   ✅  |   ✅   |        |     ❌     |
+| Topics regex consumer                     |  ✅   |  ✅  |  ✅ |   ✅  |   ✅   |        |     ❌     |
+| Compacted topics                          |  ✅   |  ✅  |  ✅ |       |   ✅   |   ✅  |      ❌      |
+| User defined properties producer/consumer |  ✅   |  ✅  |  ✅ |   ✅  |   ✅   |   ✅  |     ❌     |
+| Reader hasMessageAvailable                |  ✅   |  ✅  |  ✅ |   ✅  |   ✅   |   ✅  |     ❌     |
+| Hostname verification                     |  ✅   |  ✅  |  ✅ |   ✅  |   ✅   |   ✅  |     ❌     |
+| Multi Hosts Service Url support           |  ✅   |      |      |       |        |        |            |
+| Key_shared                                |  ✅   |  ✅  |  ✅ |   ✅  |        |        |     ❌     |
+| key based batcher                         |  ✅   |      |      |       |        |        |     ❌     |
+| Negative Acknowledge                      |  ✅   |  ✅  |  ✅ |   ✅  |        |   ✅  |     ❌     |
+| Delayed Delivery Messages                 |  ✅   |      |      |   ✅  |        |        |     ❌     |
+| Dead Letter Policy                        |  ✅   |      |      |       |        |        |     ❌     |
+| Interceptors                              |  ✅   |      |      |       |        |        |     ❌     |
 ## In progress
 
 This matrix keeps the features that are already developed (or under developing) in master, but not yet released.
