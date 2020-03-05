@@ -7,6 +7,7 @@ We encourage to document any big change or feature or any addition to public use
 
 
 ### Proposed
+* [[PIP 59: gPRC Protocol Handler]]
 * [[PIP 58 : Support Consumers  Set Custom Retry Delay]]
 * [[PIP 57: Improve Broker's Zookeeper Session Timeout Handling]]
 * [PIP 56: Python3 Migration](https://github.com/apache/pulsar/wiki/PIP-56:-Python3-Migration)
