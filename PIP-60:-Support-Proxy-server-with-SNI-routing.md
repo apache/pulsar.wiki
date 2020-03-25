@@ -2,6 +2,7 @@
 
  * **Status**: Discussion
  * **Author**: [Rajan Dhabalia](https://github.com/rdhabalia)
+ * **Pull Request**: [#6566](https://github.com/apache/pulsar/pull/6566)
 
 ## Motivation
 
@@ -51,4 +52,11 @@ ProxyProtocol proxyProtocol; //eg: enum: ProxyProtocol.SNI
 ```
 
 #### Geo-replication
-We can also use proxy-server in geo-replication to create a proxy between two brokers. Therefore, we need similar configurations as pulsar-client into cluster metadata as well. If cluster metadata has a proxy configured then other clusters will connect to this pulsar cluster via proxy. 
+We can also use proxy-server in geo-replication to create a proxy between two brokers. Therefore, we need similar configurations as pulsar-client into cluster metadata as well. If cluster metadata has a proxy configured then other clusters will connect to this pulsar cluster via proxy. We can configure cluster-metadata with proxy-uri and protocol  using admin api/cli.
+```
+./pulsar-admin clusters create my-DMZ-cluster \
+--url http://my-dmz-broker.com:8080 \
+--broker-url-secure pulsar+ssl://my-dmz-broker.com:6651 \
+--proxy-url pulsar+ssl://my-dmz-proxy.com:4443 \
+--proxy-protocol SNI
+```
