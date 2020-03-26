@@ -12,10 +12,8 @@ We encourage to document any big change or feature or any addition to public use
 * [[PIP 58 : Support Consumers  Set Custom Retry Delay]]
 * [[PIP 57: Improve Broker's Zookeeper Session Timeout Handling]]
 * [PIP 56: Python3 Migration](https://github.com/apache/pulsar/wiki/PIP-56:-Python3-Migration)
-* [[PIP 55: Refresh Authentication Credentials]]
 * [PIP 54: Support acknowledgement at batch index level](https://github.com/apache/pulsar/wiki/PIP-54:-Support-acknowledgment-at-batch-index-level)
 * [[PIP 53: Contribute DotPulsar to Apache Pulsar]]
-* [[PIP 52: Message dispatch throttling relative to publish rate]]
 * [[PIP 51: Tenant policy support]]
 * [[PIP 50: Package Management]]
 * [[PIP 49: Permission levels and inheritance]]
@@ -28,6 +26,9 @@ We encourage to document any big change or feature or any addition to public use
 * [[PIP 21: Pulsar Edge Component]]
 
 ### Accepted
+
+* [[PIP 55: Refresh Authentication Credentials]]
+* [[PIP 52: Message dispatch throttling relative to publish rate]]
 * [[PIP 47: Time Based Release Plan]]
 * [[PIP 45: Pluggable metadata interface]]
 * [[PIP 44: Separate schema compatibility checker for producer and consumer]]
