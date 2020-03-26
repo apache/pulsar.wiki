@@ -21,8 +21,6 @@ We encourage to document any big change or feature or any addition to public use
 * [[PIP 49: Permission levels and inheritance]]
 * [[PIP 48: hierarchical admin api]]
 * [[PIP 46: Next-gen Proxy]]
-* [[PIP 45: Pluggable metadata interface]]
-* [[PIP 42: KoP - Kafka on Pulsar]]
 * [[PIP 39: Namespace Change Events]]
 * [[PIP 37: Large message size handling in Pulsar]]
 * [[PIP 35: Improve topic lookup for topics that have high number of partitions]]
@@ -31,8 +29,10 @@ We encourage to document any big change or feature or any addition to public use
 
 ### Accepted
 * [[PIP 47: Time Based Release Plan]]
+* [[PIP 45: Pluggable metadata interface]]
 * [[PIP 44: Separate schema compatibility checker for producer and consumer]]
 * [[PIP 43: producer send message with different schema]]
+* [[PIP 42: KoP - Kafka on Pulsar]]
 * [[PIP 41: Pluggable Protocol Handler]]
 * [[PIP 40: Pulsar Manager]]
 * [[PIP 38: Batch Receiving Messages]]
