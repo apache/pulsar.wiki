@@ -42,7 +42,7 @@ Users can specify the `internalListenerName` by choosing one of the `advertisedL
 
 ### Changes
 
-**1. Add two configurations in the broker.conf**
+1. Add two configurations in the broker.conf
 
 ```
 # Used to specify multiple advertised listeners for the broker. 
@@ -58,9 +58,9 @@ advertisedListeners=
 internalListenerName=
 ```
 
-**2. Use internal listener as the broker identifier in the load manager**
-**3. Use internal listener as the broker identifier in the bundle owner data**
-**4. Lookup changes**
+2. Use internal listener as the broker identifier in the load manager
+3. Use internal listener as the broker identifier in the bundle owner data
+4. Lookup changes
 
 The pulsar broker returns the right listener for a given topic according to the advertised listener name which the client uses. So we need to add a new field to the CommandLookupTopic:
 
