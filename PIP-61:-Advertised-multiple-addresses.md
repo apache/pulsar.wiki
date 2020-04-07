@@ -1,6 +1,6 @@
 ### Status
 * Current State: Under Discussion
-* Author: Shunli Gao
+* Author: Shunli Gao, Penghui Li, Sijie Guo, Jia Zhai
 * Pull request: 
 * Mailing List discussion: 
 * Release:
