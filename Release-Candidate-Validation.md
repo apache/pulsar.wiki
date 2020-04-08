@@ -649,13 +649,13 @@ producer  producer.go
 
 ### Validate DEB
 
-1. Start an ubuntu docker to install DEB.
+1. Start an debian docker to install DEB.
 
 ```shell
 $ docker run -it --rm -v `pwd`:/pulsar debian:9
 ```
 
-In ubuntu container, navigate to the `/pulsar` directory.
+In debian container, navigate to the `/pulsar` directory.
 
 ```shell
 [root@e6c29e2b70a9 /]# cd pulsar/
