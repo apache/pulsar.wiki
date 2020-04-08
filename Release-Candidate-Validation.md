@@ -652,7 +652,7 @@ producer  producer.go
 1. Start an ubuntu docker to install DEB.
 
 ```shell
-$ docker run -it --rm -v `pwd`:/pulsar ubuntu:16.04
+$ docker run -it --rm -v `pwd`:/pulsar debian:9
 ```
 
 In ubuntu container, navigate to the `/pulsar` directory.
