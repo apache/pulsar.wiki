@@ -674,9 +674,12 @@ In ubuntu container, navigate to the `/pulsar` directory.
 a) Install go.
 
 ```shell
+# apt install software-properties-common
+# add-apt-repository ppa:ubuntu-toolchain-r/test
 # apt-get update
 # apt-get -y upgrade
-# apt-get install -y git curl gcc
+# apt-get dist-upgrade
+# apt-get install -y git curl gcc libstdc++6
 # curl -O https://storage.googleapis.com/golang/go1.12.1.linux-amd64.tar.gz
 # tar -xvf go1.12.1.linux-amd64.tar.gz
 # mv go /usr/local
