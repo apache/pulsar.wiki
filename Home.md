@@ -7,7 +7,7 @@ We encourage to document any big change or feature or any addition to public use
 
 
 ### Proposed
-* [[PIP 62: Move connectors and offloaders to a separate repo]]
+* [[PIP 62: Move connectors to a separate repo]]
 * [[PIP 61: Advertised multiple addresses]]
 * [[PIP 60: Support Proxy server with SNI routing]]
 * [[PIP 59: gPRC Protocol Handler]]
