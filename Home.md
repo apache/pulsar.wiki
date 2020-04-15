@@ -24,7 +24,6 @@ We encourage to document any big change or feature or any addition to public use
 * [[PIP 39: Namespace Change Events]]
 * [[PIP 37: Large message size handling in Pulsar]]
 * [[PIP 35: Improve topic lookup for topics that have high number of partitions]]
-* [[PIP 31: Transaction Support]]
 * [[PIP 21: Pulsar Edge Component]]
 
 ### Accepted
@@ -43,6 +42,7 @@ We encourage to document any big change or feature or any addition to public use
 * [[PIP 36: Max Message Size]]
 * [[PIP 34: Add new subscribe type Key_shared]]
 * [[PIP 32: Go Function API, Instance and LocalRun]]
+* [[PIP 31: Transaction Support]]
 * [[PIP 30: change authentication provider API to support mutual authentication]]
 * [[PIP 29: One package for both pulsar-client and pulsar-admin]]
 * [[PIP 28: Pulsar Proxy Gateway Improvement]]
