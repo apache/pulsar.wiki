@@ -11,7 +11,6 @@ We encourage to document any big change or feature or any addition to public use
 * [[PIP 61: Advertised multiple addresses]]
 * [[PIP 60: Support Proxy server with SNI routing]]
 * [[PIP 59: gPRC Protocol Handler]]
-* [[PIP 58 : Support Consumers  Set Custom Retry Delay]]
 * [[PIP 57: Improve Broker's Zookeeper Session Timeout Handling]]
 * [PIP 56: Python3 Migration](https://github.com/apache/pulsar/wiki/PIP-56:-Python3-Migration)
 * [PIP 54: Support acknowledgement at batch index level](https://github.com/apache/pulsar/wiki/PIP-54:-Support-acknowledgment-at-batch-index-level)
@@ -28,6 +27,7 @@ We encourage to document any big change or feature or any addition to public use
 
 ### Accepted
 
+* [[PIP 58 : Support Consumers  Set Custom Retry Delay]]
 * [[PIP 55: Refresh Authentication Credentials]]
 * [[PIP 52: Message dispatch throttling relative to publish rate]]
 * [[PIP 47: Time Based Release Plan]]
