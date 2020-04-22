@@ -20,12 +20,13 @@ The steps for releasing are as follows:
 19. Promote the release
 10. Publish Docker Images
 11. Publish Python 
-12. Update swagger file
-13. Update release notes
-14. Update the site
-15. Announce the release 
-16. Write a blog post for the release (optional)
-17. Remove old releases
+12. Publish MacOS `libpulsar` package
+13. Update swagger file
+14. Update release notes
+15. Update the site
+16. Announce the release 
+17. Write a blog post for the release (optional)
+18. Remove old releases
 
 ## Steps in detail
 
@@ -316,7 +317,10 @@ Then you can run `twin upload` to upload those wheel files.
 
 If you don't have enough spaces, you can build the python wheel file platform by platform and remove the images under `~/.vagrant.d/boxes` between each run.
 
-#### 12. Update swagger file
+#### 12. Publish MacOS libpulsar package
+Release a new version of libpulsar for MacOS, You can follow the example [here](https://github.com/Homebrew/homebrew-core/pull/53514)
+
+#### 13. Update swagger file
 
 > the swagger file update always happen under `master` branch.
 
@@ -330,11 +334,11 @@ cp pulsar-broker/target/docs/*.json site2/website/static/swagger/2.X.0
 ```
 Send out a PR request for review.
 
-#### 13. Update release notes
+#### 14. Update release notes
 
 Follow [this example](https://github.com/apache/pulsar/pull/2292) to add the release notes there.
 
-#### 14. Update the site
+#### 15. Update the site
 
 > the website update always happen under `master` branch.
 
@@ -377,7 +381,7 @@ git add versioned_docs/version-<release-version>
 
 9. Publish the release on GitHub, copying the same release notes: https://github.com/apache/pulsar/releases
 
-#### 15. Announce the release
+#### 16. Announce the release
 
 Once the release artifacts are available in the Apache Mirrors and the website is updated,
 we need to announce the release.
@@ -409,13 +413,13 @@ Regards,
 The Pulsar Team
 ```
 
-#### 16. Write a blog post for the release (optional)
+#### 17. Write a blog post for the release (optional)
 
 It is encouraged to write a blog post to summarize the features introduced in this release,
 especially for feature releases.
 You can follow the example [here](https://github.com/apache/pulsar/pull/2308)
 
-#### 17. Remove old releases
+#### 18. Remove old releases
 
 Remove the old releases (if any). We only need the latest release there, older releases are
 available through the Apache archive:
