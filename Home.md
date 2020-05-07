@@ -7,6 +7,7 @@ We encourage to document any big change or feature or any addition to public use
 
 
 ### Proposed
+* [[PIP 63: Readonly Topic Ownership Support]]
 * [[PIP 62: Move connectors, adapters and Pulsar Presto to separate repositories]]
 * [[PIP 61: Advertised multiple addresses]]
 * [[PIP 60: Support Proxy server with SNI routing]]
