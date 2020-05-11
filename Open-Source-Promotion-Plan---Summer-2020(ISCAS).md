@@ -33,4 +33,4 @@ Any committer(PMC included) wants to be a mentor, please add your name here. If 
 1. Tags: Distributed system, messaging system, streaming platform, Big Data, Infrastructure.
 
 ## Tasks
-As this program is designed for Chinese students, all proposed tasked should be listed on [this page]() in Chinese. The PMC/committer will review the task. If you can't edit this page, please send mail to dev@pulsar.apache.org.
+As this program is designed for Chinese students, all proposed tasked should be listed on [this page](https://github.com/apache/pulsar/wiki/Open-Source-Promotion-Plan---Summer-2020-Apache-Pulsar-Tasks) in Chinese. The PMC/committer will review the task. If you can't edit this page, please send mail to dev@pulsar.apache.org.
