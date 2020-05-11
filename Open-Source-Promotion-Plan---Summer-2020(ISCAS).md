@@ -22,5 +22,15 @@ The mentors should be 
 
 Any committer(PMC included) wants to be a mentor, please add your name here. If you are not a committer yet, but still want to be a mentor, please send the mail to the dev mail list, the PMC team will evaluate based on your contributions.
  
+## Apache Pulsar introduce
+1. Project Name:  Apache Pulsar
+
+1. Website: http://pulsar.apache.org
+
+1. Project Introduction:
+   > Apache Pulsar is a cloud-native, distributed messaging and streaming platform that manages hundreds of billions of events per day. Pulsar was originally developed and deployed inside Yahoo as the consolidated messaging platform connecting critical Yahoo applications such as Yahoo Finance, Yahoo Mail, and Flickr, to data. Pulsar was contributed to open source by Yahoo in 2016 and became a top-level Apache Software Foundation project in 2018. Apache Pulsar has been used in a lot of companies: https://pulsar.apache.org/en/powered-by/
+
+1. Tags: Distributed system, messaging system, streaming platform, Big Data, Infrastructure.
+
 ## Tasks
 As this program is designed for Chinese students, all proposed tasked should be listed on [this page]() in Chinese. The PMC/committer will review the task. If you can't edit this page, please send mail to dev@pulsar.apache.org.
