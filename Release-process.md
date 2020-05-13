@@ -106,10 +106,12 @@ Inspect the artifacts:
  * Unpack src package: `distribution/server/target/apache-pulsar-2.X.0-src.tar.gz`
    - Run Apache RAT to verify the license headers in the `src` package:
       ```shell
+      cd apache-pulsar-2.X.0
       mvn apache-rat:check
       ```
- * Check that the standalone Pulsar service starts correctly:
+ * Unpack bin package: `distribution/server/target/apache-pulsar-2.X.0-bin.tar.gz`, Check that the standalone Pulsar service starts correctly:
  ```shell
+ cd apache-pulsar-2.X.0
  bin/pulsar standalone
  ```
 
