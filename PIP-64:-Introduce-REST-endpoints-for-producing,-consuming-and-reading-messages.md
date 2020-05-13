@@ -1,4 +1,8 @@
-# PIP-64: Introduce REST endpoints for producing, consuming and reading messages
+- Status: Proposal
+- Author: Sijie Guo
+- Pull Request: 
+- Mailing List discussion:
+- Release: 2.6.0
 
 ## Motivation
 
