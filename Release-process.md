@@ -37,12 +37,12 @@ where the tag will be generated and where new fixes will be
 applied as part of the maintenance for the release.
 
 The branch needs only to be created when creating major releases,
-and not for patch releases.
+and not for patch releases like `2.3.1`. For patch and minor release, goto next step.
 
 Eg: When creating `v2.3.0` release, the branch `branch-2.3` will be created; but for `v2.3.1`, we
 keep using the old `branch-2.3`.
 
-In these instructions, I'm referring to an fictitious release `2.X.0`. Change the release version in the examples accordingly with the real version.
+In these instructions, I'm referring to a fictitious release `2.X.0`. Change the release version in the examples accordingly with the real version.
 
 It is recommended to create a fresh clone of the repository to avoid any local files to interfere
 in the process:
@@ -78,6 +78,8 @@ git push origin branch-2.X
 git push origin v2.X.0-candidate-1
 ```
 
+For minor release, tag is like `2.3.1`.
+
 #### 3. Build and inspect the artifacts
 
 ```shell
@@ -89,7 +91,7 @@ After the build, there will be 4 generated artifacts:
  * `distribution/server/target/apache-pulsar-2.X.0-bin.tar.gz`
  * `distribution/server/target/apache-pulsar-2.X.0-src.tar.gz`
  * `distribution/offloaders/target/apache-pulsar-offloaders-2.X.0-bin.tar.gz`
- * directory `distribution/io/target/apache-pulsar-io-connectors-2.4.1-bin` contains all io connect nars
+ * directory `distribution/io/target/apache-pulsar-io-connectors-2.x.0-bin` contains all io connect nars
 
 Inspect the artifacts:
  * Unpack both of them
