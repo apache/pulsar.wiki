@@ -66,6 +66,10 @@ be the final one.
 # Bump to the release version
 ./src/set-project-version.sh 2.X.0
 
+Some version may not update the right parent version of `protobuf-shaded/pom.xml`, please double check it.
+
+
+
 # Commit
 git commit -m 'Release 2.X.0' -a
 
@@ -94,16 +98,16 @@ After the build, there will be 4 generated artifacts:
  * directory `distribution/io/target/apache-pulsar-io-connectors-2.x.0-bin` contains all io connect nars
 
 Inspect the artifacts:
- * Unpack both of them
- * Check that the `LICENSE` and `NOTICE` files cover all included jars (especially for the -bin package)
+ * Check that the `LICENSE` and `NOTICE` files cover all included jars for the -bin package)
    - Use script to cross-validate `LICENSE` file with included jars:
       ```
       src/check-binary-license distribution/server/target/apache-pulsar-2.x.0-bin.tar.gz
       ```
- * Run Apache RAT to verify the license headers in the `src` package:
- ```shell
- mvn apache-rat:check
- ```
+ * Unpack src package: `distribution/server/target/apache-pulsar-2.X.0-src.tar.gz`
+   - Run Apache RAT to verify the license headers in the `src` package:
+      ```shell
+      mvn apache-rat:check
+      ```
  * Check that the standalone Pulsar service starts correctly:
  ```shell
  bin/pulsar standalone
