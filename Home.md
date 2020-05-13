@@ -7,6 +7,7 @@ We encourage to document any big change or feature or any addition to public use
 
 
 ### Proposed
+* [[PIP 65: Adapting Pulsar IO Sources to support Batch Sources]]
 * [[PIP 64: Introduce REST endpoints for producing, consuming and reading messages]]
 * [[PIP 63: Readonly Topic Ownership Support]]
 * [[PIP 62: Move connectors, adapters and Pulsar Presto to separate repositories]]
