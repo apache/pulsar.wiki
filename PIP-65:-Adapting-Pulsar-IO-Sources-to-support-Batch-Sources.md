@@ -112,9 +112,6 @@ public class BatchSourceConfig {
     private String discoveryTriggererClassName;
     // The config needed for the discovery Triggerer init
     private Map<String, Object> discoveryTriggererConfig;
-    // The name of the pulsar topic that will be used for delivering discovered tasks
-    // to instances. If not specified, the system will use a configured source specific default
-    private String intermediateTopicName;
 }
 ```
 
