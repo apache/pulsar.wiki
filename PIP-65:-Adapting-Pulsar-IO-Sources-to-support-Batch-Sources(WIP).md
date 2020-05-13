@@ -42,31 +42,21 @@ We propose adding a new interface called BatchSourceTriggerer for triggering bat
      -  Triggerer will use the 'trigger' ConsumerFunction to actually trigger the discovery process
 3. stop - Stop from further triggering discovers
 
-### BatchSourceConfig
+### BatchSourceConfig at submission
 
+The BatchSource sources will be submitted to pulsar function workers using the same SourceConfig api to the same rest end point as the current streaming sources. The SourceConfig will be enhanced by adding a new BatchSourceConfig parameter. The existence of this config parameter indicates to the framework that this is a BatchSource and not the usual Source. This config also ties the BatchSourceTrigger class names that will be used to trigger the discovery process. 
 
 ### Executor based implementation
 
-In Pulsar, a topic exists within a particular tenant/namespace hierarchy. Similarly a function
-exists within a particular tenant/namespace. Thus the triplet (tenant, namespace, function name)
-uniquely identifies a function. We refer to this triplet as Fully Qualified Function Name or FQFN to
-be short.
-
+From the Pulsar IO framework, BatchSources will be executed as existing streaming designed Sources. A BatchSourceExecutor Source implementation will wrap the BatchSource and present itself as a Source to the framework. At submission time of the BatchSource, the framework will look for the existence of BatchSourceConfig in the supplied SourceConfig. Its presence will lead to automatic class rewrite to the BatchSourceExecutor. This implementation mirrors the implementation of WindowFunction as regular Functions from the framework's perspective.
 
 ### Intermediate topic for discovered task distribution
 
-The core element of Pulsar Function execution framework is an Instance. An instance is pictured below.
+The BatchSourceExecutor will use an intermediate topic to store the discovered tasks. All the instances will have a shared subscription to this intermediate topic. This will ensure that tasks never get lost and will use built-in Pulsar tools to load balance across the all of the batch source instances.
 
+### Packaging concerns
 
-### Packaging concernns
-
-The instance is invoked inside a runtime. Different types of runtimes are provided each with
-different costs and isolation guarantees. The following runtimes are supported:
-
-1. Process Runtime in which each instance is run as a process.
-2. Docker Runtime in which each instance is run as a docker container
-3. Threaded Runtime in which each instance is run as a thread. This type is applicable only to Java
-   instance since Pulsar Functions framework itself is written in Java.
+Just like Sources, BatchSources will be packaged as nars and submitted to the function workers. The only additional thing is to also package the appropriate BatchSourceTriggerer jars in that nar.
 
 ## API Reference
 
