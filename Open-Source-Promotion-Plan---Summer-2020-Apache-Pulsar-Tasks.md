@@ -84,14 +84,14 @@ As the requirements from the Sponsor, we need also to provide a Chinese version.
 
 ## 1. 丰富 Pulsar .NET 客户端相关功能
 1. 项目标题：丰富 Pulsar .NET 客户端相关功能
-1. 项目描述：Pulsar .NET/C# 客户端是近期刚刚捐献给 Apache Pulsar 的一个新项目。现在 Pulsar .NET 客户端 已经具备了基础的 Pub/Sub 功能，但是缺少其他一些Java Client 具备的高级的功能。这个项目参与者可以和导师协商感兴趣的功能，理解现有的 Java 客户端的高级功能，并在 .NET 的client 端中进行相关的实现。这个项目为参与者提供消息系统的高级功能的深入理解。
-1. 项目难度： 中
-1. 项目导师： jiazhai (翟佳), email: zhaijia@apache.org
-1. 项目产出要求： 
+2. 项目描述：Pulsar .NET/C# 客户端是近期刚刚捐献给 Apache Pulsar 的一个新项目。现在 Pulsar .NET 客户端 已经具备了基础的 Pub/Sub 功能，但是缺少其他一些Java Client 具备的高级的功能。这个项目参与者可以和导师协商感兴趣的功能，理解现有的 Java 客户端的高级功能，并在 .NET 的client 端中进行相关的实现。这个项目为参与者提供消息系统的高级功能的深入理解。
+3. 项目难度： 中
+4. 项目导师： jiazhai (翟佳), email: zhaijia@apache.org
+5. 项目产出要求： 
  - 完成相关功能的实现。
  - 完成单元测试和集成测试。
  - 完成 PR 的发布，解决社区的 Review Comments，并合并到 Apache 代码库中。 
-1. 项目技能要求：
+6. 项目技能要求：
  - .NET/C#
-1. 相关开源软件仓库列表：
+7. 相关开源软件仓库列表：
 https://github.com/apache/pulsar-dotpulsar
