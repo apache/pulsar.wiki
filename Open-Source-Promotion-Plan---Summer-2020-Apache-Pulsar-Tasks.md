@@ -38,3 +38,21 @@ This page contains the tasks for program https://isrc.iscas.ac.cn/summer2020
    - complete the feature
    - Add unit test for the feature
    - PRs get reviewed and merged into repo.
+## 4. Pulsar Go client feature catch up:
+1. Description:
+   Recently community contributed go client library for Apache Pulsar. But lack of some of the features in Pulsar main repo. This task is to catch up the missing features in go client.
+1. Level: Middle
+1. Mentor: Xiaolong Ran (冉小龙), email: rxl@apache.org
+1. Requirements:
+   familiar with go language.
+1. OutPut: 
+   - complete related features catch up.
+       - Support key-based batcher for key_shared (https://github.com/apache/pulsar-client-go/issues/172)
+       - Support multi pulsar cluster addresses (https://github.com/apache/pulsar-client-go/issues/177)
+       - Check max message size in go client (https://github.com/apache/pulsar-client-go/issues/240)
+       - Support schema for go client
+   - Add unit test for each feature.
+   - PRs get reviewed and merged into repo.
+1. Related Repo:
+   https://github.com/apache/pulsar-client-go
+
