@@ -1,5 +1,23 @@
 This page contains the tasks for program https://isrc.iscas.ac.cn/summer2020
 
+# Introduce
+
+This program is hosted by ISCAS(Institute of Software Chinese Academy of Sciences) and openEuler community. It is very similar with Google Summer of Code.
+This year(2020) is their first time to host this event.
+Apache Pulsar has been selected as one program project.
+
+Program home page, https://isrc.iscas.ac.cn/summer2020/#/
+
+## Apache Pulsar introduce
+1. Project Name:  Apache Pulsar
+
+1. Website: http://pulsar.apache.org
+
+1. Project Introduction:
+   > Apache Pulsar is a cloud-native, distributed messaging and streaming platform that manages hundreds of billions of events per day. Pulsar was originally developed and deployed inside Yahoo as the consolidated messaging platform connecting critical Yahoo applications such as Yahoo Finance, Yahoo Mail, and Flickr, to data. Pulsar was contributed to open source by Yahoo in 2016 and became a top-level Apache Software Foundation project in 2018. Apache Pulsar has been used in a lot of companies: https://pulsar.apache.org/en/powered-by/
+
+1. Tags: Distributed system, messaging system, streaming platform, Big Data, Infrastructure.
+
 # Tasks
 
 ## 1. Pulsar .NET/C# client feature catch up:
@@ -56,3 +74,24 @@ This page contains the tasks for program https://isrc.iscas.ac.cn/summer2020
 1. Related Repo:
    https://github.com/apache/pulsar-client-go
 
+
+=============
+As the requirements from the Sponsor, we need also to provide a Chinese version.
+=============
+#
+
+#“开源软件供应链点亮计划——暑期2020”任务清单“ -- Apache Pulsar
+
+## 1. 丰富 Pulsar .NET 客户端相关功能
+1. 项目标题：丰富 Pulsar .NET 客户端相关功能
+1. 项目描述：Pulsar .NET/C# 客户端是近期刚刚捐献给 Apache Pulsar 的一个新项目。现在 Pulsar .NET 客户端 已经具备了基础的 Pub/Sub 功能，但是缺少其他一些Java Client 具备的高级的功能。这个项目参与者可以和导师协商感兴趣的功能，理解现有的 Java 客户端的高级功能，并在 .NET 的client 端中进行相关的实现。这个项目为参与者提供消息系统的高级功能的深入理解。
+1. 项目难度： 中
+1. 项目导师： jiazhai (翟佳), email: zhaijia@apache.org
+1. 项目产出要求： 
+ - 完成相关功能的实现。
+ - 完成单元测试和集成测试。
+ - 完成 PR 的发布，解决社区的 Review Comments，并合并到 Apache 代码库中。 
+1. 项目技能要求：
+ - .NET/C#
+1. 相关开源软件仓库列表：
+https://github.com/apache/pulsar-dotpulsar
