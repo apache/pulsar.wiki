@@ -106,3 +106,28 @@ Apache Pulsar 是云原生的下一代发布订阅消息系统和流数据平台
  - .NET/C#
 7. 相关开源软件仓库列表：
 https://github.com/apache/pulsar-dotpulsar
+
+## 2. 独立与 Topic 外的 Schema 管理
+1. 项目标题：独立与 Topic 外的 Schema 管理
+2. 项目描述：Schema 广泛应用在数据存储系统中。Apache Pulsar 使用 Apache Avro 进行Schema定义，兼容性检查，数据序列化反序列化等。当前的实现 Schema 和 Topic 具有绑定关系，同一个 Schema 无法被不同的 Topic 重复使用，因此我们需要存储更多冗余的 Schema。这个任务主要的目的是为了将 Schema 从 Topic 中独立出来从而能够支持 Schema 的复用。并且能够和已有的机制保持兼容。
+3. 项目难度： 中
+4. 项目导师： Penghui Li(李鹏辉), email: penghui@apache.org
+5. 项目产出要求： 
+ - 完成功能的实现。
+ - 完成单元测试和集成测试。
+ - 完成兼容性测试
+ - 完成 PR 的发布，解决社区的 Review Comments，并合并到 Apache 代码库中。 
+6. 项目技能要求：
+ - 熟悉使用 Java
+
+## 2. Pulsar SQL 读取 Compacted Topic 中的消息
+1. 项目标题：Pulsar SQL 读取 Compacted Topic 中的消息
+2. 项目描述：Compacted Topic 会根据消息的 key 不断的进行merge为每个 key 保留最新的消息，这很像更新数据库中的一行数据，更新后就只能读到新的消息。Pulsar SQL 可以从 Topic 中读取消息并进行分析。当前 Pulsar SQL 并不支持读取 Compacted Topic 中的消息(读取最新版本消息的方式)，这个任务主要是支持 Pulsar SQL 能够读取以读取最新版本消息的方式读取 Compacted Topic 中的数据。
+3. 项目难度： 中
+4. 项目导师： Ran Gao(高冉), email: gaoran_10@126.com
+5. 项目产出要求： 
+ - 完成功能的实现。
+ - 完成单元测试和集成测试。
+ - 完成 PR 的发布，解决社区的 Review Comments，并合并到 Apache 代码库中。 
+6. 项目技能要求：
+ - 熟悉使用 Java
