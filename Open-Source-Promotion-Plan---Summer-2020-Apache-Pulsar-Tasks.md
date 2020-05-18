@@ -75,9 +75,10 @@ Program home page, https://isrc.iscas.ac.cn/summer2020/#/
    https://github.com/apache/pulsar-client-go
 
 
-=============
+---------------------
 As the requirements from the Sponsor, we need also to provide a Chinese version.
-=============
+---------------------
+
 # 简介
 今年，中科院软件所与华为 openEuler 项目共同举办了 “开源软件供应链点亮计划——暑期2020” 项目。该项目与 Google Summer of Code 形式类似：开源社区提供项目需求并提供导师（mentor），在校学生利用暑期时间进行开发，主办方为顺利完成的项目提供一定额度的奖金。无论 GSoC 还是这次的“点亮计划”，都是一种非常好的开源实践范式，能够有效地增进高校学生对开源的理解、增加与真实社区的接触，并积累宝贵的经验。
 
