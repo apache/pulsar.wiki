@@ -330,7 +330,8 @@ Release a new version of libpulsar for MacOS, You can follow the example [here](
 
 #### 13. Update swagger file
 
-> the swagger file update always happen under `master` branch.
+> For major release, the swagger file update happen under `master` branch.
+> while for minor release, swagger file is created from branch-2.x, and need copy to a new branch based on master.
 
 ```shell
 git checkout branch-2.X
@@ -348,7 +349,8 @@ Follow [this example](https://github.com/apache/pulsar/pull/2292) to add the rel
 
 #### 15. Update the site
 
-> the website update always happen under `master` branch.
+> For major release, the website update happen under `master` branch.
+> while for minor release, versioned file is created from branch-2.x, and need copy to a new branch based on master.
 
 1. Create a new branch off master
 
@@ -377,7 +379,7 @@ After this command, a directory `version-<release-version>` will be added under 
 git add versioned_docs/version-<release-version>
 ```
 
-4. Update `releases.json` file to add `<release-version>` to the top of the list.
+4. Update `releases.json` file to add `<release-version>` to the second of the list(this is to make search could work. Then after PR merged, and website is build and tagged for search, change it to the first of the list).
 
 5. Update `Feature Matrix` section the the clients page `versioned_docs/version-<release-version>/getting-started-clients.md` to make it in-sync with the features available in the released version.
 
