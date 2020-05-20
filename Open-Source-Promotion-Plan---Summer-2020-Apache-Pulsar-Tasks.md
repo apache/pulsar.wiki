@@ -131,3 +131,29 @@ https://github.com/apache/pulsar-dotpulsar
  - 完成 PR 的发布，解决社区的 Review Comments，并合并到 Apache 代码库中。 
 6. 项目技能要求：
  - 熟悉使用 Java
+
+## 完善 Apache Pulsar Go client 的功能
+- 项目标题：完善 Apache Pulsar Go client 的功能
+- 项目描述：**pulsar-client-go** 是一个使用 Go 语言编写的 Go Client 库，旨在替换原来的 CGO client，从而更好地支持 Pulsar在 Go 社区的应用和集成 。
+- 项目难度：
+    - 为 Key_shared 的订阅类型支持 Key_base 的batch形式 （中）
+    - 支持 schema 相关的功能（难）
+    - 在 client 支持配置多个服务器地址（中）
+    - 在 Go Client 中检查消息的大小（中）
+- 项目社区导师：冉小龙（@wolf4j）
+- 项目导师联系方式：rxl@apache.org
+- 项目产出要求：
+
+    - 实现对应的功能
+    - 对该功能进行单元测试，必要时，为其添加集成测试
+    - 该功能相关的文档描述
+
+- 项目技术要求：
+
+    - 熟悉 go 语言
+
+- 相关的开源软件仓库列表：
+
+    - https://github.com/apache/pulsar
+    - https://github.com/apache/pulsar-client-go
+
