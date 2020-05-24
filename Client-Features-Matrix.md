@@ -27,7 +27,7 @@ This matrix is updated with Pulsar 2.5.0 release.
 | key based batcher                         |  ✅   |      |      |       |        |        |     ❌     |
 | Negative Acknowledge                      |  ✅   |  ✅  |  ✅ |   ✅  |        |   ✅  |     ❌     |
 | Delayed Delivery Messages                 |  ✅   |      |      |   ✅  |        |        |     ❌     |
-| Dead Letter Policy                        |  ✅   |      |      |       |        |        |     ❌     |
+| Dead Letter Policy                        |  ✅   |      |      |   ✅    |        |        |     ❌     |
 | Interceptors                              |  ✅   |      |      |       |        |        |     ❌     |
 ## In progress
 
