@@ -350,7 +350,6 @@ Follow [this example](https://github.com/apache/pulsar/pull/2292) to add the rel
 #### 15. Update the site
 
 > For major release, the website update happen under `master` branch.
-> while for minor release, versioned file is created from branch-2.x, and need copy to a new branch based on master.
 
 1. Create a new branch off master
 
