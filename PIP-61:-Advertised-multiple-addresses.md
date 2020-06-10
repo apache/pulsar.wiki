@@ -3,7 +3,7 @@
 * Author: Shunli Gao, Penghui Li, Sijie Guo, Jia Zhai
 * Pull request: 
 * Mailing List discussion: 
-* Release:
+* Release: 2.6.0
 
 ### Motivation
 Currently, the broker supports only one advertised address which is configured in the broker configuration file(broker.conf). But when deployed in a production Pulsar cluster, it may require to expose multiple advertised addresses for the broker. 
