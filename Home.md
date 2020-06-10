@@ -8,17 +8,12 @@ We encourage to document any big change or feature or any addition to public use
 
 ### Proposed
 * [[PIP 66: Function Mesh]]
-* [[PIP 65: Adapting Pulsar IO Sources to support Batch Sources]]
 * [[PIP 64: Introduce REST endpoints for producing, consuming and reading messages]]
 * [[PIP 63: Readonly Topic Ownership Support]]
 * [[PIP 62: Move connectors, adapters and Pulsar Presto to separate repositories]]
-* [[PIP 61: Advertised multiple addresses]]
-* [[PIP 60: Support Proxy server with SNI routing]]
 * [[PIP 59: gPRC Protocol Handler]]
 * [[PIP 57: Improve Broker's Zookeeper Session Timeout Handling]]
 * [PIP 56: Python3 Migration](https://github.com/apache/pulsar/wiki/PIP-56:-Python3-Migration)
-* [PIP 54: Support acknowledgement at batch index level](https://github.com/apache/pulsar/wiki/PIP-54:-Support-acknowledgment-at-batch-index-level)
-* [[PIP 53: Contribute DotPulsar to Apache Pulsar]]
 * [[PIP 51: Tenant policy support]]
 * [[PIP 50: Package Management]]
 * [[PIP 49: Permission levels and inheritance]]
@@ -28,9 +23,13 @@ We encourage to document any big change or feature or any addition to public use
 * [[PIP 21: Pulsar Edge Component]]
 
 ### Accepted
-
+* [[PIP 65: Adapting Pulsar IO Sources to support Batch Sources]]
+* [[PIP 61: Advertised multiple addresses]]
+* [[PIP 60: Support Proxy server with SNI routing]]
 * [[PIP 58 : Support Consumers  Set Custom Retry Delay]]
 * [[PIP 55: Refresh Authentication Credentials]]
+* [PIP 54: Support acknowledgement at batch index level](https://github.com/apache/pulsar/wiki/PIP-54:-Support-acknowledgment-at-batch-index-level)
+* [[PIP 53: Contribute DotPulsar to Apache Pulsar]]
 * [[PIP 52: Message dispatch throttling relative to publish rate]]
 * [[PIP 47: Time Based Release Plan]]
 * [[PIP 45: Pluggable metadata interface]]
