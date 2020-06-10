@@ -1,9 +1,10 @@
 # PIP 37: Large message size handling in Pulsar: Chunking Vs Txn
 
-- Status: Proposed
+- Status: Implemented
 - Author: Rajan Dhabalia
 - Discussion Thread:
-- Issue: 
+- Release: 2.6.0
+- PR: #4400
 
 ## Motivation
 
