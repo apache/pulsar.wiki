@@ -24,8 +24,6 @@ We encourage to document any big change or feature or any addition to public use
 * [[PIP 49: Permission levels and inheritance]]
 * [[PIP 48: hierarchical admin api]]
 * [[PIP 46: Next-gen Proxy]]
-* [[PIP 39: Namespace Change Events]]
-* [[PIP 37: Large message size handling in Pulsar]]
 * [[PIP 35: Improve topic lookup for topics that have high number of partitions]]
 * [[PIP 21: Pulsar Edge Component]]
 
@@ -41,7 +39,9 @@ We encourage to document any big change or feature or any addition to public use
 * [[PIP 42: KoP - Kafka on Pulsar]]
 * [[PIP 41: Pluggable Protocol Handler]]
 * [[PIP 40: Pulsar Manager]]
+* [[PIP 39: Namespace Change Events]]
 * [[PIP 38: Batch Receiving Messages]]
+* [[PIP 37: Large message size handling in Pulsar]]
 * [[PIP 33: Replicated subscriptions]]
 * [[PIP 36: Max Message Size]]
 * [[PIP 34: Add new subscribe type Key_shared]]
