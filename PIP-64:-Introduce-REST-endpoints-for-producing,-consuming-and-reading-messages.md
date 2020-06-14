@@ -2,7 +2,7 @@
 - Author: Sijie Guo
 - Pull Request: 
 - Mailing List discussion:
-- Release: 2.6.0
+- Release: 2.7.0
 
 ## Motivation
 
