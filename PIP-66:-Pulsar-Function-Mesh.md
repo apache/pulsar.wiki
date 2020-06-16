@@ -38,21 +38,20 @@ jarFile: /local/jar/files/example.jar
 
 # Functions
 functionInfos:
-	- name: Func1
-		classname: org.apache.pulsar.functions.api.examples.ExclamationFunction
-		replicas: 1
-		inputs:
-			- pulsar_topic_sourcce
-		output:
-			- pulsar_topic_1
-	- name: Func2
-		classname: org.apache.pulsar.functions.api.examples.ExclamationFunction
-		replicas: 1
-		inputs:
-			- pulsar_topic_1
-		output:
-			- pulsar_topic_result
-			
+  - name: Func1
+    classname: org.apache.pulsar.functions.api.examples.ExclamationFunction
+    replicas: 1
+    inputs:
+    - pulsar_topic_sourcce
+      output:
+      - pulsar_topic_1
+  - name: Func2
+    classname: org.apache.pulsar.functions.api.examples.ExclamationFunction
+    replicas: 1
+    inputs:
+    - pulsar_topic_1
+      output:
+      - pulsar_topic_result		
 ```
 
 The above YAML file describes the following Function Mesh, in which, the `Func_1` reads original data from `pulsar_topic_source` and processes it. After the processing, data is pushed to another pulsar topic `pulsar_topic_1`. `Func_2` then process the data and push the final result into `pulsar_topic_sink` for others to access. The topology of this Function Mesh is demonstrated as follows:
