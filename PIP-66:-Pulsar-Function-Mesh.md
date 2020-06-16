@@ -88,7 +88,7 @@ Corresponding to the added CLI command, the HTTP admin endpoint also need to han
 
 We introduce a `FunctionMeshManager` in the Function Worker to manage the metadata of a Function Mesh. And for actually running functions inside the mesh, we largely reuse the existing functions runtime to execute the actual function unit. The architecture is as follows:
 
-![image-20200615195438887](/Users/nlu/Library/Application Support/typora-user-images/image-20200615195438887.png)
+![image-20200615195438887](https://user-images.githubusercontent.com/16407807/84837722-a515ca00-afed-11ea-8e9b-1fd216e8458e.png)
 
 The `FunctionMeshManager` is the entry point for a submitted mesh and mainly responsible for the following tasks:
 
