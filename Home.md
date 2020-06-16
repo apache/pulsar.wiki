@@ -3,11 +3,11 @@
 
 ## Pulsar Improvement Proposals
 
-We encourage to document any big change or feature or any addition to public user APIs through a design document to be discussed with the community.
+We encourage you to document any big change or feature or any addition to public user APIs through a design document to be discussed with the community.
 
 
 ### Proposed
-* [[PIP 66: Function Mesh]]
+* [[PIP 66: Pulsar Function Mesh]]
 * [[PIP 64: Introduce REST endpoints for producing, consuming and reading messages]]
 * [[PIP 63: Readonly Topic Ownership Support]]
 * [[PIP 62: Move connectors, adapters and Pulsar Presto to separate repositories]]
