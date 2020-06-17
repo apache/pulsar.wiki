@@ -376,6 +376,7 @@ After this command, a directory `version-<release-version>` will be added under 
 
 ```shell
 git add versioned_docs/*
+git add versioned_sidebars/* 
 ```
 
 4. Update `releases.json` file to add `<release-version>` to the second of the list(this is to make search could work. Then after PR merged, and website is build and tagged for search, change it to the first of the list).
