@@ -6,6 +6,8 @@ If you haven't already done it, create and publish the GPG
 key with which you'll be signing the release artifacts.
 Instructions are at [Create GPG keys to sign release artifacts](https://github.com/apache/pulsar/wiki/Create-GPG-keys-to-sign-release-artifacts).
 
+Before you start the next release steps, make sure you have installed the **jdk8** and maven **3.6.1**. 
+
 ## Release workflow
 
 The steps for releasing are as follows:
