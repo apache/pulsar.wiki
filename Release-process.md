@@ -272,7 +272,17 @@ will now be made available on Maven central.
 
 > Note: ask Matteo or Sijie for adding you as a maintainer for publishing the docker images
 
-#### 11. Publish Python Clients
+#### 11. Release Helm Chart
+
+1. Bump the image version in the Helm Chart: [charts/pulsar/values.yaml](https://github.com/apache/pulsar-helm-chart/blob/master/charts/pulsar/values.yaml)
+
+2. Bump the chart version and `appVersion` in the Helm Chart to the released version: [charts/pulsar/Chart.yaml](https://github.com/apache/pulsar-helm-chart/blob/master/charts/pulsar/Chart.yaml)
+
+3. Send a pull request for reviews and get it merged.
+
+4. Once it is merged, the chart will be automatically released to Github releases at https://github.com/apache/pulsar-helm-chart and updated to https://pulsar.apache.org/charts.
+
+#### 12. Publish Python Clients
 
 > ##### NOTES:
 >
@@ -327,10 +337,10 @@ Then you can run `twin upload` to upload those wheel files.
 
 If you don't have enough spaces, you can build the python wheel file platform by platform and remove the images under `~/.vagrant.d/boxes` between each run.
 
-#### 12. Publish MacOS libpulsar package
+#### 13. Publish MacOS libpulsar package
 Release a new version of libpulsar for MacOS, You can follow the example [here](https://github.com/Homebrew/homebrew-core/pull/53514)
 
-#### 13. Update swagger file
+#### 14. Update swagger file
 
 > For major release, the swagger file update happen under `master` branch.
 > while for minor release, swagger file is created from branch-2.x, and need copy to a new branch based on master.
@@ -345,11 +355,11 @@ cp pulsar-broker/target/docs/*.json site2/website/static/swagger/2.X.0
 ```
 Send out a PR request for review.
 
-#### 14. Update release notes
+#### 15. Update release notes
 
 Follow [this example](https://github.com/apache/pulsar/pull/2292) to add the release notes there.
 
-#### 15. Update the site
+#### 16. Update the site
 
 > For major release, the website update happen under `master` branch.
 
@@ -393,7 +403,7 @@ git add versioned_sidebars/*
 
 9. Publish the release on GitHub, copying the same release notes: https://github.com/apache/pulsar/releases
 
-#### 16. Announce the release
+#### 17. Announce the release
 
 Once the release artifacts are available in the Apache Mirrors and the website is updated,
 we need to announce the release.
@@ -425,13 +435,13 @@ Regards,
 The Pulsar Team
 ```
 
-#### 17. Write a blog post for the release (optional)
+#### 18. Write a blog post for the release (optional)
 
 It is encouraged to write a blog post to summarize the features introduced in this release,
 especially for feature releases.
 You can follow the example [here](https://github.com/apache/pulsar/pull/2308)
 
-#### 18. Remove old releases
+#### 19. Remove old releases
 
 Remove the old releases (if any). We only need the latest release there, older releases are
 available through the Apache archive:
