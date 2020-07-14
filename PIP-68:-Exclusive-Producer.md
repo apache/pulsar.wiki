@@ -1,8 +1,8 @@
-Status: Proposal
-Author: Matteo Merli
-Pull Request:
-Mailing List discussion:
-Release:
+* **Status**: Proposal
+* **Author**: Matteo Merli
+* **Pull Request**:
+* **Mailing List discussion**:
+* **Release**:
 
 ## Goal
 
