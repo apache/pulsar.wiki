@@ -7,6 +7,7 @@ We encourage you to document any big change or feature or any addition to public
 
 
 ### Proposed
+* [[PIP-68: Exclusive Producer]]
 * [[PIP 67: Pulsarctl - An alternative tools of pulsar-admin]]
 * [[PIP 66: Pulsar Function Mesh]]
 * [[PIP 64: Introduce REST endpoints for producing, consuming and reading messages]]
