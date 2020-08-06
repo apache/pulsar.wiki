@@ -582,6 +582,7 @@ $ bin/pulsar-client produce -m "hello" -n 10 test_wordcount_src
 The result in the terminal of step 3 is updated to `20`.
 
 ```shell
-value = 10
-value = 20
+  "key": "hello",
+  "numberValue": 20,
+  "version": 19
 ```
