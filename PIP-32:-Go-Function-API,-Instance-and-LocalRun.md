@@ -149,7 +149,8 @@ So in the implementation of Pulsar go function, we choose a different approach t
 The `instance` API provides the ability to start a go function. See section `instance api`.
 
 In the Instance API, the user only to pass in the name of the function he/she writes (as shown in the example). In the implementation, we use reflection to verify the parameters and returns values according to the received function name. After we successfully verified the function, the implementation will create a pulsar client, setup the consumer to receive messages from the input topics and setup the produce to produce results to the output topics, and the instance will invoke the function each time when it receives a message.
-Testing Plan
+
+## Testing Plan
 
 In order to ensure the correctness of the new features, the corresponding unit test and integration test will be added to verify.
 
