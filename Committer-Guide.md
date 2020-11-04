@@ -1,4 +1,4 @@
-This guide is for committers and covers Pulsar's guidelines for reviewing and merging code.
+This guide is for committers and covers Pulsar guidelines for reviewing and merging code.
 
 ## Merge Pull Request
 
@@ -8,7 +8,7 @@ When the committer merges a pull request, please make sure to add necessary labe
 
 ### Labels
 
-Make sure that you have added `area/` and `type/` labels to the pull request. If this pull request is required to be ported to a branch for a minor release, please also add the minor release label `release/x.y.z`. If the release label doesn't exist, please create one for it.
+Make sure that you have added `area/`, `type/`, `component/` labels to the pull request. If the pull request is required to be ported to a branch for a minor release, add the minor release label `release/x.y.z`. If the release label doesn't exist, please create one for it. If the pull request introduces a new feature and needs document, add `doc-required` label. 
 
 ### Milestone
 
