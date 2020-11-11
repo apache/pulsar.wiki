@@ -7,6 +7,7 @@ We encourage you to document any big change or feature or any addition to public
 
 
 ### Proposed
+* [[PIP-71: Pulsar SQL migrate SchemaHandle to presto decoder]]
 * [[PIP 70: Introduce lightweight raw Message metadata]]
 * [[PIP-69: Schema design for Go client]]
 * [[PIP-68: Exclusive Producer]]
