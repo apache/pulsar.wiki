@@ -1,4 +1,3 @@
-# Migrate SchemaHandle to Presto-decoder
 ## Motivation
 
 In the current version, pulsar-presto deserialize fields using SchemaHandler, but this causes the following restrictions :
