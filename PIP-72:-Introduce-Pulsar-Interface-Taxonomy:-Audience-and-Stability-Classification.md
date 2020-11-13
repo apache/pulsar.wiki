@@ -1,8 +1,8 @@
-* **Status**: Proposal
+* **Status**: Accepted
 * **Author**: Sijie Guo
-* **Pull Request**:
+* **Pull Request**: https://github.com/apache/pulsar/pull/8530
 * **Mailing List discussion**:
-* **Release**:
+* **Release**: 2.7.0
 
 ## Motivation
 
