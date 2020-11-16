@@ -143,6 +143,15 @@ message RawMessageMetadata {
 }
 ```
 
+A flag for this feature
+```
+message FeatureFlags {
+  optional bool supports_auth_refresh = 1 [default = false];
+  optional bool supports_raw_message_meta = 2 [default = false];  < ===
+}
+```
+
+
 2. change how produced message is saved in bookkeeper:
    `org.apache.pulsar.broker.service.Producer`
 
