@@ -1,8 +1,6 @@
-
-
 # Pulsar client feature matrix
 
-This matrix is updated with Pulsar 2.5.0 release.
+This matrix is updated with the latest Pulsar release.
 
 | Feature                                   | Java  | C++  | CGo |   Go   | Python | Node.js | WebSocket |
 |:------------------------------------------|:-----:|:----:|:---:|:------:|:------:|:------:|:---------:|
@@ -14,19 +12,19 @@ This matrix is updated with Pulsar 2.5.0 release.
 | Reader API                                |  ✅   |  ✅  |  ✅ |   ✅  |   ✅   |   ✅  |     ✅     |
 | Proxy Support                             |  ✅   |  ✅  |  ✅ |   ✅  |   ✅   |   ✅  |     ✅     |
 | Effectively-Once                          |  ✅   |  ✅  |  ✅ |       |   ✅   |   ✅  |     ❌     |
-| Schema                                    |  ✅   |  ✅  |  ✅ |       |   ✅   |        |     ❌     |
-| Consumer seek                             |  ✅   |  ✅  |  ✅ |   ✅  |   ✅   |        |     ❌     |
-| Multi-topics consumer                     |  ✅   |  ✅  |  ✅ |   ✅  |   ✅   |        |     ❌     |
+| Schema                                    |  ✅   |  ✅  |  ✅ |       |   ✅   |       |     ❌     |
+| Consumer seek                             |  ✅   |  ✅  |  ✅ |   ✅  |   ✅   |       |     ❌     |
+| Multi-topics consumer                     |  ✅   |  ✅  |  ✅ |   ✅  |   ✅   |   ✅   |     ❌     |
 | Topics regex consumer                     |  ✅   |  ✅  |  ✅ |   ✅  |   ✅   |        |     ❌     |
 | Compacted topics                          |  ✅   |  ✅  |  ✅ |       |   ✅   |   ✅  |      ❌      |
 | User defined properties producer/consumer |  ✅   |  ✅  |  ✅ |   ✅  |   ✅   |   ✅  |     ❌     |
 | Reader hasMessageAvailable                |  ✅   |  ✅  |  ✅ |   ✅  |   ✅   |   ✅  |     ❌     |
 | Hostname verification                     |  ✅   |  ✅  |  ✅ |   ✅  |   ✅   |   ✅  |     ❌     |
 | Multi Hosts Service Url support           |  ✅   |      |      |       |        |        |            |
-| Key_shared                                |  ✅   |  ✅  |  ✅ |   ✅  |        |   ✅  |     ❌     |
-| key based batcher                         |  ✅   |      |      |       |        |        |     ❌     |
+| Key_shared                                |  ✅   |  ✅  |  ✅ |   ✅  |        |   ✅  |      ✅      |
+| key based batcher                         |  ✅   |  ✅  |      |       |   ✅  |        |     ❌     |
 | Negative Acknowledge                      |  ✅   |  ✅  |  ✅ |   ✅  |        |   ✅  |     ❌     |
-| Delayed Delivery Messages                 |  ✅   |      |      |   ✅  |        |        |     ❌     |
+| Delayed Delivery Messages                 |  ✅   |   ✅ |      |   ✅  |   ✅  |   ✅  |     ❌     |
 | Dead Letter Policy                        |  ✅   |      |      |   ✅    |        |        |     ❌     |
 | Interceptors                              |  ✅   |      |      |       |        |        |     ❌     |
 ## In progress
