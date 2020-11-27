@@ -11,13 +11,13 @@ This matrix is updated with the latest Pulsar release.
 | Authentication                            |  ✅   |  ✅  |  ✅ |   ✅  |   ✅   |   ✅  |     ✅     |
 | Reader API                                |  ✅   |  ✅  |  ✅ |   ✅  |   ✅   |   ✅  |     ✅     |
 | Proxy Support                             |  ✅   |  ✅  |  ✅ |   ✅  |   ✅   |   ✅  |     ✅     |
-| Effectively-Once                          |  ✅   |  ✅  |  ✅ |       |   ✅   |   ✅  |     ❌     |
+| Effectively-Once                          |  ✅   |  ✅  |  ✅ |       |   ✅   |   ✅  |     ✅     |
 | Schema                                    |  ✅   |  ✅  |  ✅ |       |   ✅   |       |     ❌     |
 | Consumer seek                             |  ✅   |  ✅  |  ✅ |   ✅  |   ✅   |       |     ❌     |
 | Multi-topics consumer                     |  ✅   |  ✅  |  ✅ |   ✅  |   ✅   |   ✅   |     ❌     |
 | Topics regex consumer                     |  ✅   |  ✅  |  ✅ |   ✅  |   ✅   |        |     ❌     |
 | Compacted topics                          |  ✅   |  ✅  |  ✅ |       |   ✅   |   ✅  |      ❌      |
-| User defined properties producer/consumer |  ✅   |  ✅  |  ✅ |   ✅  |   ✅   |   ✅  |     ❌     |
+| User defined properties producer/consumer |  ✅   |  ✅  |  ✅ |   ✅  |   ✅   |   ✅  |   ✅    |
 | Reader hasMessageAvailable                |  ✅   |  ✅  |  ✅ |   ✅  |   ✅   |   ✅  |     ❌     |
 | Hostname verification                     |  ✅   |  ✅  |  ✅ |   ✅  |   ✅   |   ✅  |     ❌     |
 | Multi Hosts Service Url support           |  ✅   |      |      |       |        |        |            |
@@ -25,7 +25,7 @@ This matrix is updated with the latest Pulsar release.
 | key based batcher                         |  ✅   |  ✅  |      |       |   ✅  |        |     ❌     |
 | Negative Acknowledge                      |  ✅   |  ✅  |  ✅ |   ✅  |        |   ✅  |     ❌     |
 | Delayed Delivery Messages                 |  ✅   |   ✅ |      |   ✅  |   ✅  |   ✅  |     ❌     |
-| Dead Letter Policy                        |  ✅   |      |      |   ✅    |        |        |     ❌     |
+| Dead Letter Policy                        |  ✅   |      |      |   ✅    |        |        |   ✅   |
 | Interceptors                              |  ✅   |      |      |       |        |        |     ❌     |
 ## In progress
 
