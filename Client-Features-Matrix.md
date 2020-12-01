@@ -12,21 +12,21 @@ This matrix is updated with the latest Pulsar release.
 | Reader API                                |  ✅   |  ✅  |  ✅ |   ✅  |   ✅   |   ✅  |     ✅     |
 | Proxy Support                             |  ✅   |  ✅  |  ✅ |   ✅  |   ✅   |   ✅  |     ✅     |
 | Effectively-Once                          |  ✅   |  ✅  |  ✅ |       |   ✅   |   ✅  |     ✅     |
-| Schema                                    |  ✅   |  ✅  |  ✅ |       |   ✅   |       |     ❌     |
-| Consumer seek                             |  ✅   |  ✅  |  ✅ |   ✅  |   ✅   |       |     ❌     |
-| Multi-topics consumer                     |  ✅   |  ✅  |  ✅ |   ✅  |   ✅   |   ✅   |     ❌     |
-| Topics regex consumer                     |  ✅   |  ✅  |  ✅ |   ✅  |   ✅   |        |     ❌     |
-| Compacted topics                          |  ✅   |  ✅  |  ✅ |       |   ✅   |   ✅  |      ❌      |
+| Schema                                    |  ✅   |  ✅  |  ✅ |       |   ✅   |       |          |
+| Consumer seek                             |  ✅   |  ✅  |  ✅ |   ✅  |   ✅   |       |          |
+| Multi-topics consumer                     |  ✅   |  ✅  |  ✅ |   ✅  |   ✅   |   ✅   |          |
+| Topics regex consumer                     |  ✅   |  ✅  |  ✅ |   ✅  |   ✅   |        |          |
+| Compacted topics                          |  ✅   |  ✅  |  ✅ |       |   ✅   |   ✅  |           |
 | User defined properties producer/consumer |  ✅   |  ✅  |  ✅ |   ✅  |   ✅   |   ✅  |   ✅    |
-| Reader hasMessageAvailable                |  ✅   |  ✅  |  ✅ |   ✅  |   ✅   |   ✅  |     ❌     |
-| Hostname verification                     |  ✅   |  ✅  |  ✅ |   ✅  |   ✅   |   ✅  |     ❌     |
+| Reader hasMessageAvailable                |  ✅   |  ✅  |  ✅ |   ✅  |   ✅   |   ✅  |          |
+| Hostname verification                     |  ✅   |  ✅  |  ✅ |   ✅  |   ✅   |   ✅  |          |
 | Multi Hosts Service Url support           |  ✅   |      |      |       |        |        |            |
 | Key_shared                                |  ✅   |  ✅  |  ✅ |   ✅  |        |   ✅  |      ✅      |
-| key based batcher                         |  ✅   |  ✅  |      |       |   ✅  |        |     ❌     |
-| Negative Acknowledge                      |  ✅   |  ✅  |  ✅ |   ✅  |        |   ✅  |     ❌     |
-| Delayed Delivery Messages                 |  ✅   |   ✅ |      |   ✅  |   ✅  |   ✅  |     ❌     |
+| key based batcher                         |  ✅   |  ✅  |      |       |   ✅  |        |         |
+| Negative Acknowledge                      |  ✅   |  ✅  |  ✅ |   ✅  |        |   ✅  |          |
+| Delayed Delivery Messages                 |  ✅   |   ✅ |      |   ✅  |   ✅  |   ✅  |         |
 | Dead Letter Policy                        |  ✅   |      |      |   ✅    |        |        |   ✅   |
-| Interceptors                              |  ✅   |      |      |       |        |        |     ❌     |
+| Interceptors                              |  ✅   |      |      |       |        |        |         |
 ## In progress
 
 This matrix keeps the features that are already developed (or under developing) in master, but not yet released.
