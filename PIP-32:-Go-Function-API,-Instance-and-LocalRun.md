@@ -1,3 +1,9 @@
+- Status: Adopted
+- Author: Xiaolong Ran
+- Pull request:
+- Mailing list discussion:
+- Release:
+
 ## Motivation
 
 The server and client sides of the Pulsar function use protobuf for decoupling. In principle, the language supported by protobuf can be supported by the pulsar function. This greatly simplifies our work on developing the go function client, and we don't have to worry about what happens to the runtime and the worker. We treat the instance of the go language to be implemented as the client side, and the two interact through the protobuf protocol. We only need to generate a pb file of the go language according to the pre-defined proto file, and encapsulate a go function client on the basis of this, and expose it to external users. Before we provided the Java and python client of the pulsar function to the community, but as the go community grows, there is more and more demand for the go function client, so we urgently need the go function client, one of which is the client that enriches the pulsar function. Second, to facilitate people familiar with the go language, quickly understand and use the pulsar function.
