@@ -397,7 +397,7 @@ git add versioned_sidebars/*
 
 6. Send out a PR request for review.
 
-7. Once the PR is approved and merged to master, trigger the [pulsar-website-build](https://builds.apache.org/job/pulsar-website-build/).
+7. Once the PR is approved and merged to master, wait 6 hours for the new website build.
 
 8. Once the build is done, the new website should be automatically published. Open https://pulsar.apache.org in your browsers to verify all the changes are alive. If the website build succeeds but the website has not updated, you can try to Sync git repo at (https://selfserve.apache.org/). Click the "Synchronize Git Repositories" and then select apache/pulsar.
 
