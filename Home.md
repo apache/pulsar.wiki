@@ -7,9 +7,8 @@ We encourage you to document any big change or feature or any addition to public
 
 
 ### Proposed
-* [[PIP-73: Configurable data source priority for message reading]]
-* [[PIP-72: Introduce Pulsar Interface Taxonomy: Audience and Stability Classification]]
-* [[PIP-71: Pulsar SQL migrate SchemaHandle to presto decoder]]
+* [[PIP 73: Configurable data source priority for message reading]]
+* [[PIP 71: Pulsar SQL migrate SchemaHandle to presto decoder]]
 * [[PIP 70: Introduce lightweight raw Message metadata]]
 * [[PIP-69: Schema design for Go client]]
 * [[PIP-68: Exclusive Producer]]
@@ -30,7 +29,7 @@ We encourage you to document any big change or feature or any addition to public
 * [[PIP 21: Pulsar Edge Component]]
 
 ### Accepted
-* [[PIP-72: Introduce Pulsar Interface Taxonomy: Audience and Stability Classification]]
+* [[PIP 72: Introduce Pulsar Interface Taxonomy: Audience and Stability Classification]]
 * [[PIP 65: Adapting Pulsar IO Sources to support Batch Sources]]
 * [[PIP 61: Advertised multiple addresses]]
 * [[PIP 60: Support Proxy server with SNI routing]]
