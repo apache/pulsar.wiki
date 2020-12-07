@@ -90,6 +90,7 @@ We encourage you to document any big change or feature or any addition to public
 
  * [Release Candidate Validation](https://github.com/apache/incubator-pulsar/wiki/Release-Candidate-Validation)
  * [[Pulsar Improvement Proposal (PIP)]]
+ * [[Pulsar Improvement Proposal Template]]
 
 ## Committers documentation
 
