@@ -7,6 +7,7 @@ We encourage you to document any big change or feature or any addition to public
 
 
 ### Proposed
+* [[PIP 75: Replace protobuf code generator]]
 * [[PIP 74: Pulsar client memory limits]]
 * [[PIP 73: Configurable data source priority for message reading]]
 * [[PIP 71: Pulsar SQL migrate SchemaHandle to presto decoder]]
