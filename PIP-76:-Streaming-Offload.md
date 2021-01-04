@@ -263,3 +263,5 @@ No matter which offloader managed ledger are using currently, managed ledger can
 # Tests Plan
 
 Integration Test (Filesystem Offloader)
+
+- Offload mechanism should be  transparent to readers, so the test will included a mixed ledger-based and streaming offload result to read to check the compatibility.
