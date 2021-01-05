@@ -7,6 +7,7 @@ We encourage you to document any big change or feature or any addition to public
 
 
 ### Proposed
+* [[PIP 77: Contribute Supernova to Apache Pulsar]]
 * [[PIP 76: Streaming Offload]]
 * [[PIP 75: Replace protobuf code generator]]
 * [[PIP 74: Pulsar client memory limits]]
