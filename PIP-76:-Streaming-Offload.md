@@ -3,6 +3,8 @@
 - Release: 2.8.0
 - Proposal time: 2020-12-23
 
+---
+
 # Motivation
 
 [PIP 17](https://github.com/apache/pulsar/wiki/PIP-17:-Tiered-storage-for-Pulsar-topics) introduced the data offloading mechanism for Pulsar and many users enable the data offloading to reduce the cold data storage costs. But in [PIP 17](https://github.com/apache/pulsar/wiki/PIP-17:-Tiered-storage-for-Pulsar-topics), the data offloading is triggered automatically when rolling over a ledger or manually trigger data offloading through the Pulsar admin CLI. Both of these two ways to offload data are tight coupling with the leger rollover mechanism. So if you want to control the size of each offloaded data block, you need to tune the ledger rollover policy.
@@ -242,23 +244,48 @@ interface OffloadHandle {
 - Add size config `maxSizePerOffloadSegmentMbytes` to decide when to trigger offloading for streaming offload.
 - Add time config `maxOffloadSegmentRolloverTimeMinutes` to decide when to trigger offloading for streaming offload.
 
-## Compatibility
+# Compatibility
 
-For user stay in ledger-based offload:
+All the metadata changes and the offload data format changes that introduced in the proposal can guarantee backward compatibility, this means the new version Pulsar can read the offloaded data from the old version Pulsar, but the old version Pulsar can&#39;t read the offloaded data from the new version Pulsar if the new version Pulsar enabled streaming offload.
 
-- Nothing will be changed except some no used fields in metadata.
+# Migration
 
-For user switch from ledger-based offload to streaming offload:
+## Migrate to streaming offload
 
-- Streaming offload will begin when last ledger-based offload finished.
+For users who want to migrate to streaming offload, they can enable the streaming offload at the broker level, namespace level, or topic level.
+
+- Streaming offload will begin when the last ledger-based offload finished.
 - For offloaded data readers, they will distinguish two format storage object by metadata, and choose the suitable decoder for each storage object.
 
-For user switch from streaming offload back to ledger-based offload:
+## Rollback to ledger based offload
 
-- Streaming offload will finish after current ledger closed, and a ledger-based offloader will start consequently.
+For users who want to rollback to the ledger-based offload, they can disable the streaming offload at the broker level, namespace level, or topic level.
+
+- Streaming offload will finish after the current ledger closed, and a ledger-based offloader will start consequently.
 - For offloaded data readers, they will distinguish two format storage object by metadata, and choose the suitable decoder for each storage object.
 
-No matter which offloader managed ledger are using currently, managed ledger can read from both two data format.
+In some situations, users might want to roll back to an old version when encountering some unexpected behavior on the new version. If the streaming offload is enabled on the cluster, the data might already be offloaded to the tiered storage with the new data format and the offload metadata format, since the old program can&#39;t read the new format data and metadata, so users must to understand the behavior when rollback to an old version.
+
+If users want to roll back to old Pulsar version when streaming offload have already executed. The offloaded data will be not valid for older version pulsar cluster(because new offload segments are not arranged per ledger), users should delete the offloaded data by cluster command before roll back. Otherwise, old Pulsar cluster will try to read offloaded data and print error log, and the data will stay in storage without usability.
+
+This is because streaming offload uses a newer version of offload context, which will use some of the old offload context fields, but not use the `complete` field(we add a new compelete field in every offload segment and use that one instead). Older version of Pulsar will treat the context like it tried to offload the corresponding ledger but failed, then try to delete the wrong written object, but such object didn&#39;t exist, this will cost storage resource leak, and generate some error log(says the objects you want to delete does not exist) but the cluster is basically in good condition and can offload data in bookkeeper again.
+
+If tiered storage is enabled for old version Pulsar, it will start offloading(in ledger-based) from where ledger still exists in bookkeeper like former offload attempt failed.
+
+### Expected behavior if user switch to old version Pulsar directly
+
+- Invalid data will be stored in tiered storage.
+- The cluster will offload the data exists in bookkeeper like former offload behavior started but failed.
+
+### Rollback guide
+
+If you need to rollback to an old version Pulsar cluster, follow this guide can help you to do it quickly produce minimal unexpected behavior.
+
+- First use configurations to ensure most data are still stored in bookkeeper, this will be the only data you can get from old cluster.
+- Disable data offloading(for both streaming and ledger-based).
+- Switch to old version cluster.
+- If you need, you can enable ledger-based offload again, this will produce some error log about can&#39;t find object for some key, but it&#39;s OK and will finished after ledger-based offload done for existing ledgers.
+- Remove streaming offloaded data in you storage, you can distinguish them by object name format or bucket name if you give a specific bucket name to them before.
 
 # Tests Plan
 
