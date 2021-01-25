@@ -9,14 +9,10 @@ We encourage you to document any big change or feature or any addition to public
 ### Proposed
 * [[PIP 77: Contribute Supernova to Apache Pulsar]]
 * [[PIP 76: Streaming Offload]]
-* [[PIP 75: Replace protobuf code generator]]
 * [[PIP 74: Pulsar client memory limits]]
 * [[PIP 73: Configurable data source priority for message reading]]
 * [[PIP 71: Pulsar SQL migrate SchemaHandle to presto decoder]]
-* [[PIP 70: Introduce lightweight broker entry metadata]]
-* [[PIP 69: Schema design for Go client]]
 * [[PIP 68: Exclusive Producer]]
-* [[PIP 67: Pulsarctl - An alternative tools of pulsar-admin]]
 * [[PIP 66: Pulsar Function Mesh]]
 * [[PIP 64: Introduce REST endpoints for producing, consuming and reading messages]]
 * [[PIP 63: Readonly Topic Ownership Support]]
@@ -33,7 +29,11 @@ We encourage you to document any big change or feature or any addition to public
 * [[PIP 21: Pulsar Edge Component]]
 
 ### Accepted
+* [[PIP 75: Replace protobuf code generator]]
 * [[PIP 72: Introduce Pulsar Interface Taxonomy: Audience and Stability Classification]]
+* [[PIP 70: Introduce lightweight broker entry metadata]]
+* [[PIP 69: Schema design for Go client]]
+* [[PIP 67: Pulsarctl - An alternative tools of pulsar-admin]]
 * [[PIP 65: Adapting Pulsar IO Sources to support Batch Sources]]
 * [[PIP 61: Advertised multiple addresses]]
 * [[PIP 60: Support Proxy server with SNI routing]]
