@@ -18,7 +18,7 @@ Here is an image of concept (second one is new concept). As you can see, each pa
 
 ![limit_num_of_partitions_diff_v2](https://user-images.githubusercontent.com/22067228/106077321-b19dfb80-6154-11eb-8e5c-d3dddee0b0b5.png)
 
-Also, this change allows us to scale producers by increasing partitions even where maxProducersPerTopic is set.
+Also, this change allows us to scale producers by increasing partitions even where `maxProducersPerTopic` is set.
 For example, suppose system has producer limit. Currently, if topic reaches to its limit, then we have to create new topics or increase limit config. But suppose all producers connect to system with using above features, we can avoid producers from connecting to all partitions and thus scale producers by only increasing partitions (without increasing the max producer limit or creating new topics).
 
 ### Public Interfaces
