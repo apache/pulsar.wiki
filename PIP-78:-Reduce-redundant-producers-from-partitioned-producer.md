@@ -13,7 +13,7 @@ Some cases as below.
 2. SinglePartition routing mode
    - each producer uses only one partition
 
-In this PIP, we reduce the number of producers to use system resources (e.g. Broker memory) more efficiently.
+In this PIP, we reduce the number of producers to use system resources (e.g. connections between Client and Broker, memory usage of both Client and Broker) more efficiently.
 Here is an image of concept (second one is new concept). As you can see, each partitioned producer connects to part of partitions and the number of producers is less than or equal to 24.
 
 ![limit_num_of_partitions_diff_v2](https://user-images.githubusercontent.com/22067228/106077321-b19dfb80-6154-11eb-8e5c-d3dddee0b0b5.png)
