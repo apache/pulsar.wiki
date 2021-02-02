@@ -1,7 +1,7 @@
 * **Status**: Under Discussion
 * **Author**: [Yuri Mizushima](https://github.com/equanz)
 * **Pull Request**:
-* **Mailing List discussion**: https://mail-archives.apache.org/mod_mbox/pulsar-dev/202101.mbox/%3CE2E7B0CB-EB0B-4A10-94E9-210C7F9A06CB%40yahoo-corp.jp%3E
+* **Mailing List discussion**: https://mail-archives.apache.org/mod_mbox/pulsar-dev/202102.mbox/%3c5490ED12-C172-4AD6-8E77-2E70C66C9793@yahoo-corp.jp%3e
 * **Release**:
 
 ### Motivation
