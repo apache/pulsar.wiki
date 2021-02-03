@@ -1,3 +1,5 @@
+## Meeting Information
+
 The community meeting runs bi-weekly on:
 
 - Tuesday: 4 PM - 5 PM PT / 8 AM - 9 AM China Time
@@ -35,4 +37,9 @@ Meeting ID: 890 0604 0489
 Passcode: 693315
 Find your local number: https://us02web.zoom.us/u/kbXk2kMF2R
 
+---
 
+## Recordings
+
+| Meeting Date | Recording | Access Code |
+| 02/02/2021 | [Link](https://us02web.zoom.us/rec/share/er_W2_xkbre7-z2Ky3KoZWeQVTQTKKERrd3U0W5HsVRGBRmCQxkVs3oGAtPyEUAq.RHYOaY3yAm0qVWw4) | `7!&a*.bd` |
