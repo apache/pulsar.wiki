@@ -42,4 +42,5 @@ Find your local number: https://us02web.zoom.us/u/kbXk2kMF2R
 ## Recordings
 
 | Meeting Date | Recording | Access Code |
+| ------------ | --------- | ----------- |
 | 02/02/2021 | [Link](https://us02web.zoom.us/rec/share/er_W2_xkbre7-z2Ky3KoZWeQVTQTKKERrd3U0W5HsVRGBRmCQxkVs3oGAtPyEUAq.RHYOaY3yAm0qVWw4) | `7!&a*.bd` |
