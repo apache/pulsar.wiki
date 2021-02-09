@@ -9,7 +9,6 @@ We encourage you to document any big change or feature or any addition to public
 ### Proposed
 * [[PIP 79: Reduce redundant producers from partitioned producer]]
 * [[PIP 77: Contribute Supernova to Apache Pulsar]]
-* [[PIP 76: Streaming Offload]]
 * [[PIP 74: Pulsar client memory limits]]
 * [[PIP 73: Configurable data source priority for message reading]]
 * [[PIP 71: Pulsar SQL migrate SchemaHandle to presto decoder]]
@@ -22,7 +21,6 @@ We encourage you to document any big change or feature or any addition to public
 * [[PIP 57: Improve Broker's Zookeeper Session Timeout Handling]]
 * [PIP 56: Python3 Migration](https://github.com/apache/pulsar/wiki/PIP-56:-Python3-Migration)
 * [[PIP 51: Tenant policy support]]
-* [[PIP 50: Package Management]]
 * [[PIP 49: Permission levels and inheritance]]
 * [[PIP 48: hierarchical admin api]]
 * [[PIP 46: Next-gen Proxy]]
@@ -30,6 +28,8 @@ We encourage you to document any big change or feature or any addition to public
 * [[PIP 21: Pulsar Edge Component]]
 
 ### Accepted
+* [[PIP 76: Streaming Offload]]
+* [[PIP 50: Package Management]]
 * [[PIP 75: Replace protobuf code generator]]
 * [[PIP 72: Introduce Pulsar Interface Taxonomy: Audience and Stability Classification]]
 * [[PIP 70: Introduce lightweight broker entry metadata]]
