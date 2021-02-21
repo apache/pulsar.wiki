@@ -7,6 +7,7 @@ We encourage you to document any big change or feature or any addition to public
 
 
 ### Proposed
+* [[PIP 80: Unified namespace-level admin API]]
 * [[PIP 79: Reduce redundant producers from partitioned producer]]
 * [[PIP 77: Contribute Supernova to Apache Pulsar]]
 * [[PIP 74: Pulsar client memory limits]]
