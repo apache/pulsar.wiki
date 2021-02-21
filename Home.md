@@ -7,6 +7,7 @@ We encourage you to document any big change or feature or any addition to public
 
 
 ### Proposed
+* [[PIP 81: Split the individual acknowledgments into multiple entries]]
 * [[PIP 80: Unified namespace-level admin API]]
 * [[PIP 79: Reduce redundant producers from partitioned producer]]
 * [[PIP 77: Contribute Supernova to Apache Pulsar]]
