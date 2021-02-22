@@ -43,5 +43,7 @@ Find your local number: https://us02web.zoom.us/u/kbXk2kMF2R
 
 | Meeting Date | Recording | Access Code |
 | ------------ | --------- | ----------- |
+| 02/18/2021 | [Link](https://streamnative.zoom.us/rec/share/KW8vwZ68Wo-AY1yuNrkPPnTP03F4UfLe_-ZYhOCVUCPxMQJ0TEsHBEFwiHOn0b46.FvkAK3GKybb6B8vE) | `m44upHZ^` |
+| 02/16/2021 | No recording | - |
 | 02/04/2021 | [Link](https://us02web.zoom.us/rec/share/RNN0t2N35oJPn4qxcydG8JdYzulODfZlvMyqtWTHI-pb9S3JjreVJ7NYuWEm9mo.2z5CcwVXLKm3QAKA) | `1zNWV+md` |
 | 02/02/2021 | [Link](https://us02web.zoom.us/rec/share/er_W2_xkbre7-z2Ky3KoZWeQVTQTKKERrd3U0W5HsVRGBRmCQxkVs3oGAtPyEUAq.RHYOaY3yAm0qVWw4) | `7!&a*.bd` |
