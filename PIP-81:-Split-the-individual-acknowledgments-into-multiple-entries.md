@@ -54,13 +54,11 @@ As shown below:
 # Changes
 
 ## API Changes
-1.
-add API 
+1.add API 
 `List<List<MLDataFormats.MessageRange>> buildIndividualDeletedMessageRanges()`
 The returned results are stored in accordance with the ledger dimension, and each ledger has a list
 
-2.
-add API `lruSwitch(long ledgerIdSwitchIn)`
+2.add API `lruSwitch(long ledgerIdSwitchIn)`
 When ledgerId is in the maker's index, but not stored in the memory, call `lruSwitch(long ledgerIdSwitchIn)` to switch acknowledgment data
 
 ## Protocol Changes
