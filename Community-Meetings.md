@@ -47,3 +47,9 @@ Find your local number: https://us02web.zoom.us/u/kbXk2kMF2R
 | 02/16/2021 | No recording | - |
 | 02/04/2021 | [Link](https://us02web.zoom.us/rec/share/RNN0t2N35oJPn4qxcydG8JdYzulODfZlvMyqtWTHI-pb9S3JjreVJ7NYuWEm9mo.2z5CcwVXLKm3QAKA) | `1zNWV+md` |
 | 02/02/2021 | [Link](https://us02web.zoom.us/rec/share/er_W2_xkbre7-z2Ky3KoZWeQVTQTKKERrd3U0W5HsVRGBRmCQxkVs3oGAtPyEUAq.RHYOaY3yAm0qVWw4) | `7!&a*.bd` |
+
+## PIP Discussions
+
+| Meeting Date | Recording | Access Code |
+| ------------ | --------- | ----------- |
+| [PIP-81](https://github.com/apache/pulsar/wiki/PIP-81%3A-Split-the-individual-acknowledgments-into-multiple-entries) | [Link](https://streamnative.zoom.us/rec/share/3TExDoGnO7kvIXwWJwnPYR4xWVaUPxKKOhn-jgGVU7pV1RxH9JlBtZvKMke8-TrQ.er4JHJaaNroRr2pz) | `4*HnG0XF` |
