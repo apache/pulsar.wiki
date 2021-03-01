@@ -1,6 +1,6 @@
 
 * **Status**: Proposal
-* **Author**: Bharani Chadalavada, Kaushik Ghosh, Ravi Vaidyanathan, Matteo Merli
+* **Authors**: Bharani Chadalavada, Kaushik Ghosh, Ravi Vaidyanathan, Matteo Merli
 * **Pull Request**:
 * **Mailing List discussion**:
 * **Release**:
