@@ -403,6 +403,8 @@ git add versioned_sidebars/*
 
 9. Publish the release on GitHub, copying the same release notes: https://github.com/apache/pulsar/releases
 
+10. Update the deploy version to the current release version in deployment/terraform-ansible/deploy-pulsar.yaml
+
 #### 17. Announce the release
 
 Once the release artifacts are available in the Apache Mirrors and the website is updated,
