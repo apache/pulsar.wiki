@@ -2,7 +2,7 @@
 
 The community meeting runs bi-weekly on:
 
-- Tuesday: 4 PM - 5 PM PT / 8 AM - 9 AM China Time
+- Tuesday: 4 PM - 5 PM PT / 7 AM - 8 AM China Time
 - Thursday: 8 AM - 9 AM PT / 5 PM - 6 PM CET
 
 The meeting is typically comprised of 3 parts:
