@@ -48,6 +48,8 @@ evenly distribute the quotas across all namespaces. Similarly if the
 limits are configured at namespace level, it is not a goal to evenly
 distribute the quota across all topics in the namespace.
 
+Rate Limit configured via the ResourceGroup will not be enforced on
+cross-cluster replication.
 
 ## Implementation
 
@@ -57,12 +59,14 @@ In order to implement the rate limiting per namespace or tenant, we’re
 going to introduce the concept of a “ResourceGroup”. A ResourceGroup
 is defined as the grouping of different rate limit quotas and it can
 be associated with different resources, for example a Pulsar tenant or
-a Pulsar namespace to start with.
+a Pulsar namespace to start with. The usage quota on the ResourceGroup
+is shared among all the entities (tenants, namespaces) that are attached
+to the resource group. 
+
 
 In addition to rate limiting (in bytes/s and msg/s), for producers and
 consumers, the configuration of the ResourceGroup might also contain
-additional quotas in the future, such as the storage quota, although
-that is outside the scope of this current proposal.
+other quotas in the future [ for e.g., storage quota].
 
 ### Enforcement
 
@@ -114,17 +118,17 @@ on the internal topic. The format of the update will be like:
 {
    broker : “broker-1.example.com”,
    usage : {
-      “tenant-1/ns1” : {
+      “resource-group-1” : {
          topics: 1,
          publishedMsg : 100,
          publishedBytes : 100000,
       },
-      “tenant-1/ns2” : {
+      “resource-group-2” : {
          topics: 1,
          publishedMsg : 1000,
          publishedBytes : 500000,
       },
-      “tenant-2” : {
+      “resource-group-3” : {
          topics: 1,
          publishedMsg : 80000,
          publishedBytes : 9999999,
@@ -244,6 +248,11 @@ broker, it can choose to either sub-divide it evenly across it’s own
 topics/partitions or sub-divide it proportional to the usages of each
 topic/partition.
 
+#### Avoidance of old messages
+
+Because communication on the control topic is periodic, stale messages
+(as determined from the publish time in the Pulsar metadata) can be
+discarded by consumers.
 
 ### Resource consumption considerations
 
@@ -308,6 +317,188 @@ Few optimizations that can reduce the overall bandwidth:
 The usage data doesn’t require persistent storage. So, there is no
 persistent storage overhead.
 
+
+### ResourceGroup Configuration
+
+#### Global Configuration
+
+ * `resourceUsagePublishTopicName`: Name of the Topic to which `ResourceGroup` usage will be published, eg. `non-persistent://pulsar/system/resource-usage`
+ * `resourceUsagePublishToTopic`: Boolean to enable/disable the `ResourceGroup` usage publish.
+ * `resourceUsagePublishIntervalInSecs`: Interval cadence at which the `ResourceGroup` usage will be published on the above mentioned topic.
+
+
+#### ResourceGroup REST-API
+
+All APIs related to ResourceGroup will require admin privileges, this
+keeps it simple and if we see a  need to change this in the future we
+shall handle it at that time.
+
+##### Create/update ResourceGroup
+
+```
+PUT admin/v2/resourcegroup/{resourcegroup}
+
+Path Parameters
+
+Resourcegroup - Name of the resourcegroup to create
+
+Body
+
+publishRateInmsgs  - Number of message per period
+PublishRateInbytes - Number of bytes per period
+DispatchRateInmsgs  - Number of messages per period
+DispatchRateInbytes - Number of bytes per period
+
+
+Responses
+
+
+403 - Don't have admin permissions.
+```
+
+##### Get ResourceGroup detail
+
+```
+GET admin/v2/resourcegroup/{resourcegroup}
+
+Path Parameters
+
+Resourcegroup - Name of the resourcegroup to lookup
+
+Body
+
+Empty
+
+Responses
+
+
+200 - Successful operation.
+403 - Don’t have admin permissions.
+
+Response body on success
+
+
+PublishRatelimitinmsgs  - Number of message per period
+PublishRatelimitinbytes - Number of bytes per period
+DispatchRatelimitinmsgs  - Number of messages per period
+DispatchRatelimitinbytes - Number of bytes per period
+```
+
+
+
+##### Get List of ResourceGroups
+
+```
+GET admin/v2/resourcegroup/
+
+Path Parameters
+
+Empty
+
+Body
+
+Empty
+
+Responses
+
+
+200 - Successful operations.
+403 - Don’t have admin permissions.
+
+Response body on success
+
+List of Resourcegroups.
+
+
+Delete ResourceGroup
+DELETE admin/v2/resourcegroup/{resourcegroup}
+
+Path Parameters
+
+Resourcegroup - Name of the resourcegroup to delete
+
+Body
+
+Empty
+
+Responses
+
+
+200 - success
+403 - Don’t have admin permissions
+```
+
+
+##### Attach ResourceGroup to namespace
+Question: Since v2 api of namespace create takes the policies in the body 
+should we just add the resource group as one more parameter in the namespace PUT itself?
+
+```
+PUT admin/v2/namespaces/{tenant}/{namespace}/resourcegroup/{resourcegroup}
+
+Path Parameters
+
+Tenant - name of tenant
+Namespace - name of namespace
+Resourcegroup - name of resourcegroup
+
+Body
+
+Empty
+
+Responses
+
+403 - Don’t have admin permissions.
+```
+
+##### Detach ResourceGroup from namespace
+
+```
+DELETE admin/v2/namespaces/{tenant}/{namespace}/resourcegroup
+
+Path Parameters
+
+Tenant - name of tenant
+Namespace - name of namespace
+
+Body
+
+Empty.
+
+Responses
+
+200 - Successful operation.
+403 - Don’t have admin permissions.
+```
+
+##### Get ResourceGroup attached to namespace
+
+```
+GET admin/v2/namespaces/{tenant}/{namespace}/resourcegroup
+
+Path Parameters
+
+Tenant - name of tenant
+Namespace - name of namespace
+
+Body
+
+Empty.
+
+Responses
+
+403 - Don’t have admin persmissions
+
+Response body on success
+
+Name of the Resourcegroup attached to this namespace
+```
+
+##### Attach ResourceGroup to tenant
+##### Detach ResourceGroup from tenant
+##### Get ResourceGroup from tenant
+
+The above tenant APIs will be similar as defined for namespace.
 
 ## Alternative approaches
 
