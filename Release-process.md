@@ -382,14 +382,14 @@ yarn install
 yarn run version <release-version>
 ```
 
-After you run this command, a new folder `version-<release-version>` is added in the `site2/website/versioned_docs` directory, a new sidebar file `version-<release-version>-sidebars.json` is added in the `site2/website/versioned_sidebars` directory, and the new version is added in the `versions.json` file, shown as follows: 
+    After you run this command, a new folder `version-<release-version>` is added in the `site2/website/versioned_docs` directory, a new sidebar file `version-<release-version>-sidebars.json` is added in the `site2/website/versioned_sidebars` directory, and the new version is added in the `versions.json` file, shown as follows: 
 
-```shell
-versioned_docs/version-<release-version>
-versioned_sidebars/version-<release-version>-sidebars.json 
-```
+    ```shell
+    versioned_docs/version-<release-version>
+    versioned_sidebars/version-<release-version>-sidebars.json 
+    ```
 
-> Note: You can move the latest version under the old version in the `versions.json` file. Make sure the Algolia index works before moving 2.X.0 as the current stable.
+    > Note: You can move the latest version under the old version in the `versions.json` file. Make sure the Algolia index works before moving 2.X.0 as the current stable.
 
 4. Update `releases.json` file by adding `<release-version>` to the second of the list(this is to make search could work. After your PR is merged, the Pulsar website is built and tagged for search, you can change it to the first list).
 
@@ -398,19 +398,19 @@ versioned_sidebars/version-<release-version>-sidebars.json
    After your PR is approved and merged to master, the website is published automatically after new website build. The website is built every 6 hours.
 
 6. Check the new website after website build.  
-   Open https://pulsar.apache.org in your browsers to verify all the changes are alive. If the website build succeeds but the website is not updated, you can try to Sync git repo at (https://selfserve.apache.org/). Click the "Synchronize Git Repositories" and then select apache/pulsar.
+   Open https://pulsar.apache.org in your browsers to verify all the changes are alive. If the website build succeeds but the website is not updated, you can try to Sync git repository. Navigate to https://selfserve.apache.org/ and click the "Synchronize Git Repositories" and then select apache/pulsar.
 
-7. Publish the release on GitHub, copying the same release notes: https://github.com/apache/pulsar/releases
+7. Publish the release on GitHub, and copy the same release notes: https://github.com/apache/pulsar/releases
 
 8. Update the deploy version to the current release version in deployment/terraform-ansible/deploy-pulsar.yaml
 
-9. Generate the doc set and sidebar file for the next minor release `2.X.1` based on the `master` branch. You can follow step 1, 2, 3 and submit those files to apache/pulsar repository. This step is a preparation for `2.X.1` release.  
+9. Generate the doc set and sidebar file for the next minor release `2.X.1` based on the `site2/docs` folder. You can follow step 1, 2, 3 and submit those files to apache/pulsar repository. This step is a preparation for `2.X.1` release.  
 
 ### Update the site for minor releases
 
 The new updates for the minor release docs are processed in its doc set and sidebar file directly before release. You can follow step 4~8 (in major release) to update the site.
 
-To make preparation for the next minor release, you need to generate the doc set and sidebar file based on the previous release. Take `2.X.2` as example. `2.X.2` doc set and sidebar.json file are generated based on `2.X.1`. You can make it with the following steps:
+To make preparation for the next minor release, you need to generate the doc set and sidebar file based on the previous release. Take `2.X.2` as example, `2.X.2` doc set and sidebar.json file are generated based on `2.X.1`. You can make it with the following steps:
 
 1. Copy the `version-2.X.1` doc set and `version-2.X.1-sidebars.json` file and rename them as `version-2.X.2` doc set and `version-2.X.2-sidebars.json` file.  
 
@@ -418,8 +418,8 @@ To make preparation for the next minor release, you need to generate the doc set
 
 3. Submit the new doc set and sidebar.json file to the apache/pulsar repository.
 
-> **Note**
-> The `yarn run version <release-version>` command generates the new doc set and sidebar.json file based on the `site2/docs` folder.
+> **Note**    
+> The `yarn run version <release-version>` command generates the new doc set and sidebar.json file based on the `site2/docs` folder.    
 > The minor release doc is generated based on the previous minor release (e.g.: `2.X.2` doc is generated based on `2.X.1`, and `2.X.3`doc is generated based on `2.X.2`), so you cannot use the `yarn run version <release-version>` command directly.
 
 ## 17. Announce the release
