@@ -382,14 +382,14 @@ yarn install
 yarn run version <release-version>
 ```
 
-    After you run this command, a new folder `version-<release-version>` is added in the `site2/website/versioned_docs` directory, a new sidebar file `version-<release-version>-sidebars.json` is added in the `site2/website/versioned_sidebars` directory, and the new version is added in the `versions.json` file, shown as follows: 
+  After you run this command, a new folder `version-<release-version>` is added in the `site2/website/versioned_docs` directory, a new sidebar file `version-<release-version>-sidebars.json` is added in the `site2/website/versioned_sidebars` directory, and the new version is added in the `versions.json` file, shown as follows: 
 
-    ```shell
-    versioned_docs/version-<release-version>
-    versioned_sidebars/version-<release-version>-sidebars.json 
-    ```
+  ```shell
+  versioned_docs/version-<release-version>
+  versioned_sidebars/version-<release-version>-sidebars.json 
+  ```
 
-    > Note: You can move the latest version under the old version in the `versions.json` file. Make sure the Algolia index works before moving 2.X.0 as the current stable.
+  > Note: You can move the latest version under the old version in the `versions.json` file. Make sure the Algolia index works before moving 2.X.0 as the current stable.
 
 4. Update `releases.json` file by adding `<release-version>` to the second of the list(this is to make search could work. After your PR is merged, the Pulsar website is built and tagged for search, you can change it to the first list).
 
@@ -419,8 +419,8 @@ To make preparation for the next minor release, you need to generate the doc set
 3. Submit the new doc set and sidebar.json file to the apache/pulsar repository.
 
 > **Note**    
-> The `yarn run version <release-version>` command generates the new doc set and sidebar.json file based on the `site2/docs` folder.    
-> The minor release doc is generated based on the previous minor release (e.g.: `2.X.2` doc is generated based on `2.X.1`, and `2.X.3`doc is generated based on `2.X.2`), so you cannot use the `yarn run version <release-version>` command directly.
+> - The `yarn run version <release-version>` command generates the new doc set and sidebar.json file based on the `site2/docs` folder.    
+> - The minor release doc is generated based on the previous minor release (e.g.: `2.X.2` doc is generated based on `2.X.1`, and `2.X.3`doc is generated based on `2.X.2`), so you cannot use the `yarn run version <release-version>` command directly.
 
 ## 17. Announce the release
 
