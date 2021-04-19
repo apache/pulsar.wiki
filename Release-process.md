@@ -1,12 +1,9 @@
 
-This page contains instructions for Pulsar committers on
-how to perform a release.
+This page contains instructions for Pulsar committers on how to perform a release.
 
-If you haven't already done it, create and publish the GPG
-key with which you'll be signing the release artifacts.
-Instructions are at [Create GPG keys to sign release artifacts](https://github.com/apache/pulsar/wiki/Create-GPG-keys-to-sign-release-artifacts).
+If you haven't already done it, [create and publish the GPG key](https://github.com/apache/pulsar/wiki/Create-GPG-keys-to-sign-release-artifacts) to sign the release artifacts.
 
-Before you start the next release steps, make sure you have installed the **jdk8** and maven **3.6.1**. 
+Before you start the next release steps, make sure you have installed the **JDK8** and maven **3.6.1**. 
 
 ## Release workflow
 
@@ -30,9 +27,9 @@ The steps for releasing are as follows:
 17. Write a blog post for the release (optional)
 18. Remove old releases
 
-## Steps in detail
+The following are details for each step.
 
-#### 1. Create the release branch
+## 1. Create the release branch
 
 We are going to create a branch from `master` to `branch-v2.X`
 where the tag will be generated and where new fixes will be
@@ -55,7 +52,7 @@ cd pulsar
 git checkout -b branch-2.X origin/master
 ```
 
-#### 2. Update project version and tag
+## 2. Update project version and tag
 
 During the release process, we are going to initially create
 "candidate" tags, that after verification and approval will
@@ -86,7 +83,7 @@ git push origin v2.X.0-candidate-1
 
 For minor release, tag is like `2.3.1`.
 
-#### 3. Build and inspect the artifacts
+## 3. Build and inspect the artifacts
 
 ```shell
 mvn install
@@ -119,7 +116,7 @@ Inspect the artifacts:
 
 * Use instructions in [Release-Candidate-Validation](Release-Candidate-Validation) to do some sanity checks on the produced binary distributions.
 
-##### 3.1. Build RPM and DEB packages
+### 3.1. Build RPM and DEB packages
 
 ```shell
 pulsar-client-cpp/pkg/rpm/docker-build-rpm.sh
@@ -130,7 +127,7 @@ pulsar-client-cpp/pkg/deb/docker-build-deb.sh
 This will leave the RPM/YUM and DEB repo files in `pulsar-client-cpp/pkg/rpm/RPMS/x86_64` and
 `pulsar-client-cpp/pkg/deb/BUILD/DEB` directory.
 
-#### 4. Sign and stage the artifacts
+## 4. Sign and stage the artifacts
 
 The `src` and `bin` artifacts need to be signed and uploaded to the dist SVN
 repository for staging.
@@ -150,7 +147,7 @@ svn add *
 svn ci -m 'Staging artifacts and signature for Pulsar release 2.X.0'
 ```
 
-#### 5. Stage artifacts in maven
+## 5. Stage artifacts in maven
 
 Upload the artifacts to ASF Nexus:
 
@@ -174,7 +171,7 @@ should be available, something like
 https://repository.apache.org/content/repositories/orgapachepulsar-XYZ
 
 
-#### 6. Move master branch to next version
+## 6. Move master branch to next version
 
 We need to move master version to next iteration `X + 1`.
 
@@ -188,7 +185,7 @@ git commit -m 'Bumped version to 2.Y.0-SNAPSHOT' -a
 Since this needs to be merged in `master`, we need to follow the regular process
 and create a Pull Request on github.
 
-#### 7. Write release notes
+## 7. Write release notes
 
 Check the milestone in Github associated with the release.
 https://github.com/apache/pulsar/milestones?closed=1
@@ -197,7 +194,7 @@ In the release item, add the list of most important changes that happened in the
 release and a link to the associated milestone, with the complete list of all the
 changes.
 
-#### 8. Run the vote
+## 8. Run the vote
 
 Send an email on the Pulsar Dev mailing list:
 
@@ -244,7 +241,7 @@ vote as well.
 
 If the release is approved here, we can then proceed to next step.
 
-#### 9. Promote the release
+## 9. Promote the release
 
 Create the final git tag:
 
@@ -264,7 +261,7 @@ select the staging repository associated with the RC candidate that was approved
 will be like `orgapachepulsar-XYZ`. Select the repository and click on "Release". Artifacts
 will now be made available on Maven central.
 
-#### 10. Publish Docker Images
+## 10. Publish Docker Images
 
 - a) Run `cd $PULSAR_HOME/docker && ./build.sh` build docker images.
 - b) Run `cd $PULSAR_HOME/docker && ./publish.sh` publish all images, once it is done,  check https://hub.docker.com/r/apachepulsar/pulsar/tags/ to make sure the docker image is published.
@@ -272,7 +269,7 @@ will now be made available on Maven central.
 
 > Note: ask Matteo or Sijie for adding you as a maintainer for publishing the docker images
 
-#### 11. Release Helm Chart
+## 11. Release Helm Chart
 
 1. Bump the image version in the Helm Chart: [charts/pulsar/values.yaml](https://github.com/apache/pulsar-helm-chart/blob/master/charts/pulsar/values.yaml)
 
@@ -282,19 +279,19 @@ will now be made available on Maven central.
 
 4. Once it is merged, the chart will be automatically released to Github releases at https://github.com/apache/pulsar-helm-chart and updated to https://pulsar.apache.org/charts.
 
-#### 12. Publish Python Clients
+## 12. Publish Python Clients
 
-> ##### NOTES:
+> **NOTES**
 >
-> 1. you need to create an account on PyPI: https://pypi.org/project/pulsar-client/
+> 1. You need to create an account on PyPI: https://pypi.org/project/pulsar-client/
 >
-> 2. ask Matteo or Sijie for adding you as a maintainer for pulsar-docker on PyPI
+> 2. Ask Matteo or Sijie for adding you as a maintainer for pulsar-docker on PyPI
 
-##### Linux
+### Linux
 
 There is a script that builds and packages the Python client inside Docker images.
 
-> make sure you run following command at the release tag!!
+> Make sure you run following command at the release tag!!
 
 ```shell
 $ pulsar-client-cpp/docker/build-wheels.sh
@@ -310,9 +307,9 @@ $ pip install twine
 $ twine upload pulsar_client-*.whl
 ```
 
-##### MacOS
+### MacOS
 
-> ###### NOTES
+> **NOTES**
 >
 > You need to install following softwares before proceeding:
 >
@@ -337,10 +334,10 @@ Then you can run `twin upload` to upload those wheel files.
 
 If you don't have enough spaces, you can build the python wheel file platform by platform and remove the images under `~/.vagrant.d/boxes` between each run.
 
-#### 13. Publish MacOS libpulsar package
+## 13. Publish MacOS libpulsar package
 Release a new version of libpulsar for MacOS, You can follow the example [here](https://github.com/Homebrew/homebrew-core/pull/53514)
 
-#### 14. Update swagger file
+## 14. Update swagger file
 
 > For major release, the swagger file update happen under `master` branch.
 > while for minor release, swagger file is created from branch-2.x, and need copy to a new branch based on master.
@@ -355,13 +352,16 @@ cp pulsar-broker/target/docs/*.json site2/website/static/swagger/2.X.0
 ```
 Send out a PR request for review.
 
-#### 15. Update release notes
+## 15. Update release notes
 
 Follow [this example](https://github.com/apache/pulsar/pull/2292) to add the release notes there.
 
-#### 16. Update the site
+## 16. Update the site
 
-> For major release, the website update happen under `master` branch.
+The workflow for updating the site is slightly different for major and minor releases. 
+
+### Update the site for major releases
+For major release, the website is updated based on the `master` branch.
 
 1. Create a new branch off master
 
@@ -375,37 +375,54 @@ git checkout -b doc_release_<release-version>
 cd site2/website
 ```
 
-3. Cut a new version of the documentation.
+3. Generate a new version of the documentation.
 
 ```shell
 yarn install
 yarn run version <release-version>
 ```
 
-> Note: once it is done, the `versions.json` will be fixed, please move the latest version under the old version. Make sure the Algolia index works before moving 2.X.0 as the current stable.
-
-After this command, a directory `version-<release-version>` will be added under `site2/website/versioned_docs`. Then,
+After you run this command, a new folder `version-<release-version>` is added in the `site2/website/versioned_docs` directory, a new sidebar file `version-<release-version>-sidebars.json` is added in the `site2/website/versioned_sidebars` directory, and the new version is added in the `versions.json` file, shown as follows: 
 
 ```shell
-git add versioned_docs/*
-git add versioned_sidebars/* 
+versioned_docs/version-<release-version>
+versioned_sidebars/version-<release-version>-sidebars.json 
 ```
 
-4. Update `releases.json` file to add `<release-version>` to the second of the list(this is to make search could work. Then after PR merged, and website is build and tagged for search, change it to the first of the list).
+> Note: You can move the latest version under the old version in the `versions.json` file. Make sure the Algolia index works before moving 2.X.0 as the current stable.
 
-5. Update `Feature Matrix` section the the clients page `versioned_docs/version-<release-version>/getting-started-clients.md` to make it in-sync with the features available in the released version.
+4. Update `releases.json` file by adding `<release-version>` to the second of the list(this is to make search could work. After your PR is merged, the Pulsar website is built and tagged for search, you can change it to the first list).
 
-6. Send out a PR request for review.
+5. Send out a PR request for review.
 
-7. Once the PR is approved and merged to master, wait 6 hours for the new website build.
+   After your PR is approved and merged to master, the website is published automatically after new website build. The website is built every 6 hours.
 
-8. Once the build is done, the new website should be automatically published. Open https://pulsar.apache.org in your browsers to verify all the changes are alive. If the website build succeeds but the website has not updated, you can try to Sync git repo at (https://selfserve.apache.org/). Click the "Synchronize Git Repositories" and then select apache/pulsar.
+6. Check the new website after website build.  
+   Open https://pulsar.apache.org in your browsers to verify all the changes are alive. If the website build succeeds but the website is not updated, you can try to Sync git repo at (https://selfserve.apache.org/). Click the "Synchronize Git Repositories" and then select apache/pulsar.
 
-9. Publish the release on GitHub, copying the same release notes: https://github.com/apache/pulsar/releases
+7. Publish the release on GitHub, copying the same release notes: https://github.com/apache/pulsar/releases
 
-10. Update the deploy version to the current release version in deployment/terraform-ansible/deploy-pulsar.yaml
+8. Update the deploy version to the current release version in deployment/terraform-ansible/deploy-pulsar.yaml
 
-#### 17. Announce the release
+9. Generate the doc set and sidebar file for the next minor release `2.X.1` based on the `master` branch. You can follow step 1, 2, 3 and submit those files to apache/pulsar repository. This step is a preparation for `2.X.1` release.  
+
+### Update the site for minor releases
+
+The new updates for the minor release docs are processed in its doc set and sidebar file directly before release. You can follow step 4~8 (in major release) to update the site.
+
+To make preparation for the next minor release, you need to generate the doc set and sidebar file based on the previous release. Take `2.X.2` as example. `2.X.2` doc set and sidebar.json file are generated based on `2.X.1`. You can make it with the following steps:
+
+1. Copy the `version-2.X.1` doc set and `version-2.X.1-sidebars.json` file and rename them as `version-2.X.2` doc set and `version-2.X.2-sidebars.json` file.  
+
+2. Update the "id" from `version-2.X.1` to `version-2.X.2` for the md files in the `version-2.X.2` doc set and `version-2.X.2-sidebars.json` file.
+
+3. Submit the new doc set and sidebar.json file to the apache/pulsar repository.
+
+> **Note**
+> The `yarn run version <release-version>` command generates the new doc set and sidebar.json file based on the `site2/docs` folder.
+> The minor release doc is generated based on the previous minor release (e.g.: `2.X.2` doc is generated based on `2.X.1`, and `2.X.3`doc is generated based on `2.X.2`), so you cannot use the `yarn run version <release-version>` command directly.
+
+## 17. Announce the release
 
 Once the release artifacts are available in the Apache Mirrors and the website is updated,
 we need to announce the release.
@@ -437,13 +454,13 @@ Regards,
 The Pulsar Team
 ```
 
-#### 18. Write a blog post for the release (optional)
+## 18. Write a blog post for the release (optional)
 
 It is encouraged to write a blog post to summarize the features introduced in this release,
 especially for feature releases.
 You can follow the example [here](https://github.com/apache/pulsar/pull/2308)
 
-#### 19. Remove old releases
+## 19. Remove old releases
 
 Remove the old releases (if any). We only need the latest release there, older releases are
 available through the Apache archive:
