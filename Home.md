@@ -7,6 +7,7 @@ We encourage you to document any big change or feature or any addition to public
 
 
 ### Proposed
+* [[PIP 84 : Pulsar client: Redeliver command add epoch.]]
 * [[PIP 83 : Pulsar client: Message consumption with pooled buffer]]
 * [[PIP 82: Tenant and namespace level rate limiting]]
 * [[PIP 81: Split the individual acknowledgments into multiple entries]]
