@@ -97,7 +97,7 @@ The credentials for SVN are the usual Apache account credentials.
 
 ```shell
 # Checkout the SVN folder containing the KEYS file
-svn co https://dist.apache.org/repos/dist/dev/incubator/pulsar pulsar-dist-dev
+svn co https://dist.apache.org/repos/dist/dev/pulsar pulsar-dist-dev
 cd pulsar-dist-dev
 
 # Export the key in ascii format and append it to the file
@@ -113,7 +113,7 @@ Repeat the same operation for the release KEYS file:
 > If you are not PMC, you can ignore it.
 
 ```shell
-svn co https://dist.apache.org/repos/dist/release/incubator/pulsar pulsar-dist-release
+svn co https://dist.apache.org/repos/dist/release/pulsar pulsar-dist-release
 cd pulsar-dist-release
 # ... Same as above
 
