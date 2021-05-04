@@ -134,7 +134,7 @@ repository for staging.
 
 ```shell
 svn co https://dist.apache.org/repos/dist/dev/pulsar pulsar-dist-dev
-cd svn pulsar-dist-dev
+cd pulsar-dist-dev
 
 # '-candidate-1' needs to be incremented in case of multiple iteration in getting
 #    to the final release)
