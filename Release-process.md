@@ -216,7 +216,7 @@ convenience.
 Source and binary files:
 https://dist.apache.org/repos/dist/dev/pulsar/pulsar-2.X.0-candidate-1/
 
-SHA-1 checksums:
+SHA-512 checksums:
 
 028313cbbb24c5647e85a6df58a48d3c560aacc9  apache-pulsar-2.X.0-SNAPSHOT-bin.tar.gz
 f7cc55137281d5257e3c8127e1bc7016408834b1  apache-pulsar-2.x.0-SNAPSHOT-src.tar.gz
