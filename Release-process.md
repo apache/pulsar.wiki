@@ -132,6 +132,13 @@ This will leave the RPM/YUM and DEB repo files in `pulsar-client-cpp/pkg/rpm/RPM
 The `src` and `bin` artifacts need to be signed and uploaded to the dist SVN
 repository for staging.
 
+Before running the script, make sure that the `user@apache.org` code signing key is the default gpg signing key.
+One way to ensure this is to create/edit file `~/.gnupg/gnupg.conf` and add a line
+```
+default-key <key fingerprint>
+```
+where `<key fingerprint>` should be replaced with the private key fingerprint for the `user@apache.org` key. The key fingerprint can be found in `gpg -K` output.
+
 ```shell
 svn co https://dist.apache.org/repos/dist/dev/pulsar pulsar-dist-dev
 cd pulsar-dist-dev
