@@ -461,6 +461,10 @@ Regards,
 The Pulsar Team
 ```
 
+Send the email in plain text mode since the announce@apache.org mailing list will reject messages with text/html content.
+In Gmail, there's an option to set `Plain text mode` in the `⋮`/ `More options` menu.
+
+
 ## 18. Write a blog post for the release (optional)
 
 It is encouraged to write a blog post to summarize the features introduced in this release,
