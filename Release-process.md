@@ -162,7 +162,7 @@ Upload the artifacts to ASF Nexus:
 export APACHE_USER=$USER
 export APACHE_PASSWORD=$MY_PASSWORD
 export GPG_TTY=$(tty)
-mvn deploy -DskipTests -Papache-release --settings .travis/settings.xml
+mvn deploy -DskipTests -Papache-release --settings src/settings.xml
 ```
 
 This will ask for the GPG key passphrase and then upload to the staging repository.
