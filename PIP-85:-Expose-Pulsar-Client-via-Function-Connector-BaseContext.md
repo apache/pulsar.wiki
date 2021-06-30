@@ -1,4 +1,4 @@
-# PIP: Expose Pulsar-Client via Function/Connector BaseContext
+# PIP-85: Expose Pulsar-Client via Function/Connector BaseContext
 
 - Status: Proposal
 - Authors: Neng Lu
