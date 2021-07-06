@@ -7,6 +7,7 @@ We encourage you to document any big change or feature or any addition to public
 
 
 ### Proposed
+* [[PIP 86: Pulsar Functions: Preload and release external resources]]
 * [[PIP 85: Expose Pulsar-Client via Function/Connector BaseContext]]
 * [[PIP 84 : Pulsar client: Redeliver command add epoch.]]
 * [[PIP 83 : Pulsar client: Message consumption with pooled buffer]]
