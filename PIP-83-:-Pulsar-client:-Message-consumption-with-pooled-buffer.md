@@ -1,6 +1,6 @@
-* **Status**: Proposal
+* **Status**: Implemented
 * **Authors**: Matteo Merli, Rajan Dhabalia
-* **Pull Request**:
+* **Pull Request**: https://github.com/apache/pulsar/pull/10184
 * **Mailing List discussion**:
 * **Release**:
 
