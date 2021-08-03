@@ -7,6 +7,7 @@ We encourage you to document any big change or feature or any addition to public
 
 
 ### Proposed
+* [[PIP 89: Structured document logging]]
 * [[PIP 88: Replicate schemas across multiple]]
 * [[PIP 87: Pulsar Website Redesign]]
 * [[PIP 86: Pulsar Functions: Preload and release external resources]]
