@@ -96,7 +96,7 @@ public void method2() {
 This change is necessarily a brownfield development. Not all subcomponents can be changed at once so structured logging will have to coexist with traditional logging for some time. We also want structured logging to work with existing logging configuration. 
 For this reason, the backend for structured logging will be slf4j. The actual structured information will be transmitted using MDC, which is available in all the backends supported by slf4j. 
 
-##Proposed API
+## Proposed API
 ```java
 interface StEvLog {
     Event fromCallstack();
