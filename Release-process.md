@@ -162,8 +162,11 @@ Upload the artifacts to ASF Nexus:
 export APACHE_USER=$USER
 export APACHE_PASSWORD=$MY_PASSWORD
 export GPG_TTY=$(tty)
-mvn deploy -DskipTests -Papache-release --settings src/settings.xml
+mvn deploy -DskipTests -Papache-release -DintegrationTests --settings src/settings.xml
 ```
+
+We are adding -DintegrationTests in order to publish on Maven central the jar file for the integration tests,
+that is needed for running the tests of Pulsar Adapters.
 
 This will ask for the GPG key passphrase and then upload to the staging repository.
 
