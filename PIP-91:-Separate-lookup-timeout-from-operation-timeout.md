@@ -1,7 +1,7 @@
 * **Status:** 'Under Discussion'
 * **Author:** Ivan Kelly (ivank@apache.org)
 * **Pull Request:** -
-* **Mailing List discussion:** -
+* **Mailing List discussion:** http://mail-archives.apache.org/mod_mbox/pulsar-dev/202108.mbox/browser
 * **Release:** -
 
 # Motivation
