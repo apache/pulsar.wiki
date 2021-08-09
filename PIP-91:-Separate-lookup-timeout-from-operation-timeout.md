@@ -1,8 +1,8 @@
-* Status: 'Under Discussion'
-* Author: Ivan Kelly (ivank@apache.org)
-* Pull Request: -
-* Mailing List discussion: -
-* Release: -
+* *Status:* 'Under Discussion'
+* *Author:* Ivan Kelly (ivank@apache.org)
+* *Pull Request:* -
+* *Mailing List discussion:* -
+* *Release:* -
 
 # Motivation
 
