@@ -7,6 +7,7 @@ We encourage you to document any big change or feature or any addition to public
 
 
 ### Proposed
+* [[PIP 90: Expose broker entry metadata to the client]]
 * [[PIP 89: Structured document logging]]
 * [[PIP 88: Replicate schemas across multiple]]
 * [[PIP 87: Pulsar Website Redesign]]
