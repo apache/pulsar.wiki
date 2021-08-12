@@ -7,6 +7,7 @@ We encourage you to document any big change or feature or any addition to public
 
 
 ### Proposed
+* [[PIP 92: Topic policy across multiple clusters]]
 * [[PIP 91: Separate lookup timeout from operation timeout]]
 * [[PIP 90: Expose broker entry metadata to the client]]
 * [[PIP 89: Structured document logging]]
