@@ -67,3 +67,4 @@ We implemented the performance tests of the three components of transaction sepa
     - public int ioThreads = 1;
     - public List&lt;String&gt; subscriptions = Collections.singletonList(&quot;sub&quot;);
     - public int numSubscriptions = 1;
+    - public int openTxnRate = 0;
