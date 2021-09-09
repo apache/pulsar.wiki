@@ -1,3 +1,8 @@
+* **Status**: Discarded, we should add message converter for client
+* **Author**: [BewareMyPower](https://github.com/BewareMyPower)
+* **Pull Request**:
+* **Discussion**: https://github.com/apache/pulsar/issues/11962
+
 ## Motivation
 
 The initial motivation was from Kafka's protocol handler, i.e. KoP (https://github.com/streamnative/kop). KoP allows Kafka producer to configure entry format to `kafka`, which means the message from Kafka producer can be written to bookies directly without any conversion between Kafka's message format and Pulsar's message format. This improves the performance significantly. However, it also introduced the limit that Pulsar consumer cannot consume this topic because it cannot recognize the entry's format.
