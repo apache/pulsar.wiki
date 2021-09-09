@@ -25,17 +25,17 @@ What  we need to do is create or update perf test tools to test the performance 
 We implemented the performance tests of the three components of transaction separately.
 
 - update `PerformanceProducer`     ———test `TransactionBuffer` 
-    - Add `isTrasnactionEnable` to control whether transactions need to be opened.
+    - Add `isTransactionEnable` to control whether transactions need to be opened.
     - Add `numMessagesPerTransaction` to control the number messages of a transaction produced
 - update `PerformanceConsumer`  ———test `PendingAckHnadler`
-    -  Add `isTrasnactionEnable` to control whether transactions need to be opened.
+    -  Add `isTransactionEnable` to control whether transactions need to be opened.
     - Add `numMessagesPerTransaction` to control the number messages of a transaction ack.
 - add `PerformanceTransaction`. ———test `TransactionCoordinator`
     - `numTestThreads` We can create a ThreadPool with a fixed number of threads and use it to run normal transaction flow. When the number of messages produced and consumed in the transaction is small, the transaction will be frequently created and terminated,  which is executed by transactionCoordinator. Every thread we will create a producer and consumer to produce or consume specified topic. Try to reduce the impact of client-side production and consumption on transaction op(`CommandNewTxn`, `CommandAddPartitionToTxn` etc.)
     - Add `isTrasnactionEnable` to control whether transactions need to be opened.
     - `PerformanceTransaction` don't handle complexity logic of produce or consume and focus on the performance test of transaction coordinator. so we don't need to care about message size etc. If you want to test `PendingAck` or `TransactionBuffer`, you can use `PerformanceProducer` or `PerformanceConsumer` and enable transaction.
 
-## Definition of done
+## Definition of the options
 
 ### Option parameters added in all three classes
 
