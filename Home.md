@@ -105,6 +105,7 @@ We encourage you to document any big change or feature or any addition to public
 ### Discarded
 
 * [PIP 18: Pulsar Replicator](https://github.com/apache/incubator-pulsar/wiki/PIP-18:-Pulsar-Replicator)
+* [PIP 94: Message converter at broker level](https://github.com/apache/pulsar/wiki/PIP-94:-Message-converter-at-broker-level)
 
 ## Contributor documentation
 
