@@ -46,7 +46,6 @@ We implemented the performance tests of the three components of transaction sepa
    this num is how many messages to produce or consume per transaction.
 - public long `transactionTimeout` = 5;
    transaction timeout time.
-- public int openTxnRate = 0;
 
 ### Option parameters added in performanceTransaction
 
