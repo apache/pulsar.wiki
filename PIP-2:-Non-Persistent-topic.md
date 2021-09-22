@@ -1,9 +1,8 @@
 # Non-Persistent topic
 
  * **Status**: Implemented
- * **Author**: [Matteo Merli](https://github.com/merlimat)
+ * **Author**: [Rajan Dhabalia](https://github.com/rdhabalia)
  * **Pull Request**: [#538](https://github.com/apache/incubator-pulsar/pull/538)
-* **Feature**: Experimental
 
 ## Introduction
  
