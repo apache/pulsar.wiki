@@ -7,7 +7,8 @@ We encourage you to document any big change or feature or any addition to public
 
 
 ### Proposed
-* [[PIP 95: Pulsar Proxy Extensions]]
+* [[PIP 97: Pulsar Proxy Extensions]]
+* [[PIP 95: Smart Listener Selection with Multiple Bind Addresses]]
 * [[PIP 94: Support level increment delay for ReconsumerLater interface]]
 * [[PIP 93: Transaction performance tools]]
 * [[PIP 92: Topic policy across multiple clusters]]
