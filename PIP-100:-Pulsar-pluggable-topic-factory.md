@@ -1,6 +1,7 @@
 
  * **Status**: Discussion
  * **Author**: [Rajan Dhabalia](https://github.com/rdhabalia)
+ * **PR**: [#12235](https://github.com/apache/pulsar/pull/12235)
 
 ## Introduction
 In pulsar, the topic is a key entity that is used to connect producers and consumers. The topic interface provides API to publish (persist) and dispatch messages at Broker. The broker provides two default implementations of the topic: persistent topic and non-persistent topic. As the name suggests, a persistent topic persists every message and provides durability whereas a non-persistent topic doesn’t persist message and does not provide durability. 
