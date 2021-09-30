@@ -1,3 +1,4 @@
+PIP 99: Pulsar Proxy Extensions
 
 **Status**: Approved
 **Author**: Enrico Olivelli
