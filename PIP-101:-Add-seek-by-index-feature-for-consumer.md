@@ -1,0 +1,1 @@
+https://github.com/apache/pulsar/issues/12234
