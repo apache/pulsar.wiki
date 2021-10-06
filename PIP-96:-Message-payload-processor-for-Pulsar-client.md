@@ -7,7 +7,7 @@
 **Mailing List discussion**: 
 https://lists.apache.org/thread.html/rb4df052fdea1d6791ecdebdd09bb4cbc27ffec307ad678afb1157c6c%40%3Cdev.pulsar.apache.org%3E
 
-**Release**: (candidate for 2.9.0)
+**Release**: 2.9.0
 
 ## Motivation
 
