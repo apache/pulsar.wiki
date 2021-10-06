@@ -1,5 +1,5 @@
 
-**Status**: Approved
+**Status**: Accepted
 
 **Author**: Enrico Olivelli
 
@@ -8,7 +8,7 @@
 **Mailing List discussion**: 
 https://lists.apache.org/x/thread.html/r259cfd0d20162e5e24290bc2ea8f8ac74d53489975e0c7b40d326fec@%3Cdev.pulsar.apache.org%3E 
 
-**Release**: (candidate for 2.9.0)
+**Release**: 2.9.0
 
 ## Motivation
 
