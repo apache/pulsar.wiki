@@ -9,9 +9,7 @@ We encourage you to document any big change or feature or any addition to public
 ### Proposed
 * [[PIP 101: Add seek by index feature for consumer]]
 * [[PIP 100: Pulsar pluggable topic factory]]
-* [[PIP 99: Pulsar Proxy Extensions]]
 * [PIP 97: Asynchronous Authentication Provider](https://github.com/apache/pulsar/issues/12105)
-* [[PIP 96: Message payload processor for Pulsar client]]
 * [[PIP 95: Smart Listener Selection with Multiple Bind Addresses]]
 * [[PIP 94: Support level increment delay for ReconsumerLater interface]]
 * [[PIP 93: Transaction performance tools]]
@@ -49,6 +47,9 @@ We encourage you to document any big change or feature or any addition to public
 * [[PIP 21: Pulsar Edge Component]]
 
 ### Accepted
+* [[PIP 99: Pulsar Proxy Extensions]]
+* [PIP 97: Asynchronous Authentication Provider](https://github.com/apache/pulsar/issues/12105)
+* [[PIP 96: Message payload processor for Pulsar client]]
 * [[PIP 85 : Add Schema Information to Message in Java Client API]]
 * [[PIP 76: Streaming Offload]]
 * [[PIP 50: Package Management]]
