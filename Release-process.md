@@ -102,7 +102,7 @@ Inspect the artifacts:
       ```
       src/check-binary-license distribution/server/target/apache-pulsar-2.x.0-bin.tar.gz
       ```
- * Unpack src package: `distribution/server/target/apache-pulsar-2.X.0-src.tar.gz`
+ * Unpack src package: `target/apache-pulsar-2.X.0-src.tar.gz`
    - Run Apache RAT to verify the license headers in the `src` package:
       ```shell
       cd apache-pulsar-2.X.0
