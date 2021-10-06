@@ -48,7 +48,6 @@ We encourage you to document any big change or feature or any addition to public
 
 ### Accepted
 * [[PIP 99: Pulsar Proxy Extensions]]
-* [PIP 97: Asynchronous Authentication Provider](https://github.com/apache/pulsar/issues/12105)
 * [[PIP 96: Message payload processor for Pulsar client]]
 * [[PIP 85 : Add Schema Information to Message in Java Client API]]
 * [[PIP 76: Streaming Offload]]
