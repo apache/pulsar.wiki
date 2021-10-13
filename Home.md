@@ -7,6 +7,7 @@ We encourage you to document any big change or feature or any addition to public
 
 
 ### Proposed
+* [PIP 104: Add new consumer type: TableView](https://github.com/apache/pulsar/issues/12356)
 * [[PIP 101: Add seek by index feature for consumer]]
 * [[PIP 100: Pulsar pluggable topic factory]]
 * [PIP 97: Asynchronous Authentication Provider](https://github.com/apache/pulsar/issues/12105)
