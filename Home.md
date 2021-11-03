@@ -50,6 +50,7 @@ We encourage you to document any big change or feature or any addition to public
 * [[PIP 21: Pulsar Edge Component]]
 
 ### Accepted
+* [[PIP 106: Negative acknowledgment backoff]]
 * [[PIP 99: Pulsar Proxy Extensions]]
 * [[PIP 96: Message payload processor for Pulsar client]]
 * [[PIP 85 : Add Schema Information to Message in Java Client API]]
