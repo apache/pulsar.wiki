@@ -7,6 +7,7 @@ We encourage you to document any big change or feature or any addition to public
 
 
 ### Proposed
+* [PIP 109: Introduce Bot to Improve Efficiency of Developing Docs](https://github.com/apache/pulsar/issues/12595)
 * [PIP 105: Support pluggable entry filter in Dispatcher](https://github.com/apache/pulsar/issues/12269)
 * [PIP 104: Add new consumer type: TableView](https://github.com/apache/pulsar/issues/12356)
 * [[PIP 101: Add seek by index feature for consumer]]
