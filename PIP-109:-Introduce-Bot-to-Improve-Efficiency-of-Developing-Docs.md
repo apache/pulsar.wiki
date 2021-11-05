@@ -1,5 +1,6 @@
-* **Status**: WIP
+* **Status**: Accepted
 * **Author**: Anonymitaet
 * **Engineer**: Tao Feng, Enrico Olivelli
-
-Design proposal, solution, implementation progress, and all details are available at [here](https://docs.google.com/document/d/1bQfZkSu5nG1tNycpmXXtUFn-Z5-h-uqHv6IXsCEySQ8/edit).
+* **Issue**: [here](https://github.com/apache/pulsar/issues/12595)
+* **Mailing list discussion**: click [here](https://lists.apache.org/thread/56oogrtqrpnwc442oljgfv33l3n2obd2)
+* **Design proposal, solution, implementation progress, and all details**: click [here](https://docs.google.com/document/d/1bQfZkSu5nG1tNycpmXXtUFn-Z5-h-uqHv6IXsCEySQ8/edit)
