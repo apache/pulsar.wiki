@@ -21,7 +21,7 @@ We encourage you to document any big change or feature or any addition to public
 * [[PIP 90: Expose broker entry metadata to the client]]
 * [[PIP 89: Structured document logging]]
 * [[PIP 88: Replicate schemas across multiple]]
-* [[PIP 87: Pulsar Website Redesign]]
+* [[PIP 87: Upgrade Pulsar Website Framework]]
 * [[PIP 86: Pulsar Functions: Preload and release external resources]]
 * [[PIP 85: Expose Pulsar-Client via Function/Connector BaseContext]]
 * [[PIP 84 : Pulsar client: Redeliver command add epoch.]]
