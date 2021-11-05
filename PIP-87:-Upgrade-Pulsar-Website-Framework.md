@@ -1,6 +1,6 @@
-* **Status**: Accepted
+* **Status**: proposed
 * **Author**: Anonymitaet
-* **Engineer**: Tao Feng, Enrico Olivelli
-* **Issue**: click [here](https://github.com/apache/pulsar/issues/12595)
-* **Mailing list discussion**: click [here](https://lists.apache.org/thread/56oogrtqrpnwc442oljgfv33l3n2obd2)
-* **Design proposal, solution, implementation progress, and all details**: click [here](https://docs.google.com/document/d/1bQfZkSu5nG1tNycpmXXtUFn-Z5-h-uqHv6IXsCEySQ8/edit)
+* **Engineer**: urfreespace, zeo1995
+* **Issue**: click [here](https://github.com/apache/pulsar/issues/12637)
+* **Mailing list discussion**: we have many discussions, the earliest one is [here](https://lists.apache.org/thread/39ct84dlxbo6zf0kktm15pyc7fd1n8cc).
+* **Design proposal, discussion, implementation progress, and all details**: click [here](https://docs.google.com/document/d/1IV35SI_F8G8cL-Vuzknc6RTGLK9_edRMpZpnrHvAWNs/edit)
