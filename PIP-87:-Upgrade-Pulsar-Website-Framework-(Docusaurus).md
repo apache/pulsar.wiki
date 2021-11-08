@@ -1,4 +1,4 @@
-* **Status**: proposed
+* **Status**: accepted
 * **Author**: Anonymitaet
 * **Engineer**: urfreespace, zeo1995
 * **Issue**: click [here](https://github.com/apache/pulsar/issues/12637)
