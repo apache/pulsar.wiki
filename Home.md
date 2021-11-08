@@ -58,7 +58,7 @@ We encourage you to document any big change or feature or any addition to public
 * [[PIP 85 : Add Schema Information to Message in Java Client API]]
 * [[PIP 76: Streaming Offload]]
 * [[PIP 50: Package Management]]
-* [[PIP 76: Generate Docs from Code Automatically]]
+* [[PIP 78: Generate Docs from Code Automatically]]
 * [[PIP 75: Replace protobuf code generator]]
 * [[PIP 72: Introduce Pulsar Interface Taxonomy: Audience and Stability Classification]]
 * [[PIP 70: Introduce lightweight broker entry metadata]]
