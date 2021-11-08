@@ -1,4 +1,4 @@
-* **Status**: proposed
+* **Status**: accepted
 * **Author**: Anonymitaet
 * **Writer**: Anonymitaet, Dawn Leamon
 * **Issue**: click [here](https://github.com/apache/pulsar/issues/12661)
