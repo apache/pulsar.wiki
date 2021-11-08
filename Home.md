@@ -12,7 +12,7 @@ We encourage you to document any big change or feature or any addition to public
 * [PIP 104: Add new consumer type: TableView](https://github.com/apache/pulsar/issues/12356)
 * [[PIP 101: Add seek by index feature for consumer]]
 * [[PIP 100: Pulsar pluggable topic factory]]
-* [PIP 98: Redesign Pulsar Information Architecture](https://github.com/apache/pulsar/issues/12661)
+* [[PIP 98: Redesign Pulsar Information Architecture]]
 * [PIP 97: Asynchronous Authentication Provider](https://github.com/apache/pulsar/issues/12105)
 * [[PIP 95: Smart Listener Selection with Multiple Bind Addresses]]
 * [[PIP 94: Support level increment delay for ReconsumerLater interface]]
