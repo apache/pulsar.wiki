@@ -241,7 +241,7 @@ https://github.com/apache/pulsar/releases/tag/v2.X.0-candidate-1
 Pulsar's KEYS file containing PGP keys we use to sign the release:
 https://dist.apache.org/repos/dist/dev/pulsar/KEYS
 
-Please download the the source package, and follow the README to build
+Please download the source package, and follow the README to build
 and run the Pulsar standalone service.
 ```
 
