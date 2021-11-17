@@ -162,7 +162,7 @@ Upload the artifacts to ASF Nexus:
 export APACHE_USER=$USER
 export APACHE_PASSWORD=$MY_PASSWORD
 export GPG_TTY=$(tty)
-mvn deploy -DskipTests -Papache-release -DintegrationTests --settings src/settings.xml
+mvn clean deploy -DskipTests -Papache-release -DintegrationTests --settings src/settings.xml
 ```
 
 We are adding -DintegrationTests in order to publish on Maven central the jar file for the integration tests,
