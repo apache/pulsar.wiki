@@ -1,8 +1,0 @@
-The following sheet lists the latest Pulsar Clients and Functions feature matrix. If you develop one related feature, feel free to comment in the google sheet. 
-
-https://docs.google.com/spreadsheets/d/1YHYTkIXR8-Ql103u-IMI18TXLlGStK8uJjDsOOA0T20/edit#gid=1784579914
-
-> * The features with a green checkbox are supported. 
-> * The features with checkbox placeholders are under development. 
-> * The features without checkbox are not supported currently.
-
