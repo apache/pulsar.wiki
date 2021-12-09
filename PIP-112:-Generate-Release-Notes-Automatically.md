@@ -2,5 +2,5 @@
 * **Author**: Anonymitaet
 * **Contributor**: xx, Anonymitaet (feel free to add your names if missing)
 * **Issue**: click [here](https://github.com/apache/pulsar/issues/13207)
-* **Mailing list discussion**: click [here](https://lists.apache.org/thread/dl3jb9p3zvlc6ntlkpmxf1m8dw5dcd8z)
+* **Initial mailing list discussion**: click [here](https://lists.apache.org/thread/dl3jb9p3zvlc6ntlkpmxf1m8dw5dcd8z)
 * **Design proposal, solution, implementation progress, and all details**: click [here](https://docs.google.com/document/d/1Ul2qIChDe8QDlDwJBICq1VviYZhdk1djKJJC5wXAGsI/edit#)
