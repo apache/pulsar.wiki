@@ -8,6 +8,7 @@ We encourage you to document any big change or feature or any addition to public
 
 ### Proposed
 
+* [PIP 106: Broker extensions to provide operators of enterprise-wide clusters better control and flexibility](https://github.com/apache/pulsar/issues/12858)
 * [PIP 105: Support pluggable entry filter in Dispatcher](https://github.com/apache/pulsar/issues/12269)
 * [PIP 104: Add new consumer type: TableView](https://github.com/apache/pulsar/issues/12356)
 * [[PIP 101: Add seek by index feature for consumer]]
