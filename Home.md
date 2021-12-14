@@ -7,6 +7,7 @@ We encourage you to document any big change or feature or any addition to public
 
 
 ### Proposed
+* [[PIP 116: Create Pulsar Writing Style Guide]]
 * [[PIP 112: Generate Release Notes Automatically]]
 * [PIP-111: Add messages produced by Protocol Handler When checking maxMessagePublishBufferSizeInMB](https://github.com/apache/pulsar/issues/13170)
 * [PIP 110: Topic metadata](https://github.com/apache/pulsar/issues/12629)
