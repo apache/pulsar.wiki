@@ -7,6 +7,7 @@ We encourage you to document any big change or feature or any addition to public
 
 
 ### Proposed
+* [PIP-118: Do not restart brokers when ZooKeeper session expires](https://github.com/apache/pulsar/issues/13304)
 * [PIP 117: Change Pulsar Standalone defaults](https://github.com/apache/pulsar/issues/13302)
 * [[PIP 116: Create Pulsar Writing Style Guide]]
 * [[PIP 112: Generate Release Notes Automatically]]
