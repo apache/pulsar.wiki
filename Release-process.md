@@ -159,6 +159,12 @@ svn ci -m 'Staging artifacts and signature for Pulsar release 2.X.0'
 Upload the artifacts to ASF Nexus:
 
 ```shell
+
+# remove CPP client binaries (they would file the license/RAT check in "deploy")
+cd pulsar-client-cpp
+git clean -xfd
+cd ..
+
 export APACHE_USER=$USER
 export APACHE_PASSWORD=$MY_PASSWORD
 export GPG_TTY=$(tty)
