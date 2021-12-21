@@ -63,7 +63,7 @@ We encourage you to document any big change or feature or any addition to public
 
 ### Accepted
 * [[PIP 109: Introduce Bot to Improve Efficiency of Developing Docs]]
-* [[PIP 108: Pulsar Feature Matrix (Client + Function)]]
+* [[PIP 108: Pulsar Feature Matrix (Client and Function)]]
 * [[PIP 106: Negative acknowledgment backoff]]
 * [[PIP 99: Pulsar Proxy Extensions]]
 * [[PIP 98: Redesign Pulsar Information Architecture]]
