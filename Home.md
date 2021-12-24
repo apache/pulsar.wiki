@@ -7,6 +7,7 @@ We encourage you to document any big change or feature or any addition to public
 
 
 ### Proposed
+* [PIP-124: Pulsar Client Shared State API](https://github.com/apache/pulsar/issues/13490)
 * [PIP-123: Introduce Pulsar metadata CLI tool](https://github.com/apache/pulsar/issues/13346)
 * [PIP-122: Change loadBalancer default loadSheddingStrategy to ThresholdShedder](https://github.com/apache/pulsar/issues/13340)
 * [PIP-121: Pulsar cluster level auto failover](https://github.com/apache/pulsar/issues/13315)
