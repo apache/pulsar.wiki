@@ -41,6 +41,14 @@ message CommandMessage {
 
 `CommandMessage` must add epoch, when client receive `CommandMessage` will compare the command epoch and local epoch to handle this command.
 
+```
+message CommandSubscribe {
+    // The consumer epoch, when exclusive and failover consumer redeliver unack message will increase the epoch
+    optional uint64 epoch = 19 [default = 0];
+}
+```
+
+client consumer connect broker will carry epoch
 ## Client Consumer API
 
 ```
