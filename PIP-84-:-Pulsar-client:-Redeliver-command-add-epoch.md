@@ -21,7 +21,6 @@ message CommandRedeliverUnacknowledgedMessages {
     required uint64 consumer_id = 1;
     repeated MessageIdData message_ids = 2;
     optional uint64 epoch = 3 [default = 0];
-    optional uint64 request_id = 4;
 }
 ```
 
