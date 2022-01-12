@@ -7,6 +7,7 @@ We encourage you to document any big change or feature or any addition to public
 
 
 ### Proposed
+* [PIP-135: Include MetadataStore backend for Etcd](https://github.com/apache/pulsar/issues/13717)
 * [PIP-130: Apply redelivery backoff policy for ack timeout](https://github.com/apache/pulsar/issues/13528)
 * [PIP-124: Pulsar Client Shared State API](https://github.com/apache/pulsar/issues/13490)
 * [PIP-123: Introduce Pulsar metadata CLI tool](https://github.com/apache/pulsar/issues/13346)
