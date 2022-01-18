@@ -58,7 +58,7 @@ We encourage you to document any big change or feature or any addition to public
 * [[PIP 86: Pulsar Functions: Preload and release external resources]]
 * [[PIP 85: Add Schema Information to Message in Java Client API]]
 * [[PIP 85: Expose Pulsar-Client via Function/Connector BaseContext]]
-* [[PIP 84: Pulsar client: Redeliver command add epoch]]
+* [PIP 84: Pulsar client: Redeliver command add epoch](https://github.com/apache/pulsar/wiki/PIP-84-:-Pulsar-client:-Redeliver-command-add-epoch)
 * [[PIP 83: Pulsar client: Message consumption with pooled buffer]]
 * [[PIP 82: Tenant and namespace level rate limiting]]
 * [[PIP 81: Split the individual acknowledgments into multiple entries]]
