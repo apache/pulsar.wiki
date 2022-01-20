@@ -42,6 +42,7 @@ We encourage you to document any big change or feature or any addition to public
 
 ### Accepted
 * [PIP 131: Resolve produce chunk messages failed when topic level maxMessageSize is set](https://github.com/apache/pulsar/issues/13544)
+* [PIP 129: Introduce intermediate state for ledger deletion](https://github.com/apache/pulsar/issues/13526)
 * [[PIP 109: Introduce Bot to Improve Efficiency of Developing Docs]]
 * [[PIP 108: Pulsar Feature Matrix (Client and Function)]]
 * [[PIP 106: Negative acknowledgment backoff]]
