@@ -7,6 +7,7 @@ We encourage you to document any big change or feature or any addition to public
 
 
 ### Proposed
+* [PIP-137: Create init subscription before sending message to DLQ](https://github.com/apache/pulsar/issues/13408)
 * [PIP-136: Sync Pulsar policies across multiple clouds](https://github.com/apache/pulsar/issues/13728)
 * [PIP-135: Include MetadataStore backend for Etcd](https://github.com/apache/pulsar/issues/13717)
 * [PIP-130: Apply redelivery backoff policy for ack timeout](https://github.com/apache/pulsar/issues/13528)
