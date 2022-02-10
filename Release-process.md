@@ -56,6 +56,8 @@ If you created a new branch, update the `CI - OWASP Dependency Check` workflow s
 
 (Note also that we should stop the GitHub action for Pulsar versions that are EOL.)
 
+Also, if you created a new branch, please update the `Security Policy and Supported Versions` page on the website. This page has a table for support timelines based on when minor releases take place.
+
 ## 2. Update project version and tag
 
 During the release process, we are going to initially create
