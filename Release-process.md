@@ -92,7 +92,7 @@ For minor release, tag is like `2.3.1`.
 ## 3. Build and inspect the artifacts
 
 ```shell
-mvn install -DskipTests
+mvn clean install -DskipTests
 ```
 
 After the build, there will be 4 generated artifacts:
