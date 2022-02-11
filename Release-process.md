@@ -182,9 +182,6 @@ mvn deploy -DskipTests -Papache-release --settings /tmp/mvn-apache-settings.xml
 mvn deploy -DskipTests -Papache-release --settings /tmp/mvn-apache-settings.xml -f tests/pom.xml -pl org.apache.pulsar.tests:tests-parent,org.apache.pulsar.tests:integration
 ```
 
-We are adding -DintegrationTests in order to publish on Maven central the jar file for the integration tests,
-that is needed for running the tests of Pulsar Adapters.
-
 This will ask for the GPG key passphrase and then upload to the staging repository.
 
 Login to ASF Nexus repository at https://repository.apache.org
