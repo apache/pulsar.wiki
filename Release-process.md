@@ -287,11 +287,39 @@ will now be made available on Maven central.
 
 ## 10. Publish Docker Images
 
-- a) Run `cd $PULSAR_HOME/docker && ./build.sh` build docker images.
-- b) Run `cd $PULSAR_HOME/docker && ./publish.sh` publish all images, once it is done,  check https://hub.docker.com/r/apachepulsar/pulsar/tags/ to make sure the docker image is published.
-- c) Try to run `docker pull apachepulsar/pulsar:<tag>` to fetch the image, run the docker in standalone mode and make sure the docker image is okay.
+Choose either A. or B. depending if you have access to apachepulsar org in hub.docker.com. There's a limited number of users that are allowed in the account. 
 
-> Note: ask Matteo or Sijie for adding you as a maintainer for publishing the docker images
+### A. No push access to apachepulsar org - use Personal account for staging the Docker images
+
+#### Publish Docker Images to personal account in hub.docker.com (if you don't have access to apachepulsar org)
+
+- a) Run `cd $PULSAR_HOME/docker && ./build.sh` build docker images.
+- b) Run `cd $PULSAR_HOME/docker && DOCKER_PASSWORD="hub.docker.com token here" DOCKER_ORG=dockerhubuser DOCKER_USER=dockerhubuser ./publish.sh` to publish all images
+- c) Try to run `docker pull ${DOCKER_ORG}/pulsar:<tag>` to fetch the image, run the docker in standalone mode and make sure the docker image is okay.
+
+
+#### Copy Docker image from someone's personal account to apachepulsar
+
+```
+PULSAR_VERSION=2.x.x
+OTHER_DOCKER_USER=otheruser
+for image in pulsar pulsar-all pulsar-grafana pulsar-standalone; do
+    docker pull "${OTHER_DOCKER_USER}/$image:${PULSAR_VERSION}" && {
+      docker tag "${OTHER_DOCKER_USER}/$image:${PULSAR_VERSION}" "apachepulsar/$image:${PULSAR_VERSION}"
+      echo "Pushing apachepulsar/$image:${PULSAR_VERSION}"
+      docker push "apachepulsar/$image:${PULSAR_VERSION}"
+    }
+done
+```
+
+### B. Push access to apachepulsar org
+
+#### Publish Docker Images to personal account in hub.docker.com (if you don't have access to apachepulsar org)
+
+- a) Run `cd $PULSAR_HOME/docker && ./build.sh` build docker images.
+- b) Run `cd $PULSAR_HOME/docker && DOCKER_PASSWORD="hub.docker.com token here" DOCKER_USER=dockerhubuser ./publish.sh` to publish all images
+- c) Try to run `docker pull pulsar:<tag>` to fetch the image, run the docker in standalone mode and make sure the docker image is okay.
+
 
 ## 11. Release Helm Chart
 
