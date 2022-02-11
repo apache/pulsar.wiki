@@ -174,7 +174,12 @@ cd ..
 export APACHE_USER=$USER
 export APACHE_PASSWORD=$MY_PASSWORD
 export GPG_TTY=$(tty)
-mvn clean deploy -DskipTests -Papache-release -DintegrationTests --settings src/settings.xml
+# src/settings.xml from master branch to /tmp/mvn-apache-settings.xml since it's missing in some branches
+curl -s -o /tmp/mvn-apache-settings.xml https://raw.githubusercontent.com/apache/pulsar/master/src/settings.xml
+# publish artifacts
+mvn deploy -DskipTests -Papache-release --settings /tmp/mvn-apache-settings.xml
+# publish org.apache.pulsar.tests:integration and it's parent pom org.apache.pulsar.tests:tests-parent
+mvn deploy -DskipTests -Papache-release --settings /tmp/mvn-apache-settings.xml -f tests/pom.xml -pl org.apache.pulsar.tests:tests-parent,org.apache.pulsar.tests:integration
 ```
 
 We are adding -DintegrationTests in order to publish on Maven central the jar file for the integration tests,
