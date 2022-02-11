@@ -300,6 +300,7 @@ Choose either A. or B. depending if you have access to apachepulsar org in hub.d
 
 #### Copy Docker image from the Release manager's personal account to apachepulsar org
 
+Ask a person with access to apachepulsar org in hub.docker.com to copy the docker images from your (release manager) personal acccount to apachepulsar org.
 ```
 PULSAR_VERSION=2.x.x
 OTHER_DOCKER_USER=otheruser
