@@ -298,7 +298,7 @@ Choose either A. or B. depending if you have access to apachepulsar org in hub.d
 - c) Try to run `docker pull ${DOCKER_ORG}/pulsar:<tag>` to fetch the image, run the docker in standalone mode and make sure the docker image is okay.
 
 
-#### Copy Docker image from someone's personal account to apachepulsar
+#### Copy Docker image from the Release manager's personal account to apachepulsar org
 
 ```
 PULSAR_VERSION=2.x.x
@@ -314,7 +314,9 @@ done
 
 ### B. Push access to apachepulsar org
 
-#### Publish Docker Images to personal account in hub.docker.com (if you don't have access to apachepulsar org)
+This is alternative to A. when the user has access to apachepulsar org in hub.docker.com.
+
+#### Publish Docker Images directly to apachepulsar org in hub.docker.com
 
 - a) Run `cd $PULSAR_HOME/docker && ./build.sh` build docker images.
 - b) Run `cd $PULSAR_HOME/docker && DOCKER_PASSWORD="hub.docker.com token here" DOCKER_USER=dockerhubuser ./publish.sh` to publish all images
