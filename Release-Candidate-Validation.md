@@ -11,22 +11,15 @@ You can automate these steps. Contributions are welcome!
 
 ### Download the binary distributions
 
-Since Pulsar 2.1 release, we are shipping two binary distributions: server component and built-in connectors distribution. Server component contains all the binaries for running Pulsar Service, the built-in connectors distribution contains all the built-in connectors.
-
-Unzip the server distribution `apache-pulsar-<release>-bin.tar.gz`. The unzipped binary is in a directory called `apache-pulsar-<release>`. All the operations below happen within that directory.
+Download the server distribution `apache-pulsar-<release>-bin.tar.gz` and extract it. The extracted files are in a directory called `apache-pulsar-<release>`. All the operations below happen within that directory.
 
 ```shell
 $ cd apache-pulsar-<release>
+$ mkdir connectors
 ```
 
-In the apache pulsar directory, unzip the IO package and copy the connectors as `connectors` in the pulsar distribution.
-
-```shell
-$ tar xf /path/to/apache-pulsar-io-connectors-<release>-bin.tar.gz
-// you will find a directory named `apache-pulsar-io-connectors-<release>`
-// move the connectors
-$ mv apache-pulsar-io-connectors-<release>/connectors connectors
-$ ls connectors
+Download the Pulsar IO Connector files 
+```
 pulsar-io-aerospike-<release>.nar
 pulsar-io-cassandra-<release>.nar
 pulsar-io-kafka-<release>.nar
@@ -34,6 +27,7 @@ pulsar-io-kinesis-<release>.nar
 pulsar-io-rabbitmq-<release>.nar
 pulsar-io-twitter-<release>.nar
 ```
+and place them in the `connectors` directory.
 
 ### Validate Pub/Sub and Java Functions
 
