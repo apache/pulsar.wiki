@@ -102,7 +102,7 @@ mvn clean install -DskipTests
 After the build, there will be 4 generated artifacts:
 
  * `distribution/server/target/apache-pulsar-2.X.0-bin.tar.gz`
- * `distribution/server/target/apache-pulsar-2.X.0-src.tar.gz`
+ * `target/apache-pulsar-2.X.0-src.tar.gz`
  * `distribution/offloaders/target/apache-pulsar-offloaders-2.X.0-bin.tar.gz`
  * directory `distribution/io/target/apache-pulsar-io-connectors-2.x.0-bin` contains all io connect nars
 
