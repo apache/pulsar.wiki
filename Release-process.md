@@ -73,14 +73,18 @@ be the final one.
 
 Some version may not update the right parent version of `protobuf-shaded/pom.xml`, please double check it.
 
-
-
 # Commit
 git commit -m 'Release 2.X.0' -a
 
 # Create a "candidate" tag
+# If you don't sign your commits already, use the following
 export GPG_TTY=$(tty)
 git tag -u $USER@apache.org v2.X.0-candidate-1 -m 'Release v2.X.0-candidate-1'
+# If you already sign your commits using your apache.org email, use the following
+git tag -s v2.X.0-candidate-1 -m 'Release v2.X.0-candidate-1'
+
+# Verify that you signed your tag before pushing it:
+git tag -v v2.X.0-candidate-1
 
 # Push both the branch and the tag to Github repo
 git push origin branch-2.X
