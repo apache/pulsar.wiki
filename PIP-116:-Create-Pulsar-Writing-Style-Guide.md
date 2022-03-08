@@ -1,5 +1,5 @@
 * **Status**: WIP
-* **Author**: Anonymitaet
+* **Initiator**: Anonymitaet
 * **Contributor**: Anonymitaet (feel free to add your names if missing)
 * **Issue**: click [here](https://github.com/apache/pulsar/issues/13288)
 * **Initial mailing list discussion**: click [here]()
