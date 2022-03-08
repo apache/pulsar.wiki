@@ -7,7 +7,7 @@ We encourage you to document any big change or feature or any addition to public
 
 
 ### Proposed
-* [PIP-148: Create Pulsar client release notes]]
+* [[PIP-148: Create Pulsar client release notes]]
 * [PIP-144: Making SchemaRegistry implementation configurable](https://github.com/apache/pulsar/issues/14395)
 * [PIP-143: Support split bundle by specified boundaries](https://github.com/apache/pulsar/issues/13761)
 * [PIP-137: Pulsar Client Shared State API](https://github.com/apache/pulsar/issues/13490)
