@@ -385,7 +385,7 @@ Build the python scripts.
 
 ```shell
 $ cd pulsar-client-cpp/python/pkg/osx/
-$ ./generate-all-wheel.sh
+$ ./generate-all-wheel.sh v2.X.Y
 ```
 
 The wheel files will be generated at each platform directory under `pulsar-client-cpp/python/pkg/osx/`.
