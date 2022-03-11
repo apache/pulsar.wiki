@@ -29,7 +29,7 @@ Second, we add a configuration item in the broker to enable or disable the featu
 @FieldContext(
       category = CATEGORY_SERVER,
       doc = "Enable or disable exposing broker entry metadata to client.")
-privateboolean enableExposingBrokerEntryMetadataToClient = false;
+privateboolean exposingBrokerEntryMetadataToClientEnabled = false;
 ```
 
 Then, when the broker sends messages to the client, it should decide whether to send broker entry metadata to the client according to the above configuration item and the client protocol version, which looks like:
