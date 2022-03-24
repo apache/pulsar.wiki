@@ -504,7 +504,7 @@ For Pulsar release details and downloads, visit:
 https://pulsar.apache.org/download
 
 Release Notes are at:
-http://pulsar.apache.org/release-notes
+https://pulsar.apache.org/release-notes
 
 We would like to thank the contributors that made the release possible.
 
