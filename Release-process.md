@@ -20,12 +20,13 @@ The steps for releasing are as follows:
 10. Publish Docker Images
 11. Publish Python 
 12. Publish MacOS `libpulsar` package
-13. Update swagger file
-14. Update release notes
-15. Update the site
-16. Announce the release 
-17. Write a blog post for the release (optional)
-18. Remove old releases
+13. Generate Python Client docs
+14. Update swagger file
+15. Update release notes
+16. Update the site
+17. Announce the release 
+18. Write a blog post for the release (optional)
+19. Remove old releases
 
 The following are details for each step.
 
@@ -396,7 +397,19 @@ If you don't have enough spaces, you can build the python wheel file platform by
 ## 13. Publish MacOS libpulsar package
 Release a new version of libpulsar for MacOS, You can follow the example [here](https://github.com/Homebrew/homebrew-core/pull/53514)
 
-## 14. Update swagger file
+## 14. Update Python Client docs
+
+After publishing the python client docs, run the following script:
+
+```shell
+PULSAR_VERSION=2.X.Y ./site2/tools/api/python/build-docs-in-docker.sh
+```
+
+Note that it builds the docs within a docker image, so you'll need to have docker running.
+
+Once the docs are generated, you can add them and submit them in a PR. The expected doc output is `site2/website/static/api/python`.
+
+## 15. Update swagger file
 
 > For major release, the swagger file update happen under `master` branch.
 > while for minor release, swagger file is created from branch-2.x, and need copy to a new branch based on master.
@@ -411,11 +424,11 @@ cp pulsar-broker/target/docs/*.json site2/website/static/swagger/2.X.0
 ```
 Send out a PR request for review.
 
-## 15. Update release notes
+## 16. Update release notes
 
 Follow [this example](https://github.com/apache/pulsar/pull/2292) to add the release notes there.
 
-## 16. Update the site
+## 17. Update the site
 
 The workflow for updating the site is slightly different for major and minor releases. 
 
@@ -481,7 +494,7 @@ To make preparation for the next minor release, you need to generate the doc set
 > - The `yarn run version <release-version>` command generates the new doc set and sidebar.json file based on the `site2/docs` folder.    
 > - The minor release doc is generated based on the previous minor release (e.g.: `2.X.2` doc is generated based on `2.X.1`, and `2.X.3`doc is generated based on `2.X.2`), so you cannot use the `yarn run version <release-version>` command directly.
 
-## 17. Announce the release
+## 18. Announce the release
 
 Once the release artifacts are available in the Apache Mirrors and the website is updated,
 we need to announce the release.
@@ -517,13 +530,13 @@ Send the email in plain text mode since the announce@apache.org mailing list wil
 In Gmail, there's an option to set `Plain text mode` in the `⋮`/ `More options` menu.
 
 
-## 18. Write a blog post for the release (optional)
+## 19. Write a blog post for the release (optional)
 
 It is encouraged to write a blog post to summarize the features introduced in this release,
 especially for feature releases.
 You can follow the example [here](https://github.com/apache/pulsar/pull/2308)
 
-## 19. Remove old releases
+## 20. Remove old releases
 
 Remove the old releases (if any). We only need the latest release there, older releases are
 available through the Apache archive:
