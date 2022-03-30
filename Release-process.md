@@ -53,6 +53,12 @@ cd pulsar
 git checkout -b branch-2.X origin/master
 ```
 
+Alternatively, you can use a git workspace to create a new, clean directory on your machine without needing to re-download the project.
+
+```shell
+git worktree add ../pulsar.branch-2.X branch-2.X
+```
+
 If you created a new branch, update the `CI - OWASP Dependency Check` workflow so that it will run on the new branch. At the time of writing, here is the file that should be updated: https://github.com/apache/pulsar/blob/master/.github/workflows/ci-owasp-dependency-check.yaml.
 
 (Note also that we should stop the GitHub action for Pulsar versions that are EOL.)
