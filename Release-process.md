@@ -27,6 +27,7 @@ The steps for releasing are as follows:
 17. Announce the release 
 18. Write a blog post for the release (optional)
 19. Remove old releases
+20. Move branch to next version
 
 The following are details for each step.
 
@@ -553,4 +554,12 @@ svn ls https://dist.apache.org/repos/dist/release/pulsar
 
 # Delete each release (except for the last one)
 svn rm https://dist.apache.org/repos/dist/release/pulsar/pulsar-2.Y.0
+```
+
+## 21. Move branch to next version
+
+Follow the instructions in step 6, but run the script on the release branch.
+
+```shell
+./src/set-project-version.sh 2.X.Y-SNAPSHOT
 ```
