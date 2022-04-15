@@ -7,7 +7,7 @@ We encourage you to document any big change or feature or any addition to public
 
 
 ### Proposed
-* [[PIP-155: Drop support for Python2]]
+* [PIP-155: Drop support for Python2](https://github.com/apache/pulsar/issues/15185)
 * [[PIP-148: Create Pulsar client release notes]]
 * [PIP-144: Making SchemaRegistry implementation configurable](https://github.com/apache/pulsar/issues/14395)
 * [PIP-143: Support split bundle by specified boundaries](https://github.com/apache/pulsar/issues/13761)
