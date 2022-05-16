@@ -12,7 +12,7 @@ One motivation to declare a version LTS would be if the next version requires an
 
 ### Public Interfaces
 
-Nothing to do with public interfaces.
+For each version that we want to consider LTS. The project will have a discussion of at least one week on the dev@ mailing list. Should that discussion reach a positive consensus we will follow with a one week vote on the dev@ mailing list.
 
 ### Proposed Changes
 
