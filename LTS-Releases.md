@@ -44,4 +44,4 @@ We only need to test the updates to the webpages.
 
 The alternative being rejected is our current approach which is aspirational, but does not give a clear understanding of which versions we clearly intended to support.
 
-Is we consider other LTS candidates from current releases. The only viable version is 2.7.4. The 2.8 and 2.9 versions have feature incompleteness which make them less good for LTS
+If we consider other LTS candidates from current releases. The only viable version is 2.7.4. The 2.8 and 2.9 versions have feature incompleteness which make them less good for LTS
