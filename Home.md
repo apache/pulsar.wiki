@@ -9,6 +9,7 @@ We encourage you to document any big change or feature or any addition to public
 ### Proposed
 * [PIP-162: LTS Releases](https://github.com/apache/pulsar/issues/15624)
 * [PIP-161 Exclusive Producer: new mode ExclusiveWithFencing](https://github.com/apache/pulsar/issues/15528)
+* [PIP-157: Bucketing topic metadata to allow more topics per namespace](https://github.com/apache/pulsar/issues/15254)
 * [PIP-156: Build and Run Pulsar Server on Java 17](https://github.com/apache/pulsar/issues/15207)
 * [PIP-155: Drop support for Python2](https://github.com/apache/pulsar/issues/15185)
 * [[PIP-148: Create Pulsar client release notes]]
