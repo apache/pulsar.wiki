@@ -7,7 +7,7 @@ We encourage you to document any big change or feature or any addition to public
 
 
 ### Proposed
-* [PIP-173]: Create a built-in Function implementing the most common basic transformations(https://github.com/apache/pulsar/issues/15902)
+* [PIP-173: Create a built-in Function implementing the most common basic transformations](https://github.com/apache/pulsar/issues/15902)
 * [PIP-162: LTS Releases](https://github.com/apache/pulsar/issues/15624)
 * [PIP-161 Exclusive Producer: new mode ExclusiveWithFencing](https://github.com/apache/pulsar/issues/15528)
 * [PIP-157: Bucketing topic metadata to allow more topics per namespace](https://github.com/apache/pulsar/issues/15254)
