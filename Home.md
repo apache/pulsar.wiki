@@ -7,6 +7,7 @@ We encourage you to document any big change or feature or any addition to public
 
 
 ### Proposed
+* [PIP-176: Refactor Doc Bot](https://github.com/apache/pulsar/issues/15797)
 * [PIP-175: Extend time based release process](https://github.com/apache/pulsar/issues/15966)
 * [PIP-174: Provide new implementation for broker dispatch cache](https://github.com/apache/pulsar/issues/15954)
 * [PIP-173: Create a built-in Function implementing the most common basic transformations](https://github.com/apache/pulsar/issues/15902)
