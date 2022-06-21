@@ -7,6 +7,10 @@ We encourage you to document any big change or feature or any addition to public
 
 
 ### Proposed
+* [PIP-180: Shadow Topic, an alternative way to support readonly topic ownership](https://github.com/apache/pulsar/issues/16153)
+* [PIP-179: Support the admin API to check unknown request parameters](https://github.com/apache/pulsar/issues/16135)
+* [PIP-178: Multiple snapshots for transaction buffer](https://github.com/apache/pulsar/issues/16042)
+* [PIP-177: Add the classLoader field for SchemaDefinition](https://github.com/apache/pulsar/issues/16058)
 * [PIP-176: Refactor Doc Bot](https://github.com/apache/pulsar/issues/15797)
 * [PIP-175: Extend time based release process](https://github.com/apache/pulsar/issues/15966)
 * [PIP-174: Provide new implementation for broker dispatch cache](https://github.com/apache/pulsar/issues/15954)
