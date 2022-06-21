@@ -60,6 +60,7 @@ We encourage you to document any big change or feature or any addition to public
 ### Accepted
 * [PIP-152: Support subscription level dispatch rate limiter setting](https://github.com/apache/pulsar/issues/15094)
 * [PIP 149: Making the REST Admin API fully async](https://github.com/apache/pulsar/issues/14365)
+* [PIP 132: Include message header size when check maxMessageSize for non-batch message on the client side](https://github.com/apache/pulsar/pull/14007)
 * [PIP 131: Resolve produce chunk messages failed when topic level maxMessageSize is set](https://github.com/apache/pulsar/issues/13544)
 * [PIP 129: Introduce intermediate state for ledger deletion](https://github.com/apache/pulsar/issues/13526)
 * [[PIP 109: Introduce Bot to Improve Efficiency of Developing Docs]]
