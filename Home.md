@@ -20,6 +20,7 @@ We encourage you to document any big change or feature or any addition to public
 * [PIP-157: Bucketing topic metadata to allow more topics per namespace](https://github.com/apache/pulsar/issues/15254)
 * [PIP-156: Build and Run Pulsar Server on Java 17](https://github.com/apache/pulsar/issues/15207)
 * [PIP-155: Drop support for Python2](https://github.com/apache/pulsar/issues/15185)
+* [PIP-152: Support subscription level dispatch rate limiter setting](https://github.com/apache/pulsar/issues/15094)
 * [[PIP-148: Create Pulsar client release notes]]
 * [PIP-144: Making SchemaRegistry implementation configurable](https://github.com/apache/pulsar/issues/14395)
 * [PIP-143: Support split bundle by specified boundaries](https://github.com/apache/pulsar/issues/13761)
