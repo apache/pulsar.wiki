@@ -435,7 +435,7 @@ Send out a PR request for review.
 
 ## 16. Write release notes
 
-Steps and examples see [Pulsar release notes guide](https://docs.google.com/document/d/1cwNkBefKyV6OPbEXnUrcCdVZi0i2BezqL6vAL7VqVC0/edit#).
+Steps and examples see [Pulsar Release Notes Guide](https://docs.google.com/document/d/1cwNkBefKyV6OPbEXnUrcCdVZi0i2BezqL6vAL7VqVC0/edit#).
 
 ## 17. Update the site
 
