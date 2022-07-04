@@ -433,9 +433,9 @@ cp pulsar-broker/target/docs/*.json site2/website/static/swagger/2.X.0
 ```
 Send out a PR request for review.
 
-## 16. Update release notes
+## 16. Write release notes
 
-Follow [this example](https://github.com/apache/pulsar/pull/2292) to add the release notes there.
+Steps and examples see [Pulsar release notes guide](https://docs.google.com/document/d/1cwNkBefKyV6OPbEXnUrcCdVZi0i2BezqL6vAL7VqVC0/edit#).
 
 ## 17. Update the site
 
