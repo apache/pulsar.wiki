@@ -7,6 +7,9 @@ We encourage you to document any big change or feature or any addition to public
 
 
 ### Proposed
+* [PIP-183: Reduce unnecessary REST call in broker](https://github.com/apache/pulsar/issues/16422)
+* [PIP-182: Provide new load balance placement strategy implementation for ModularLoadManagerStrategy](https://github.com/apache/pulsar/issues/16274)
+* [PIP-181: Pulsar Shell](https://github.com/apache/pulsar/issues/16250)
 * [PIP-180: Shadow Topic, an alternative way to support readonly topic ownership](https://github.com/apache/pulsar/issues/16153)
 * [PIP-179: Support the admin API to check unknown request parameters](https://github.com/apache/pulsar/issues/16135)
 * [PIP-178: Multiple snapshots for transaction buffer](https://github.com/apache/pulsar/issues/16042)
