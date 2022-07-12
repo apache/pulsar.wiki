@@ -7,6 +7,7 @@ We encourage you to document any big change or feature or any addition to public
 
 
 ### Proposed
+* [PIP-184: Cluster migration or Blue-Green cluster deployment support in Pulsar](https://github.com/apache/pulsar/issues/16551)
 * [PIP-183: Reduce unnecessary REST call in broker](https://github.com/apache/pulsar/issues/16422)
 * [PIP-182: Provide new load balance placement strategy implementation for ModularLoadManagerStrategy](https://github.com/apache/pulsar/issues/16274)
 * [PIP-181: Pulsar Shell](https://github.com/apache/pulsar/issues/16250)
