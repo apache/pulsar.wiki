@@ -28,7 +28,7 @@ We encourage you to document any big change or feature or any addition to public
 * [PIP-144: Making SchemaRegistry implementation configurable](https://github.com/apache/pulsar/issues/14395)
 * [PIP-143: Support split bundle by specified boundaries](https://github.com/apache/pulsar/issues/13761)
 * [PIP-137: Pulsar Client Shared State API](https://github.com/apache/pulsar/issues/13490)
-* [PIP-136: Sync Pulsar policies across multiple clouds](https://github.com/apache/pulsar/issues/13728)
+* [PIP-136: Sync Pulsar policies across multiple clouds](https://github.com/apache/pulsar/issues/16424)
 * [PIP-135: Include MetadataStore backend for Etcd](https://github.com/apache/pulsar/issues/13717)
 * [PIP-130: Apply redelivery backoff policy for ack timeout](https://github.com/apache/pulsar/issues/13528)
 * [PIP-124: Create init subscription before sending message to DLQ](https://github.com/apache/pulsar/issues/13408)
