@@ -16,6 +16,7 @@ We encourage you to document any big change or feature or any addition to public
 * [PIP-189: No batching if only one message in batch](https://github.com/apache/pulsar/issues/16619)
 * [PIP-188: Cluster migration or Blue-Green cluster deployment support in Pulsar](https://github.com/apache/pulsar/issues/16551)
 * [PIP-187: Add API to analyse a subscription backlog and provide a accurate value](https://github.com/apache/pulsar/issues/16597)
+* [PIP-186: Introduce two phase deletion protocol based on system topic](https://github.com/apache/pulsar/issues/16569)
 * [PIP-184: Topic specific consumer priorityLevel](https://github.com/apache/pulsar/issues/16481)
 * [PIP-183: Reduce unnecessary REST call in broker](https://github.com/apache/pulsar/issues/16422)
 * [PIP-182: Provide new load balance placement strategy implementation for ModularLoadManagerStrategy](https://github.com/apache/pulsar/issues/16274)
