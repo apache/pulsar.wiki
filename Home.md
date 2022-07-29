@@ -12,6 +12,7 @@ We encourage you to document any big change or feature or any addition to public
 * [PIP-193: Sink preprocessing Function](https://github.com/apache/pulsar/issues/16739)
 * [PIP-192: New Pulsar Broker Load Balancer](https://github.com/apache/pulsar/issues/16691)
 * [PIP-191: Support batched message using entry filter](https://github.com/apache/pulsar/issues/16680)
+* [PIP-189: No batching if only one message in batch](https://github.com/apache/pulsar/issues/16619)
 * [PIP-190: Simplify documentation release and maintenance strategy](https://github.com/apache/pulsar/issues/16637)
 * [PIP-188: Cluster migration or Blue-Green cluster deployment support in Pulsar](https://github.com/apache/pulsar/issues/16551)
 * [PIP-187: Add API to analyse a subscription backlog and provide a accurate value](https://github.com/apache/pulsar/issues/16597)
