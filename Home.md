@@ -21,7 +21,7 @@ We encourage you to document any big change or feature or any addition to public
 * [PIP-175: Extend time based release process](https://github.com/apache/pulsar/issues/15966)
 * [PIP-174: Provide new implementation for broker dispatch cache](https://github.com/apache/pulsar/issues/15954)
 * [PIP-173: Create a built-in Function implementing the most common basic transformations](https://github.com/apache/pulsar/issues/15902)
-* [PIP-165: Auto release client useless connections] (https://github.com/apache/pulsar/issues/15516)
+* [PIP-165: Auto release client useless connections](https://github.com/apache/pulsar/issues/15516)
 * [PIP-162: LTS Releases](https://github.com/apache/pulsar/issues/15624)
 * [PIP-161: Exclusive Producer: new mode ExclusiveWithFencing](https://github.com/apache/pulsar/issues/15528)
 * [PIP-160: Make transactions work more efficiently by aggregation operation for transaction log and pending ack store](https://github.com/apache/pulsar/issues/15370)
