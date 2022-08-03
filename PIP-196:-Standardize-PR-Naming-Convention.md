@@ -1,4 +1,3 @@
-Proposal: https://docs.google.com/document/d/1sJlUNAHnYAbvu9UtEgCrn_oVTnVc1M5nHC19x1bFab4/edit?pli=1#
 
 * **Status**: WIP
 * **Author**: Anonymitaet
