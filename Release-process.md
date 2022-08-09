@@ -79,9 +79,13 @@ be the final one.
 # Bump to the release version
 ./src/set-project-version.sh 2.X.0
 
-Some version may not update the right parent version of `protobuf-shaded/pom.xml`, please double check it.
+# Remove the unexpected generated file
+rm deployment/terraform-ansible/deploy-pulsar.yaml-e
+
+# Some version may not update the right parent version of `protobuf-shaded/pom.xml`, please double check it.
 
 # Commit
+git add .
 git commit -m 'Release 2.X.0' -a
 
 # Create a "candidate" tag
