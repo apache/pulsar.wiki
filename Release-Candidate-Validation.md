@@ -1,5 +1,5 @@
 - [Validate Binary Distribution](#validate-the-binary-distribution)
-  * [Download Binary Distributions](#download-the-binary-distributions)
+  * [Download And Verify Binary Distributions](#download-the-binary-distributions)
   * [Validate Pub/Sub and Java Functions](#validate-pubsub-and-java-functions)
   * [Validate Connectors](#validate-connectors)
   * [Validate Stateful Functions](#validate-stateful-functions)
@@ -9,7 +9,7 @@ You can automate these steps. Contributions are welcome!
 
 ## Validate the binary distribution
 
-### Download the binary distributions
+### Download And Verify the binary distributions
 
 Download the server distribution `apache-pulsar-<release>-bin.tar.gz` and extract it. The extracted files are in a directory called `apache-pulsar-<release>`. All the operations below happen within that directory.
 
@@ -28,6 +28,12 @@ pulsar-io-rabbitmq-<release>.nar
 pulsar-io-twitter-<release>.nar
 ```
 and place them in the `connectors` directory.
+
+Download the `*.asc` file and verify the GPG signature
+
+```bash
+gpg verify apache-pulsar-<release>-bin.tar.gz.asc
+```
 
 ### Validate Pub/Sub and Java Functions
 
