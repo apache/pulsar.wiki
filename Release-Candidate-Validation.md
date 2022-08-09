@@ -142,7 +142,7 @@ d) Do sanity check before moving to the next step.
 
 ```shell
 // check pulsar binary port is listened correctly
-$ telnet localhost 6650
+$ netstat -an | grep 6650 | grep LISTEN
 
 // check function cluster
 $ curl -s http://localhost:8080/admin/v2/worker/cluster
