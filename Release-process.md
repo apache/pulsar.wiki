@@ -153,7 +153,7 @@ The `src` and `bin` artifacts need to be signed and uploaded to the dist SVN
 repository for staging.
 
 Before running the script, make sure that the `user@apache.org` code signing key is the default gpg signing key.
-One way to ensure this is to create/edit file `~/.gnupg/gnupg.conf` and add a line
+One way to ensure this is to create/edit file `~/.gnupg/gpg.conf` and add a line
 ```
 default-key <key fingerprint>
 ```
