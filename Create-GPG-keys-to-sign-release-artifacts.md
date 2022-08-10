@@ -16,12 +16,12 @@ Set configuration to use `SHA512` keys by default.
 
 ```shell
 mkdir ~/.gnupg
-echo <<< EOL
+cat <<EOL >> ~/.gnupg/gpg.conf
 personal-digest-preferences SHA512
 cert-digest-algo SHA512
 default-preference-list SHA512 SHA384 SHA256 SHA224 AES256 AES192 AES CAST5 ZLIB BZIP2 ZIP Uncompressed
-EOL >> ~/.gnupg/gnupg.conf
-chmod 700 ~/.gnupg/gnupg.conf
+EOL
+chmod 700 ~/.gnupg/gpg.conf
 ```
 
 Check the version.
