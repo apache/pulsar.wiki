@@ -198,6 +198,12 @@ mvn deploy -DskipTests -Papache-release --settings /tmp/mvn-apache-settings.xml 
 
 This will ask for the GPG key passphrase and then upload to the staging repository.
 
+> If you have deployed before, re-deploying might fail on pulsar-presto-connector-original.
+>
+> See https://github.com/apache/pulsar/issues/17047.
+>
+> You can run `mvn clean deploy` instead of `mvn deploy` as a workaround.
+
 Login to ASF Nexus repository at https://repository.apache.org
 
 Click on "Staging Repositories" on the left sidebar and then select the current
