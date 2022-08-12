@@ -142,6 +142,9 @@ pulsar-client-cpp/pkg/rpm/docker-build-rpm.sh
 pulsar-client-cpp/pkg/deb/docker-build-deb.sh
 ```
 
+> For 2.11.0 or higher, you can set the environment variable `BUILD_IMAGE` to build the base image locally instead of pulling from the DockerHub.
+> Since only a few members have the permission to push the image to DockerHub, the image might not be the latest, if you failed to build the RPM and DEB packages, you can run `export BUILD_IMAGE=1` before running these commands.
+
 This will leave the RPM/YUM and DEB repo files in `pulsar-client-cpp/pkg/rpm/RPMS/x86_64` and
 `pulsar-client-cpp/pkg/deb/BUILD/DEB` directory.
 
