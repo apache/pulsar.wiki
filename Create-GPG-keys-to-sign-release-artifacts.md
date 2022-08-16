@@ -137,6 +137,5 @@ Use the key id to publish it to several public key servers:
 ```shell
 gpg --send-key 8C75C738C33372AE198FD10CC238A8CAAC055FD2
 gpg --send-key --keyserver=keys.openpgp.org 8C75C738C33372AE198FD10CC238A8CAAC055FD2
-gpg --send-key --keyserver=pool.sks-keyservers.net 8C75C738C33372AE198FD10CC238A8CAAC055FD2
 gpg --send-key --keyserver=keyserver.ubuntu.com 8C75C738C33372AE198FD10CC238A8CAAC055FD2
 ```
