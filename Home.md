@@ -7,6 +7,7 @@ We encourage you to document any big change or feature or any addition to public
 
 
 ### Proposed
+* [PIP-201 : Extensions mechanism for Pulsar Admin CLI tools](https://github.com/apache/pulsar/issues/17155)
 * [PIP 198: Standardize PR Naming Convention using GitHub Actions](https://github.com/apache/pulsar/wiki/PIP-198:-Standardize-PR-Naming-Convention-using-GitHub-Actions)
 * [PIP-195: New bucket based delayed message tracker](https://github.com/apache/pulsar/issues/16763)
 * [PIP-194: Pulsar client: seek command add epoch](https://github.com/apache/pulsar/issues/16757)
