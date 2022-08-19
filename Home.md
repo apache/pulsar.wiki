@@ -183,13 +183,13 @@ We encourage you to document any big change or feature or any addition to public
 ## Contributor documentation
 
  * [[Community Meetings]]
- * [Release Candidate Validation](https://github.com/apache/incubator-pulsar/wiki/Release-Candidate-Validation)
+ * [Release Candidate Validation](https://github.com/apache/pulsar/blob/master/wiki/release/release-candidate-validation.md)
  * [[Pulsar Improvement Proposal (PIP)]]
  * [[Pulsar Improvement Proposal Template]]
 
 ## Committers documentation
 
  * [[Committer Guide]]
- * [Create GPG keys to sign release artifacts](https://github.com/apache/incubator-pulsar/wiki/Create-GPG-keys-to-sign-release-artifacts)
- * [Release process](https://github.com/apache/incubator-pulsar/wiki/Release-process)
+ * [Create GPG keys to sign release artifacts](https://github.com/apache/pulsar/blob/master/wiki/release/create-gpg-keys.md)
+ * [Release process](https://github.com/apache/pulsar/blob/master/wiki/release/release-process.md)
  * [[Tools and Tips]]
