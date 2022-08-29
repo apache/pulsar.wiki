@@ -5,6 +5,8 @@
 
 We encourage you to document any big change or feature or any addition to public user APIs through a design document to be discussed with the community.
 
+[Search issues with label:pip](https://github.com/apache/pulsar/issues?q=label%3Apip)
+
 
 ### Proposed
 * [PIP-201 : Extensions mechanism for Pulsar Admin CLI tools](https://github.com/apache/pulsar/issues/17155)
