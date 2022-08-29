@@ -186,8 +186,8 @@ We encourage you to document any big change or feature or any addition to public
 
  * [[Community Meetings]]
  * [Release Candidate Validation](https://github.com/apache/pulsar/blob/master/wiki/release/release-candidate-validation.md)
- * [[Pulsar Improvement Proposal (PIP)]]
- * [[Pulsar Improvement Proposal Template]]
+ * [Pulsar Improvement Proposal (PIP)](https://github.com/apache/pulsar/blob/master/wiki/proposals/PIP.md)
+ * [Pulsar Improvement Proposal Template](https://github.com/apache/pulsar/blob/master/wiki/proposals/PIP-template.md)
 
 ## Committers documentation
 
