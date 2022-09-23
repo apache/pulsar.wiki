@@ -198,3 +198,8 @@ We encourage you to document any big change or feature or any addition to public
  * [Create GPG keys to sign release artifacts](https://github.com/apache/pulsar/blob/master/wiki/release/create-gpg-keys.md)
  * [Release process](https://github.com/apache/pulsar/blob/master/wiki/release/release-process.md)
  * [[Tools and Tips]]
+
+## Security advisories
+
+  * [[Security advisories]] 
+  
