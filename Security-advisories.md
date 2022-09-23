@@ -1,5 +1,7 @@
 # Security advisories in Apache Pulsar
 
+Note: There's a separate [Security policy](https://github.com/apache/pulsar/security/policy) page which describes the security vulnerability process and details of supported versions of Apache Pulsar.
+
 ## 2021
 
 * 2021-05-25 [[CVE-2021-22160]] Authentication with JWT allows use of "none"-algorithm
