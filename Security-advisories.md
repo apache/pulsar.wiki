@@ -2,12 +2,12 @@
 
 ## 2021
 
-* 2021-05-25 [[CVE-2021-22160]]
+* 2021-05-25 [[CVE-2021-22160]] Authentication with JWT allows use of "none"-algorithm
 
 ## 2022
 
-* 2022-01-31 [[CVE-2021-41571]]
-* 2022-09-22 [[CVE-2022-24280]]
-* 2022-09-22 [[CVE-2022-33681]]
-* 2022-09-22 [[CVE-2022-33682]]
-* 2022-09-22 [[CVE-2022-33683]]
+* 2022-01-31 [[CVE-2021-41571]] Pulsar Admin API allows access to data from other tenants using getMessageById API
+* 2022-09-22 [[CVE-2022-24280]] Apache Pulsar Proxy target broker address isn't validated
+* 2022-09-22 [[CVE-2022-33681]] Improper Hostname Verification in Java Client and Proxy can expose authentication data via MITM
+* 2022-09-22 [[CVE-2022-33682]] Disabled Hostname Verification makes Brokers, Proxies vulnerable to MITM attack
+* 2022-09-22 [[CVE-2022-33683]] Disabled Certificate Validation makes Broker, Proxy Admin Clients vulnerable to MITM attack
