@@ -81,6 +81,7 @@ We encourage you to document any big change or feature or any addition to public
 
 ### Accepted
 * [PIP-205: Reactive Java client for Apache Pulsar](https://github.com/apache/pulsar/issues/17335)
+* [PIP-204: Extensions for broker interceptor](https://github.com/apache/pulsar/issues/17267)
 * [PIP-189: No batching if only one message in batch](https://github.com/apache/pulsar/issues/16619)
 * [PIP-152: Support subscription level dispatch rate limiter setting](https://github.com/apache/pulsar/issues/15094)
 * [PIP 149: Making the REST Admin API fully async](https://github.com/apache/pulsar/issues/14365)
