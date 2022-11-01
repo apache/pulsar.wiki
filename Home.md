@@ -189,15 +189,15 @@ We encourage you to document any big change or feature or any addition to public
 ## Contributor documentation
 
  * [[Community Meetings]]
- * [Release Candidate Validation](https://github.com/apache/pulsar/blob/master/wiki/release/release-candidate-validation.md)
+ * [Release Candidate Validation](https://pulsar.apache.org/contribute/releasing/validate-release-candidate)
  * [Pulsar Improvement Proposal (PIP)](https://github.com/apache/pulsar/blob/master/wiki/proposals/PIP.md)
  * [Pulsar Improvement Proposal Template](https://github.com/apache/pulsar/blob/master/wiki/proposals/PIP-template.md)
 
 ## Committers documentation
 
  * [[Committer Guide]]
- * [Create GPG keys to sign release artifacts](https://github.com/apache/pulsar/blob/master/wiki/release/create-gpg-keys.md)
- * [Release process](https://github.com/apache/pulsar/blob/master/wiki/release/release-process.md)
+ * [Create GPG keys to sign release artifacts](https://pulsar.apache.org/contribute/releasing/create-gpg-keys)
+ * [Release process](https://pulsar.apache.org/contribute/releasing/release-process)
  * [[Tools and Tips]]
 
 ## Security advisories
