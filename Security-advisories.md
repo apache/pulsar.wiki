@@ -13,3 +13,4 @@ Note: There's a separate [Security policy](https://github.com/apache/pulsar/secu
 * 2022-09-22 [[CVE-2022-33681]] Improper Hostname Verification in Java Client and Proxy can expose authentication data via MITM
 * 2022-09-22 [[CVE-2022-33682]] Disabled Hostname Verification makes Brokers, Proxies vulnerable to MITM attack
 * 2022-09-22 [[CVE-2022-33683]] Disabled Certificate Validation makes Broker, Proxy Admin Clients vulnerable to MITM attack
+* 2022-11-03 [[CVE 2022 33684]] Apache Pulsar C++/Python OAuth Clients prior to 3.0.0 were vulnerable to an MITM attack due to Disabled Certificate Validation
