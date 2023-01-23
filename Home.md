@@ -79,6 +79,7 @@ We encourage you to document any big change or feature or any addition to public
 * [[PIP 21: Pulsar Edge Component]]
 
 ### Accepted
+* [PIP-243: Register Jackson Java 8 support modules by default](https://github.com/apache/pulsar/issues/19243)
 * [PIP-205: Reactive Java client for Apache Pulsar](https://github.com/apache/pulsar/issues/17335)
 * [PIP-204: Extensions for broker interceptor](https://github.com/apache/pulsar/issues/17267)
 * [PIP-190: Simplify documentation release and maintenance strategy](https://github.com/apache/pulsar/issues/16637)
