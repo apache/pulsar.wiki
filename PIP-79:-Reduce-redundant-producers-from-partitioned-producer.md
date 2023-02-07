@@ -1,11 +1,9 @@
-* **Status**: Proposal
+* **Status**: Implemented
 * **Author**: [Yuri Mizushima](https://github.com/equanz)
 * **Pull Request**:
   * Java Client: https://github.com/apache/pulsar/pull/10279
   * C++ Client: https://github.com/apache/pulsar/pull/11570
-  * Stats: 
-    * https://github.com/apache/pulsar/pull/10534
-    * https://github.com/apache/pulsar/pull/12401
+  * Stats: https://github.com/apache/pulsar/pull/12401
 * **Mailing List discussion**: https://mail-archives.apache.org/mod_mbox/pulsar-dev/202102.mbox/%3c5490ED12-C172-4AD6-8E77-2E70C66C9793@yahoo-corp.jp%3e
 * **Release**:
 
