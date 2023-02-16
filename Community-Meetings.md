@@ -5,7 +5,7 @@ The community meeting runs bi-weekly on:
 - Tuesday: 4 PM - 5 PM PT / 7 AM - 8 AM China Time
 - Thursday: 8 AM - 9 AM PT / 5 PM - 6 PM CET
 
-[Meetings in Google calendar](https://calendar.google.com/calendar/embed?src=apache.pulsar.slack@gmail.com)
+[Meetings in Google calendar (UTC timezone)](https://calendar.google.com/calendar/embed?src=apache.pulsar.slack@gmail.com&ctz=UTC)
 
 The meeting is typically comprised of 3 parts:
 
