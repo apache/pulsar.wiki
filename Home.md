@@ -79,6 +79,7 @@ We encourage you to document any big change or feature or any addition to public
 * [[PIP 21: Pulsar Edge Component]]
 
 ### Accepted
+* [PIP-265: PR-based system for managing and reviewing PIPs](https://github.com/apache/pulsar/issues/20207)
 * [PIP-261: Restructure Getting Started section](https://github.com/apache/pulsar/issues/19912)
 * [PIP-249: Pulsar website redesign](https://github.com/apache/pulsar/issues/19611)
 * [PIP-243: Register Jackson Java 8 support modules by default](https://github.com/apache/pulsar/issues/19243)
