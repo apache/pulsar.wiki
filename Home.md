@@ -78,8 +78,8 @@ We encourage you to document any big change or feature or any addition to public
 ### Accepted
 * [PIP-265: PR-based system for managing and reviewing PIPs](https://github.com/apache/pulsar/issues/20207)
 * [PIP-261: Restructure Getting Started section](https://github.com/apache/pulsar/issues/19912)
-* [PIP-249: Pulsar website redesign](https://github.com/apache/pulsar/issues/19611)
 * [PIP-259: Make the config httpMaxRequestHeaderSize of the pulsar web server to configurable](https://github.com/apache/pulsar/issues/19826)
+* [PIP-249: Pulsar website redesign](https://github.com/apache/pulsar/issues/19611)
 * [PIP-243: Register Jackson Java 8 support modules by default](https://github.com/apache/pulsar/issues/19243)
 * [PIP-205: Reactive Java client for Apache Pulsar](https://github.com/apache/pulsar/issues/17335)
 * [PIP-204: Extensions for broker interceptor](https://github.com/apache/pulsar/issues/17267)
