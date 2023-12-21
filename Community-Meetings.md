@@ -20,23 +20,4 @@ The meeting agenda and minutes are at https://docs.google.com/document/d/19dXkVX
 Meeting Invitation:
 
 Join Zoom Meeting
-https://us02web.zoom.us/j/89006040489?pwd=NGhtSmszMXZZY0VFendYamVkVGNtQT09
-
-Meeting ID: 890 0604 0489
-Passcode: 693315
-One tap mobile
-+16699006833,,89006040489#,,,,*693315# US (San Jose)
-+13462487799,,89006040489#,,,,*693315# US (Houston)
-
-Dial by your location
-        +1 669 900 6833 US (San Jose)
-        +1 346 248 7799 US (Houston)
-        +1 253 215 8782 US (Tacoma)
-        +1 301 715 8592 US (Washington DC)
-        +1 312 626 6799 US (Chicago)
-        +1 929 205 6099 US (New York)
-Meeting ID: 890 0604 0489
-Passcode: 693315
-Find your local number: https://us02web.zoom.us/u/kbXk2kMF2R
-
-
+https://www.google.com/url?q=https://streamnative.zoom.us/meeting/tZEld-2ppj0tHtMhJwjY9-lM5cVNI4faG9gL/ics?icsToken%3D98tyKuGtpjsuG9yTtx2ARpwMGoigLOvxiCFagrdwlDXyCRkKLw_bY-F0HJsrFtn3&sa=D&source=calendar&ust=1703608225389917&usg=AOvVaw3CNVOlEkpS3GjY6UAEodSY
