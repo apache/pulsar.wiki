@@ -20,4 +20,5 @@ The meeting agenda and minutes are at https://docs.google.com/document/d/19dXkVX
 Meeting Invitation:
 
 Join Zoom Meeting
-https://www.google.com/url?q=https://streamnative.zoom.us/meeting/tZEld-2ppj0tHtMhJwjY9-lM5cVNI4faG9gL/ics?icsToken%3D98tyKuGtpjsuG9yTtx2ARpwMGoigLOvxiCFagrdwlDXyCRkKLw_bY-F0HJsrFtn3&sa=D&source=calendar&ust=1703608225389917&usg=AOvVaw3CNVOlEkpS3GjY6UAEodSY
+
+https://streamnative.zoom.us/j/85804186747?pwd=K3JWOUxmWHBwd2M0dElVUFhlZ05PZz09
