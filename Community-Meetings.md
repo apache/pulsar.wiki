@@ -22,3 +22,6 @@ Meeting Invitation:
 Join Zoom Meeting
 
 https://streamnative.zoom.us/j/85804186747?pwd=K3JWOUxmWHBwd2M0dElVUFhlZ05PZz09
+
+- You might need to create a [free Zoom account](https://zoom.us/signup) to join.
+- If you have problems joining the meeting, please send a message to the #dev channel on [Pulsar Slack](https://pulsar.apache.org/community/#section-discussions). You could also add a note to [the meeting agenda Google doc](https://docs.google.com/document/d/19dXkVXeU2q_nHmkG8zURjKnYlvD96TbKf5KjYyASsOE/edit) so that the meeting participants will be aware of your issue in joining the meeting and help with resolving that issue.
