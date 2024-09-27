@@ -1,3 +1,6 @@
+> [!NOTE]
+> This page is outdated. Go to the [Pulsar Contribution guide](https://pulsar.apache.org/contribute/)
+
 This guide is for committers and covers Pulsar guidelines for reviewing and merging code.
 
 ## Merge Pull Request
