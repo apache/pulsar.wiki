@@ -5,8 +5,10 @@
 
 We encourage you to document any big change or feature or any addition to public user APIs through a design document to be discussed with the community.
 
-[Search issues with label:pip](https://github.com/apache/pulsar/issues?q=label%3Apip)
+Newer PIPs are part of the Pulsar repository at https://github.com/apache/pulsar/tree/master/pip.
+Please check the description of the [Pulsar Improvement Proposal process](https://github.com/apache/pulsar/tree/master/pip#pulsar-improvement-proposal-pip) in the new location.
 
+[Search issues with label:pip](https://github.com/apache/pulsar/issues?q=label%3Apip)
 
 ### Proposed
 * [PIP-209: Separate C++/Python clients to own repositories](https://github.com/apache/pulsar/issues/17724)
