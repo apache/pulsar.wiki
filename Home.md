@@ -1,12 +1,15 @@
 # Pulsar Wiki
 
-
 ## Pulsar Improvement Proposals
+
+> [!IMPORTANT]
+> This is a deprecated location for PIPs.
+> All PIP documents have been migrated [to the pip directory in the apache/pulsar repository](https://github.com/apache/pulsar/tree/master/pip#list-of-pips).
+> Please check the description of the [Pulsar Improvement Proposal process](https://github.com/apache/pulsar/tree/master/pip#pulsar-improvement-proposal-pip) in the new location.
 
 We encourage you to document any big change or feature or any addition to public user APIs through a design document to be discussed with the community.
 
 Newer PIPs are part of the Pulsar repository at https://github.com/apache/pulsar/tree/master/pip.
-Please check the description of the [Pulsar Improvement Proposal process](https://github.com/apache/pulsar/tree/master/pip#pulsar-improvement-proposal-pip) in the new location.
 
 [Search issues with label:pip](https://github.com/apache/pulsar/issues?q=label%3Apip)
 
