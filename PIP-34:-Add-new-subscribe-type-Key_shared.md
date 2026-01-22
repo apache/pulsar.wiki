@@ -10,7 +10,7 @@ At present, there are 3 kinds of subscription modes: exclusive, shared, and fail
 
 A failover type subscription with muti-partitions could partly solve the issue. but the consumer number is tied with partition number, we could not add consumer to quick up message dispatch.
 
-This Proposal trying to introduce a new subscribe type Key_shared to extend shared type. By Key_shred, one partition could have several consumers to parallel consume messages, while all messages with the same key will be dispatched to only one consumer.
+This Proposal trying to introduce a new subscribe type Key_shared to extend shared type. By Key_shared, one partition could have several consumers to parallel consume messages, while all messages with the same key will be dispatched to only one consumer.
 
 ## Proposal and changes
 
